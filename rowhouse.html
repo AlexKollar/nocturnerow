@@ -1,0 +1,58 @@
+---
+layout: default
+title: Rowhouse OS
+permalink: /rowhouse.html
+share_image: /share-rowhouse.png
+noindex: true
+sitemap: false
+description: "Rowhouse OS — Apex lives here. A Debian-based, Nocturne Row–themed operating system built for Navi: SwayFX desktop, the Potato Standard, loaded to the 9s. In design."
+---
+<main class="wrap">
+<div class="hero">
+<h1><span class="hglitch" data-text="Rowhouse OS"><span id="rowhouse-tagline" class="tagline-cursor">Rowhouse OS</span></span></h1>
+<p class="sub">Apex lives here. Apex is Navi's home — this is the house: a Debian-based operating system built for her, themed as the Row, with Apex resident from the first boot. Not an app installed on someone else's OS. The OS itself is hers.</p>
+  <span class="chip">Rowhouse OS <b>IN DESIGN</b> · Base <b>Debian 13</b> · Apex <b>preinstalled</b></span>
+</div>
+<section>
+<div class="stats" style="margin:0">
+<h3>Status — in design</h3>
+<p>Rowhouse OS is <b>on the drawing board</b>. There is no release, no image, and no download — this page is the design, published so the shape of the thing is on the record. When the first image ships it will be <b>Rowhouse 1.0</b>: the OS runs its own version line, and every image's manifest stamps the Apex it carries. An OS version means the OS changed.</p>
+</div>
+<style>
+.showcase{position:relative;max-width:840px;margin:26px auto 10px}
+.sc-laptop{background:#05080d;border:1px solid var(--line);border-radius:16px;padding:10px 10px 0;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.sc-laptop img{width:100%;height:auto;display:block;border-radius:8px 8px 0 0}
+.sc-base{height:14px;margin:10px -10px 0;background:linear-gradient(#1a2434,#0b111c);border-radius:0 0 16px 16px;border-top:1px solid var(--line)}
+.sc-cap{text-align:center;color:var(--muted);font-size:14px;margin:14px 0 30px}
+</style>
+<div class="showcase">
+<div class="sc-laptop"><img src="/rowhouse-street.webp" alt="The Row — rain-slick street under the elevated line, cyan neon, one amber doorway: the Rowhouse OS default wallpaper"><div class="sc-base"></div></div>
+</div>
+<p class="sc-cap">The Row — the default wallpaper, and the street the desktop dresses as.</p>
+<h3 style="margin-top:26px">Why an operating system</h3>
+<p>Apex already runs on other people's systems, politely — detecting the desktop, degrading gracefully, living in whatever room it is given. Rowhouse OS ends the politeness. The greeter, the bar, the terminal, the lock screen: every surface is composed around one resident, and Navi is present from minute zero — her terminal is the desktop's centre of gravity, and the first-boot wizard is her introduction, in her voice. The house rules are built into the walls, too: Apex doctrine rides along in the shell, because the OS knows the rules when Navi is resident.</p>
+<h3 style="margin-top:26px">The desktop</h3>
+<p>The flagship compositor is <b>SwayFX</b> — Sway's i3-language tiling with the glow the Row runs on: blur, rounded corners, shadows. We package the fork ourselves and pin it like any other release artifact; pure Sway stays the config-compatible fallback. The X11 sibling rides in the same image as a <b>config pack</b>: pick i3 at the greeter and picom carries the glow through the older door — one house, two doors, no second image to maintain.</p>
+<p>Around it, the plumbing a tiling setup lives or dies by, shipped rather than left as homework: <b>greetd + tuigreet</b> at the door, <b>Waybar</b> with a custom Mesh status module, <b>fuzzel</b> as the launcher, <b>foot</b> as the terminal — light, Wayland-native, and happy to let the compositor do the pretty — swaync for notifications, swaylock and swayidle, the grim/slurp/swappy capture flow, clipboard history, portals and a keyring so screen share and secrets just work, NetworkManager and PipeWire so the thing can join hotel wifi and be heard. A hacker OS that can't join hotel wifi is a sculpture.</p>
+<h3 style="margin-top:26px">The theme</h3>
+<p>One token file, every surface. Obsidian <b>#05070C</b> — the near-black blue of the Row at 3 a.m. Signal cyan <b>#35E0E6</b> for focus, links, and her voice in the terminal. A violet undertow, <b>#7C5CFF</b>, used sparingly. And amber doorlight, <b>#FFB454</b> — warnings and the one warm light in the wallpaper; never decoration, always meaning. JetBrains Mono everywhere the machine speaks. The bar, the launcher, the lock screen, the greeter, the terminal palette — and the little face on the Stoop — all read the same sheet.</p>
+<h3 style="margin-top:26px">The Potato Standard</h3>
+<p>Performance is an acceptance test, not a hope. The reference potato is a Framework 13 — integrated graphics, 9.42 GiB of RAM, CPU-only inference — and Rowhouse OS must run <i>preem</i> there: idle desktop at or under roughly <b>1.2 GiB</b>, zram on, no indexer junk, every service running at idle earning its seat, and a <b>Potato Mode</b> toggle that drops blur, shadows and animation to zero without touching the theme. The failure condition is named in advance: a week of daily driving that ends in going back to Ubuntu means the design failed, however good it looks on the big hardware. The field proof is that week, not a benchmark chart.</p>
+<h3 style="margin-top:26px">Loaded to the 9s</h3>
+<p>The tool loadout is Kali-breadth, organised as metapackages Navi can reason about — recon and OSINT, web, exploitation, network and Active Directory, password work, wireless, forensics and reverse engineering — with <b>SecLists and rockyou shipped</b>, not fetched at need. The reconciliation that keeps the Potato Standard and the loadout both true: <b>tools are installed, not running</b>. Disk is cheap; RAM is the potato's law. Nothing daemons by default.</p>
+<p>Licensing stays honest, the way the Row keeps it everywhere: what Debian and upstream licences allow to redistribute ships in the image. Vendor-channel tools — Metasploit, Burp Suite, Ghidra — install through their official sources at first boot or first invocation: one consented fetch, scripted and logged, never a silent bundle of someone else's binary.</p>
+<h3 style="margin-top:26px">How it will arrive</h3>
+<p>A <b>live image</b> with the <b>Calamares</b> installer — the installer Debian's own live images use, themed to the Row. The ISO boots live into the exact desktop it installs: test what you get, get what you tested. Guided and manual partitioning, LUKS encryption offered plainly, no surprises mid-install, and an optional persistence mode on the live USB for a carry-anywhere seat.</p>
+<h3 style="margin-top:26px">The editions</h3>
+<div class="grid">
+<div class="tile"><h3>The Rowhouse</h3><p>The full desktop — this design. SwayFX, the theme, the loadout, Navi resident. The house itself.</p><p style="color:var(--muted)">STATUS — IN DESIGN</p></div>
+<div class="tile"><h3>The Stoop</h3><p>Pia's edition, on Debian ARM: no desktop, just her three-line face on the little screen in the lid — <i>I'm alive. My address. The Mesh I'm on.</i> The rowhouse's front steps: where the house greets the street, watches it, and the drop boxes land. Once Seraph is built out, she can flag its reports on that face.</p><p style="color:var(--muted)">STATUS — IN DESIGN</p></div>
+</div>
+<p style="margin-top:14px">Future seats join the family as they earn it.</p>
+<p style="margin-top:22px">The resident, meanwhile, is very much home already:</p>
+<p><a class="btn solid" href="/apex.html">Apex — powered by Navi</a></p>
+</section>
+<script>
+(function(){var el=document.getElementById('rowhouse-tagline');if(!el)return;var text='Rowhouse OS';if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var i=0;el.textContent='';el.parentNode.setAttribute('data-text','');el.parentNode.classList.add('typing');function tick(){var s=text.slice(0,i);el.textContent=s;el.parentNode.setAttribute('data-text',s);if(i<text.length){i++;setTimeout(tick,55+Math.random()*70);}else{el.parentNode.classList.remove('typing');}}setTimeout(tick,400);})();
+</script>
+</main>

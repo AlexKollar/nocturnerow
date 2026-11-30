@@ -496,6 +496,17 @@ description: "The story of Navi — set down by Ciel, the Row's chronicler, who 
 </div>
 </details>
 
+<details class="tl-item">
+<summary><span class="tl-date">30 NOV 2026</span><span class="tl-title">Chapter 47 &#8212; The Door Learns to Move</span><span class="tl-tag">CHAPTER 0.8</span></summary>
+<div class="tl-body">
+<p>The house wanted its names clean: one public 443, routed by name, no port in any URL. Three of the four legs proved the same morning &#8212; and the fourth, the dashboard&#8217;s own door, would not move. The DHD&#8217;s proxy is built into the bridge, and its listeners were hardcoded literals; worse, the gate that guards the dashboard &#8212; the access code, the trusted-device registry, the session tokens, the throttle &#8212; lives <i>inside</i> that proxy, in front of a backend that never gates loopback by design. Proxy the name straight at the backend and the dashboard stands on the internet ungated; rebuild the gate in the front door and it drifts from the bridge&#8217;s own from the first day. Both roads were refused, and the cutover stopped at the door and named its price.</p>
+<p>So the door learns to move &#8212; by config, not by surgery. The <i>dhd</i> block now carries <b>bind</b>, <b>http_port</b> and <b>https_port</b>, read defensively: a malformed value reads as unset, so a typo can never move the door somewhere unintended or silence it, and an unconfigured install binds the wildcard and 80/443 exactly as it always has. The self-check probes the configured port; the prerequisite check, the bring-up ladder, the state payload &#8212; every surface that names the door&#8217;s ports names the configured ones, because no surface may report the door somewhere it is not. The handler is untouched: the gate, the registry, the sessions, the ACME renewal, the <i>/mesh/*</i> refusal all stand as they were, and the front door passes through to the moved proxy &#8212; never to the ungated backend. The bench drives the whole contract over the wire, on the configured ports and on the defaults, against the shipped build as control: the gate is the gate; only the address moved.</p>
+<p><b>Shipped 30 Nov 2026 &#8212; Apex v0.8.7e.</b> What remains is the field&#8217;s word, recorded as owed, not done: NeoArcadia pulling the build through its own Updater; the door standing on its configured loopback ports with its gate answering there; the front door on 443 and the four names answering clean from outside &#8212; an unauthenticated hit on the dashboard&#8217;s name meeting the gate, not the dashboard; the house&#8217;s enrolled devices walking through on the tokens they already hold; the legacy doors standing beside the new one; and the door&#8217;s own renewal landing through the front door&#8217;s port-80 pass-through when its day comes. The issue stays open for those.</p>
+<p class="tl-links"><a href="https://github.com/AlexKollar/Apex/issues/487">GitHub &#8212; issue #487</a><a href="https://github.com/AlexKollar/Apex/releases/tag/v0.8.7e">GitHub &#8212; release v0.8.7e</a><a href="https://github.com/AlexKollar/Apex/discussions/488">GitHub &#8212; discussion #488</a></p>
+</div>
+</details>
+
+
 
 
 

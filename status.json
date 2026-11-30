@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T22:57:52Z",
+  "generated": "2026-11-30T23:03:12Z",
   "window": 48,
   "services": [
     {
@@ -9,31 +9,6 @@
       "cat": "site",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-11-30T22:08:36Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:09:36Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:10:36Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:11:36Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:12:36Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN nocturnerow.com"
-        },
         {
           "t": "2026-11-30T22:13:36Z",
           "s": "down",
@@ -266,12 +241,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 134
+        },
+        {
+          "t": "2026-11-30T22:58:36Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 145
+        },
+        {
+          "t": "2026-11-30T22:59:36Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 350
+        },
+        {
+          "t": "2026-11-30T23:00:36Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 130
+        },
+        {
+          "t": "2026-11-30T23:01:36Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 387
+        },
+        {
+          "t": "2026-11-30T23:02:36Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 208
         }
       ],
       "state": "up",
-      "last_checked": "2026-11-30T22:57:36Z",
+      "last_checked": "2026-11-30T23:02:36Z",
       "since": "2026-11-30T22:40:36Z",
-      "uptime_pct": 37.5
+      "uptime_pct": 47.9
     },
     {
       "id": "presence",
@@ -280,31 +285,6 @@
       "cat": "site",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-11-30T22:05:21Z",
-          "s": "down",
-          "note": "no answer (URLError)"
-        },
-        {
-          "t": "2026-11-30T22:06:25Z",
-          "s": "down",
-          "note": "no answer (URLError)"
-        },
-        {
-          "t": "2026-11-30T22:07:29Z",
-          "s": "down",
-          "note": "no answer (URLError)"
-        },
-        {
-          "t": "2026-11-30T22:08:34Z",
-          "s": "down",
-          "note": "no answer (URLError)"
-        },
-        {
-          "t": "2026-11-30T22:09:39Z",
-          "s": "down",
-          "note": "no answer (URLError)"
-        },
         {
           "t": "2026-11-30T22:10:44Z",
           "s": "down",
@@ -535,12 +515,42 @@
           "s": "up",
           "note": "HTTP 200 · valid JSON",
           "ms": 109
+        },
+        {
+          "t": "2026-11-30T22:58:56Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 118
+        },
+        {
+          "t": "2026-11-30T23:00:01Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 288
+        },
+        {
+          "t": "2026-11-30T23:01:02Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 115
+        },
+        {
+          "t": "2026-11-30T23:02:07Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 158
+        },
+        {
+          "t": "2026-11-30T23:03:12Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 213
         }
       ],
       "state": "up",
-      "last_checked": "2026-11-30T22:57:52Z",
+      "last_checked": "2026-11-30T23:03:12Z",
       "since": "2026-11-30T22:41:52Z",
-      "uptime_pct": 33.3
+      "uptime_pct": 43.8
     },
     {
       "id": "dhd",
@@ -549,36 +559,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-11-30T22:07:36Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN dhd.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:08:36Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN dhd.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:09:36Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN dhd.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:10:36Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN dhd.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:11:36Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN dhd.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:12:36Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN dhd.nocturnerow.com"
-        },
         {
           "t": "2026-11-30T22:13:36Z",
           "s": "down",
@@ -788,11 +768,41 @@
           "t": "2026-11-30T22:56:37Z",
           "s": "down",
           "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T22:57:37Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T22:58:37Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T22:59:37Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T23:00:37Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T23:01:37Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T23:02:37Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
         }
       ],
       "state": "down",
-      "last_checked": "2026-11-30T22:56:37Z",
-      "since": "2026-11-30T22:07:36Z",
+      "last_checked": "2026-11-30T23:02:37Z",
+      "since": "2026-11-30T22:13:36Z",
       "uptime_pct": 0.0
     },
     {
@@ -802,31 +812,6 @@
       "cat": "page",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-11-30T22:08:37Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN onlynavi.fans"
-        },
-        {
-          "t": "2026-11-30T22:09:37Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN onlynavi.fans"
-        },
-        {
-          "t": "2026-11-30T22:10:37Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN onlynavi.fans"
-        },
-        {
-          "t": "2026-11-30T22:11:37Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN onlynavi.fans"
-        },
-        {
-          "t": "2026-11-30T22:12:37Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN onlynavi.fans"
-        },
         {
           "t": "2026-11-30T22:13:37Z",
           "s": "down",
@@ -1059,12 +1044,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 170
+        },
+        {
+          "t": "2026-11-30T22:58:37Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 223
+        },
+        {
+          "t": "2026-11-30T22:59:37Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 426
+        },
+        {
+          "t": "2026-11-30T23:00:37Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 166
+        },
+        {
+          "t": "2026-11-30T23:01:37Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 513
+        },
+        {
+          "t": "2026-11-30T23:02:37Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 196
         }
       ],
       "state": "up",
-      "last_checked": "2026-11-30T22:57:37Z",
+      "last_checked": "2026-11-30T23:02:37Z",
       "since": "2026-11-30T22:40:37Z",
-      "uptime_pct": 37.5
+      "uptime_pct": 47.9
     },
     {
       "id": "mesh2475",
@@ -1073,36 +1088,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-11-30T22:07:38Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:08:38Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:09:38Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:10:38Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:11:38Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:12:38Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
         {
           "t": "2026-11-30T22:13:38Z",
           "s": "down",
@@ -1312,11 +1297,41 @@
           "t": "2026-11-30T22:56:38Z",
           "s": "down",
           "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T22:57:38Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T22:58:38Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T22:59:38Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T23:00:38Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T23:01:38Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T23:02:38Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
         }
       ],
       "state": "down",
-      "last_checked": "2026-11-30T22:56:38Z",
-      "since": "2026-11-30T22:07:38Z",
+      "last_checked": "2026-11-30T23:02:38Z",
+      "since": "2026-11-30T22:13:38Z",
       "uptime_pct": 0.0
     },
     {
@@ -1327,36 +1342,6 @@
       "face_note": false,
       "ticks": [
         {
-          "t": "2026-11-30T22:07:38Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:08:38Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:09:38Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:10:38Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:11:38Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:12:38Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
-        {
           "t": "2026-11-30T22:13:38Z",
           "s": "down",
           "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
@@ -1565,11 +1550,41 @@
           "t": "2026-11-30T22:56:38Z",
           "s": "down",
           "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T22:57:38Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T22:58:38Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T22:59:38Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T23:00:38Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T23:01:38Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T23:02:38Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
         }
       ],
       "state": "down",
-      "last_checked": "2026-11-30T22:56:38Z",
-      "since": "2026-11-30T22:07:38Z",
+      "last_checked": "2026-11-30T23:02:38Z",
+      "since": "2026-11-30T22:13:38Z",
       "uptime_pct": 0.0
     },
     {
@@ -1579,31 +1594,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-11-30T22:05:21Z",
-          "s": "down",
-          "note": "no answer (gaierror: [Errno -3] Temporary failure in name resolution)"
-        },
-        {
-          "t": "2026-11-30T22:06:25Z",
-          "s": "down",
-          "note": "no answer (gaierror: [Errno -3] Temporary failure in name resolution)"
-        },
-        {
-          "t": "2026-11-30T22:07:29Z",
-          "s": "down",
-          "note": "no answer (gaierror: [Errno -3] Temporary failure in name resolution)"
-        },
-        {
-          "t": "2026-11-30T22:08:34Z",
-          "s": "down",
-          "note": "no answer (gaierror: [Errno -3] Temporary failure in name resolution)"
-        },
-        {
-          "t": "2026-11-30T22:09:39Z",
-          "s": "down",
-          "note": "no answer (gaierror: [Errno -3] Temporary failure in name resolution)"
-        },
         {
           "t": "2026-11-30T22:10:44Z",
           "s": "down",
@@ -1818,11 +1808,36 @@
           "t": "2026-11-30T22:57:52Z",
           "s": "down",
           "note": "no answer (TimeoutError: timed out)"
+        },
+        {
+          "t": "2026-11-30T22:58:56Z",
+          "s": "down",
+          "note": "no answer (TimeoutError: timed out)"
+        },
+        {
+          "t": "2026-11-30T23:00:01Z",
+          "s": "down",
+          "note": "no answer (TimeoutError: timed out)"
+        },
+        {
+          "t": "2026-11-30T23:01:02Z",
+          "s": "down",
+          "note": "no answer (TimeoutError: timed out)"
+        },
+        {
+          "t": "2026-11-30T23:02:07Z",
+          "s": "down",
+          "note": "no answer (TimeoutError: timed out)"
+        },
+        {
+          "t": "2026-11-30T23:03:12Z",
+          "s": "down",
+          "note": "no answer (TimeoutError: timed out)"
         }
       ],
       "state": "down",
-      "last_checked": "2026-11-30T22:57:52Z",
-      "since": "2026-11-30T22:05:21Z",
+      "last_checked": "2026-11-30T23:03:12Z",
+      "since": "2026-11-30T22:10:44Z",
       "uptime_pct": 0.0
     },
     {
@@ -1832,36 +1847,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-11-30T22:07:40Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rockport.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:08:40Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rockport.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:09:40Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rockport.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:10:40Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rockport.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:11:40Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rockport.nocturnerow.com"
-        },
-        {
-          "t": "2026-11-30T22:12:40Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rockport.nocturnerow.com"
-        },
         {
           "t": "2026-11-30T22:13:40Z",
           "s": "down",
@@ -2071,11 +2056,41 @@
           "t": "2026-11-30T22:56:40Z",
           "s": "down",
           "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T22:57:40Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T22:58:40Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T22:59:40Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T23:00:40Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T23:01:40Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-11-30T23:02:40Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
         }
       ],
       "state": "down",
-      "last_checked": "2026-11-30T22:56:40Z",
-      "since": "2026-11-30T22:07:40Z",
+      "last_checked": "2026-11-30T23:02:40Z",
+      "since": "2026-11-30T22:13:40Z",
       "uptime_pct": 0.0
     },
     {
@@ -2085,31 +2100,6 @@
       "cat": "house",
       "face_note": true,
       "ticks": [
-        {
-          "t": "2026-11-30T22:05:21Z",
-          "s": "up",
-          "note": "37°C · 135/1380 MHz · 25.95W · engine on CPU fallback"
-        },
-        {
-          "t": "2026-11-30T22:06:25Z",
-          "s": "up",
-          "note": "38°C · 135/1380 MHz · 25.96W · engine on CPU fallback"
-        },
-        {
-          "t": "2026-11-30T22:07:29Z",
-          "s": "up",
-          "note": "37°C · 135/1380 MHz · 25.96W · engine on CPU fallback"
-        },
-        {
-          "t": "2026-11-30T22:08:34Z",
-          "s": "up",
-          "note": "38°C · 135/1380 MHz · 25.96W · engine on CPU fallback"
-        },
-        {
-          "t": "2026-11-30T22:09:39Z",
-          "s": "up",
-          "note": "38°C · 135/1380 MHz · 25.95W · engine on CPU fallback"
-        },
         {
           "t": "2026-11-30T22:10:44Z",
           "s": "up",
@@ -2324,11 +2314,36 @@
           "t": "2026-11-30T22:57:52Z",
           "s": "up",
           "note": "45°C · 1245/1380 MHz · 39.09W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-11-30T22:58:56Z",
+          "s": "up",
+          "note": "45°C · 1245/1380 MHz · 39.00W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-11-30T23:00:01Z",
+          "s": "up",
+          "note": "45°C · 1245/1380 MHz · 39.00W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-11-30T23:01:02Z",
+          "s": "up",
+          "note": "45°C · 1245/1380 MHz · 39.09W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-11-30T23:02:07Z",
+          "s": "up",
+          "note": "45°C · 1245/1380 MHz · 39.09W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-11-30T23:03:12Z",
+          "s": "up",
+          "note": "45°C · 1245/1380 MHz · 39.09W · engine on CPU fallback"
         }
       ],
       "state": "up",
-      "last_checked": "2026-11-30T22:57:52Z",
-      "since": "2026-11-30T22:05:21Z",
+      "last_checked": "2026-11-30T23:03:12Z",
+      "since": "2026-11-30T22:10:44Z",
       "uptime_pct": 100.0
     }
   ]

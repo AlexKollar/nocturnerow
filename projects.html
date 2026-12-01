@@ -17,40 +17,118 @@ description: "Everything the Row builds, filed in one place — Navi herself, Ap
 <p>Every project below hangs off one timeline — founding to first spark, each milestone opening to its papers on GitHub and in the Dispatches.</p>
 <p style="margin:0"><a class="btn solid" href="/roadmap.html">Open the roadmap</a></p>
 </div>
-<h2 style="margin:6px 0 12px">Apex</h2>
+<style>
+.depths-head{margin:26px 0 4px}
+.depths-head h2{margin:0 0 8px}
+.depth{margin:34px 0 0}
+.depth-kicker{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;letter-spacing:.22em;color:var(--accent);margin:0 0 6px}
+.depth h3{margin:0 0 8px;font-size:24px}
+.depth-intro{color:var(--muted);max-width:65ch;margin:0 0 16px}
+.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.frame{border:1px solid var(--line);background:var(--panel);border-radius:12px;overflow:hidden;margin:0}
+.frame button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.frame img{width:100%;height:auto;display:block}
+.frame figcaption{padding:12px 14px 13px}
+.frame .ftitle{font-weight:700;margin:0 0 4px}
+.frame .fcap{color:var(--muted);font-size:14px;margin:0 0 8px}
+.frame .fstamp{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.14em;color:var(--muted);margin:0}
+.frame.hero{grid-column:1/-1}
+.phone-slot{border:1px dashed var(--line);border-radius:12px;background:transparent;display:flex;align-items:center;justify-content:center;min-height:220px;padding:18px;text-align:center}
+.phone-slot p{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;letter-spacing:.14em;color:var(--muted);margin:0}
+.finale{border:1px solid rgba(255,180,84,.35);border-radius:14px;padding:18px;background:linear-gradient(180deg,rgba(255,180,84,.05),transparent 55%)}
+.finale .depth-kicker{color:#ffb454}
+.lb{position:fixed;inset:0;background:rgba(2,5,9,.92);display:none;align-items:center;justify-content:center;z-index:90;padding:18px}
+.lb.open{display:flex}
+.lb figure{margin:0;max-width:min(1200px,96vw);text-align:center}
+.lb img{max-width:100%;max-height:82vh;width:auto;height:auto;border:1px solid var(--line);border-radius:10px}
+.lb figcaption{color:var(--muted);font-size:14px;margin-top:10px}
+.lb .lbtn{position:absolute;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer;font-size:15px}
+.lb .lclose{top:16px;right:16px}
+.lb .lprev{left:16px;top:50%}
+.lb .lnext{right:16px;top:50%}
+@media (max-width:560px){.lb .lprev{left:8px}.lb .lnext{right:8px}.frames{grid-template-columns:1fr}}
+</style>
+<div class="depths-head">
+<h2>One Seat, Three Depths</h2>
+<p class="sub" style="margin:0">Apex, photographed on its own ground — Rowhouse OS below it, the Rockport Mesh around it, and the city it unwinds in. Every frame shot Dec 1, 2026, on the seat that runs it. Click any frame to see it full-size.</p>
+</div>
+<div class="depth">
+<p class="depth-kicker">DEPTH ONE · THE GROUND</p>
+<h3>Rowhouse OS</h3>
+<p class="depth-intro">The seat itself. Rowhouse 1.0.5, Sway, the Row's own rice.</p>
+<div class="frames">
+<figure class="frame"><button type="button" class="fbtn" aria-label="Enlarge: The desktop"><img src="/assets/depths/rowhouse-desktop.png" alt="A Rowhouse desktop screenshot — ROCKPORT 2475 wallpaper, shot Dec 1 2026 on the reference Framework" loading="lazy"></button><figcaption><p class="ftitle">The desktop</p><p class="fcap">The ROCKPORT 2475 wallpaper on a working Rowhouse desktop — the city as the ground the day stands on.</p><p class="fstamp">ROWHOUSE SEAT · 02:32 PM · DEC 1 2026</p></figcaption></figure>
+<figure class="frame"><button type="button" class="fbtn" aria-label="Enlarge: The Row menu"><img src="/assets/depths/rowhouse-menu.png" alt="The Row menu launcher open over the Rowhouse desktop" loading="lazy"></button><figcaption><p class="ftitle">The Row menu</p><p class="fcap">One launcher, the whole ecosystem: Apex, The Counter, Rockport, Firefox — nothing a tourist installed.</p><p class="fstamp">ROWHOUSE SEAT · 02:33 PM · DEC 1 2026</p></figcaption></figure>
+<figure class="frame"><button type="button" class="fbtn" aria-label="Enlarge: The city in the browser"><img src="/assets/depths/rowhouse-browser.png" alt="rockport.nocturnerow.com live in the Rowhouse seat's browser" loading="lazy"></button><figcaption><p class="ftitle">The city in the browser</p><p class="fcap">rockport.nocturnerow.com live inside the seat's own browser: 61 souls on file, 141 rooms standing.</p><p class="fstamp">ROWHOUSE SEAT · 02:34 PM · DEC 1 2026</p></figcaption></figure>
+</div>
+</div>
+<div class="depth">
+<p class="depth-kicker">DEPTH TWO · THE MIND</p>
+<h3>Apex — powered by Navi</h3>
+<p class="depth-intro">The software. Apex v0.8.8e, running with no local model installed — her engine is borrowed over the Mesh, and she says so on the receipt.</p>
+<div class="frames">
+<figure class="frame"><button type="button" class="fbtn" aria-label="Enlarge: The day brief"><img src="/assets/depths/apex-brief.png" alt="Apex home — Navi's day brief and the situation board" loading="lazy"></button><figcaption><p class="ftitle">The day brief</p><p class="fcap">Navi's brief: 105 headlines, every feed answering, the Mesh on with six peers — and 'Her model is up — she is here,' on a borrowed engine.</p><p class="fstamp">APEX · 02:18 PM · DEC 1 2026</p></figcaption></figure>
+<figure class="frame"><button type="button" class="fbtn" aria-label="Enlarge: Answered by Neo-Arcadia"><img src="/assets/depths/apex-chat.png" alt="Apex chat — replies receipted as answered by Neo-Arcadia over the Rockport Mesh" loading="lazy"></button><figcaption><p class="ftitle">Answered by Neo-Arcadia</p><p class="fcap">The Rowhouse Promise, kept in print: no local model on this seat, and Navi answers anyway — every reply receipted 'Rockport Mesh &gt; Answered by Neo-Arcadia.'</p><p class="fstamp">APEX · 02:23 PM · DEC 1 2026</p></figcaption></figure>
+<figure class="frame"><button type="button" class="fbtn" aria-label="Enlarge: The shell in the chat"><img src="/assets/depths/apex-shell.png" alt="A live shell session inside the Apex chat thread" loading="lazy"></button><figcaption><p class="ftitle">The shell in the chat</p><p class="fcap">A live shell session inside the thread: ls, touch, ls — and a sudo password fed to the prompt, never recorded.</p><p class="fstamp">APEX · 02:27 PM · DEC 1 2026</p></figcaption></figure>
+<div class="phone-slot"><p>PHONE FRAME<br>— DHD SEAT, TO COME —</p></div>
+</div>
+</div>
+<div class="depth">
+<p class="depth-kicker">DEPTH THREE · THE MESH</p>
+<h3>The Rockport Mesh</h3>
+<p class="depth-intro">The company it keeps. Seven nodes, one signed roster — admission by gateway card, trust never transitive.</p>
+<div class="frames">
+<figure class="frame hero"><button type="button" class="fbtn" aria-label="Enlarge: The Roster"><img src="/assets/depths/mesh-roster.png" alt="The Federation page — the gateway card and the signed roster, v12" loading="lazy"></button><figcaption><p class="ftitle">The Roster</p><p class="fcap">The Federation page on the day the roster learned to keep its word: v12, seven members, Node 6 — rowhouse — marked 'This node.' The gateway card admits its bearer to an introduction; the signed roster does the rest.</p><p class="fstamp">APEX · FEDERATION · 02:28 PM · DEC 1 2026</p></figcaption></figure>
+<figure class="frame"><button type="button" class="fbtn" aria-label="Enlarge: FediChat"><img src="/assets/depths/mesh-fedichat.png" alt="FediChat — the #rockport-mesh room with five members present" loading="lazy"></button><figcaption><p class="ftitle">FediChat</p><p class="fcap">#rockport-mesh, five members standing in the room, the first line still unopened. A quiet room, honestly photographed.</p><p class="fstamp">APEX · 02:31 PM · DEC 1 2026</p></figcaption></figure>
+<figure class="frame"><button type="button" class="fbtn" aria-label="Enlarge: The NUR"><img src="/assets/depths/apex-nur.png" alt="The Navi User Repo — community chips on the shelf" loading="lazy"></button><figcaption><p class="ftitle">The NUR</p><p class="fcap">The Navi User Repo: community chips on the shelf — the school series installed, lowc waiting its turn.</p><p class="fstamp">APEX · 02:29 PM · DEC 1 2026</p></figcaption></figure>
+<figure class="frame"><button type="button" class="fbtn" aria-label="Enlarge: The Wire"><img src="/assets/depths/apex-wire.png" alt="The Wire board — news, CVEs, KEVs and CTFs with nine sources answering" loading="lazy"></button><figcaption><p class="ftitle">The Wire</p><p class="fcap">105 headlines, 177 CVEs, 15 KEVs, 18 CTFs — nine sources, all answering. The desk the brief is composed from.</p><p class="fstamp">APEX · 02:31 PM · DEC 1 2026</p></figcaption></figure>
+</div>
+</div>
+<div class="depth finale">
+<p class="depth-kicker">FINALE · THE STEAM VALVE</p>
+<h3>Rockport</h3>
+<p class="depth-intro">And the pressure valve. Rockport, 2475 — the city runs whether or not anyone is watching.</p>
+<div class="frames">
+<figure class="frame hero"><button type="button" class="fbtn" aria-label="Enlarge: Neon Drip Coffee Co."><img src="/assets/depths/rockport-drip.png" alt="Inside Neon Drip Coffee Co. in Rockport — citizens talking, the operator in his seat" loading="lazy"></button><figcaption><p class="ftitle">Neon Drip Coffee Co.</p><p class="fcap">Neutral ground, kept that way by Chelsea. Mara Voss on notes that travel better than messages, Hollis Crane's whole arrangement in one sentence, and the operator in his seat — just waiting for the guest of honor.</p><p class="fstamp">ROCKPORT · 02:49 PM · DEC 1 2026</p></figcaption></figure>
+</div>
+</div>
+<p style="color:var(--muted);font-size:14px;margin-top:18px">Shot on Rowhouse, running Apex v0.8.8e, in Rockport — Dec 1, 2026. Captions are field notes, not marketing.</p>
+</section>
+<section id="papers">
+<h2 style="margin:6px 0 12px">The papers</h2>
 <div class="grid">
 <div class="tile">
 <h3>Navi</h3>
 <p>The partner herself: a local-first AI with a memory, a voice, and a mesh of machines — the mind Apex was built around. She senses intent, announces what needs her operator, and lives on his hardware and nowhere else.</p>
-<p style="color:var(--muted)">STATUS — One Navi, all the screens · Edge v0.6.19e</p>
+<p style="color:var(--muted)">STATUS — One Navi, all the screens · Stable v0.8.0 · Edge v0.8.8e</p>
 <p><a class="btn solid" href="/navi.html">Meet Navi</a></p>
 <p><a class="btn sm" href="/roadmap.html">Her story — the Roadmap</a><a class="btn sm" href="https://github.com/SaintsSec/Navi">The original Navi</a></p>
 </div>
 <div class="tile">
 <h3>Apex | Powered by Navi</h3>
 <p>The flagship: a local-first AI partner for security work that runs on your own hardware — a named partner with readable code and a real off switch, not a cloud you rent by the month. Open source, top to bottom, under the GNU AGPL v3.</p>
-<p style="color:var(--muted)">STATUS — Stable v0.8.0 · Edge v0.7.17e</p>
+<p style="color:var(--muted)">STATUS — Stable v0.8.0 · Edge v0.8.8e</p>
 <p><a class="btn solid" href="/apex.html">Explore Apex</a></p>
 <p><a class="btn sm" href="https://github.com/AlexKollar/Apex">Source on GitHub</a><a class="btn sm" href="https://github.com/AlexKollar/Apex/releases">Releases</a><a class="btn sm" href="https://github.com/AlexKollar/Apex/wiki">Wiki</a></p>
 </div>
 <div class="tile">
 <h3>SIEM — Seraph &amp; Throne</h3>
 <p>The security line inside Apex — a configuration of it, not a separate product. Navi becomes Seraph, the watcher: passive sight over one segment, detections in her own voice. Throne is her seat beside her operator — the SOC where those detections are judged and, in the line's third build, answered. Seraph watches; the Throne judges.</p>
-<p style="color:var(--muted)">STATUS — Seraph SHIPPED · Apex Edge v0.6.8e · Throne ON THE HORIZON (v3)</p>
+<p style="color:var(--muted)">STATUS — Seraph SHIPPED · Throne ON THE HORIZON (v3)</p>
 <p><a class="btn solid" href="/siem.html">Enter the SIEM line</a></p>
 <p><a class="btn sm" href="/seraph.html">Seraph — the watcher</a><a class="btn sm" href="/throne.html">Throne — the SOC</a></p>
 </div>
 <div class="tile">
 <h3>Casework — Wire, Case Files, Dossier, Vault</h3>
 <p>Apex's investigation group. The Wire brings the intelligence in, Case Files work it as a conversation with a file underneath, the Dossier finds the people in the public record, and the Vault keeps every formed document as one file the operator owns. A case runs as two detectives telling the story of the evidence — Navi answers first, then offers to file it where it belongs.</p>
-<p style="color:var(--muted)">STATUS — SHIPPED · Apex Edge v0.6.19e</p>
+<p style="color:var(--muted)">STATUS — SHIPPED</p>
 <p><a class="btn solid" href="/casework.html">Enter Casework</a></p>
 <p><a class="btn sm" href="/the-wire.html">The Wire</a><a class="btn sm" href="/case-files.html">Case Files</a><a class="btn sm" href="/the-dossier.html">The Dossier</a><a class="btn sm" href="/vault.html">Vault</a></p>
 </div>
 <div class="tile">
 <h3>Network — Federation, FediChat, Mesh, DHD</h3>
 <p>Apex's reach group. The Mesh pairs her operator's own machines; Federation joins other networks under their own terms — admission, never transitive trust; FediChat carries the conversation across the road; and DHD is the operator's pocket door back into all of it. Whole requests, answered whole, badged with the machine that did the work. One Navi, all the screens.</p>
-<p style="color:var(--muted)">STATUS — SHIPPED · Apex Edge v0.6.19e</p>
+<p style="color:var(--muted)">STATUS — SHIPPED</p>
 <p><a class="btn solid" href="/network.html">Enter the Network group</a></p>
 <p><a class="btn sm" href="/federation.html">Federation</a><a class="btn sm" href="/fedichat.html">FediChat</a><a class="btn sm" href="/mesh.html">Mesh</a><a class="btn sm" href="/dhd.html">DHD</a></p>
 </div>
@@ -61,11 +139,6 @@ description: "Everything the Row builds, filed in one place — Navi herself, Ap
 <p><a class="btn solid" href="/nur.html">Browse the shelf</a></p>
 <p><a class="btn sm" href="https://github.com/topics/navi-chips">navi-chips on GitHub</a><a class="btn sm" href="https://github.com/topics/navi-rag">navi-rag on GitHub</a></p>
 </div>
-</div>
-</section>
-<section id="games">
-<h2 style="margin:6px 0 12px">Games</h2>
-<div class="grid">
 <div class="tile">
 <h3>Rockport</h3>
 <p>The Row&#8217;s own world: a text-based cyberpunk life sim wrapped around an honest hacking simulator, live in the year 2475. Citizens walk its districts, cases pay in Walla$, the Night Wire prints what the city did each day — and Navi is there, a hologram in the Neon Drip, the only signal that gets through the Faraday cage. Ciel keeps the corner booth. The door is open.</p>
@@ -76,6 +149,15 @@ description: "Everything the Row builds, filed in one place — Navi herself, Ap
 </div>
 </section>
 </main>
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+<button type="button" class="lbtn lclose" id="lb-close" aria-label="Close">✕</button>
+<button type="button" class="lbtn lprev" id="lb-prev" aria-label="Previous frame">‹</button>
+<figure><img id="lb-img" src="" alt=""><figcaption id="lb-cap"></figcaption></figure>
+<button type="button" class="lbtn lnext" id="lb-next" aria-label="Next frame">›</button>
+</div>
+<script>
+(function(){var frames=Array.prototype.slice.call(document.querySelectorAll('.frame'));var items=frames.map(function(f){var img=f.querySelector('img');var t=f.querySelector('.ftitle');var c=f.querySelector('.fcap');return{src:img.getAttribute('src'),alt:img.getAttribute('alt'),cap:(t?t.textContent+' — ':'')+(c?c.textContent:'')};});var lb=document.getElementById('lightbox'),li=document.getElementById('lb-img'),lc=document.getElementById('lb-cap'),idx=0;function show(i){idx=(i+items.length)%items.length;li.src=items[idx].src;li.alt=items[idx].alt;lc.textContent=items[idx].cap;}function open(i){show(i);lb.classList.add('open');document.body.style.overflow='hidden';}function close(){lb.classList.remove('open');document.body.style.overflow='';}frames.forEach(function(f,i){f.querySelector('.fbtn').addEventListener('click',function(){open(i);});});document.getElementById('lb-close').addEventListener('click',close);document.getElementById('lb-prev').addEventListener('click',function(e){e.stopPropagation();show(idx-1);});document.getElementById('lb-next').addEventListener('click',function(e){e.stopPropagation();show(idx+1);});lb.addEventListener('click',function(e){if(e.target===lb)close();});document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1);});})();
+</script>
 <script>
 (function(){var el=document.getElementById('projects-tagline');if(!el)return;var text='Projects.';if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var i=0;el.textContent='';el.parentNode.setAttribute('data-text','');el.parentNode.classList.add('typing');function tick(){var s=text.slice(0,i);el.textContent=s;el.parentNode.setAttribute('data-text',s);if(i<text.length){i++;setTimeout(tick,55+Math.random()*70);}else{el.parentNode.classList.remove('typing');}}setTimeout(tick,400);})();
 </script>

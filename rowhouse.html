@@ -5,18 +5,23 @@ permalink: /rowhouse.html
 share_image: /share-rowhouse.png
 noindex: true
 sitemap: false
-description: "Rowhouse OS — Apex lives here. A Debian-based, Nocturne Row–themed operating system built for Navi: SwayFX desktop, the Potato Standard, loaded to the 9s. In design."
+description: "Rowhouse OS — Apex lives here. A Debian-based, Nocturne Row–themed operating system built for Navi: SwayFX desktop, the Potato Standard, loaded to the 9s. Shipped — the 1.0.3 install image, with the signed update channel carrying 1.0.5.1."
 ---
 <main class="wrap">
 <div class="hero">
 <h1><span class="hglitch" data-text="Rowhouse OS"><span id="rowhouse-tagline" class="tagline-cursor">Rowhouse OS</span></span></h1>
 <p class="sub">Apex lives here. Apex is Navi's home — this is the house: a Debian-based operating system built for her, themed as the Row, with Apex resident from the first boot. Not an app installed on someone else's OS. The OS itself is hers.</p>
-  <span class="chip">Rowhouse OS <b>IN DESIGN</b> · Base <b>Debian 13</b> · Apex <b>preinstalled</b></span>
+  <span class="chip">Rowhouse OS <b>1.0.3 · SHIPPED</b> · Base <b>Debian 13</b> · Apex <b>preinstalled</b></span>
+<p style="margin:20px 0 8px"><a class="btn solid" href="https://git.nocturnerow.com/api/v4/projects/1/packages/generic/rowhouse-iso/1.0.3/rowhouse-1.0.3-amd64.iso">Download Rowhouse 1.0.3 — ISO</a></p>
+<p style="color:var(--muted);font-size:14px;margin:0">3.5 GB · SHA-256 527e1cdc4e265f0a23d167dfa6e24358eff603136eda044d8fc2f674fc10fb1e · UEFI + Ventoy compatible · installs with Calamares</p>
+<p style="color:var(--muted);font-size:14px;margin:6px 0 0">Mirrors to come.</p>
 </div>
 <section>
 <div class="stats" style="margin:0">
-<h3>Status — in design</h3>
-<p>Rowhouse OS is <b>on the drawing board</b>. There is no release, no image, and no download — this page is the design, published so the shape of the thing is on the record. When the first image ships it will be <b>Rowhouse 1.0</b>: the OS runs its own version line, and every image's manifest stamps the Apex it carries. An OS version means the OS changed.</p>
+<h3>Status — shipped</h3>
+<p><b>Rowhouse 1.0.3</b> is the current install image: it installs to disk, reboots off disk, and Apex launches for the created user out of the gate. The default loadout ships Apex with the Mesh preloaded and knocking, Rockport, Neovim 10+ with AstroNvim configured and ready, Firefox and Chromium, Discord, and the default Debian repos. The OS runs its own version line, and every image's manifest stamps the Apex it carries — an OS version means the OS changed.</p>
+<p>Installed systems update in place through the signed channel at <b>apt.nocturnerow.com</b>: <code>rowhouse-update</code> checks, <code>rowhouse-update apply</code> upgrades. The channel currently carries <b>1.0.5.1</b> — the Rice 2.0 desktop rides the channel, not a new ISO.</p>
+<p><b>The Counter</b> is the first-run program for tools and Navi's local model — the model is never baked into the image. And a Rowhouse seat with Apex and Mesh membership can run Navi served from a borrowed engine with no local model at all.</p>
 </div>
 <style>
 .showcase{position:relative;max-width:840px;margin:26px auto 10px}
@@ -25,6 +30,18 @@ description: "Rowhouse OS — Apex lives here. A Debian-based, Nocturne Row–th
 .sc-base{height:14px;margin:10px -10px 0;background:linear-gradient(#1a2434,#0b111c);border-radius:0 0 16px 16px;border-top:1px solid var(--line)}
 .sc-cap{text-align:center;color:var(--muted);font-size:14px;margin:14px 0 30px}
 </style>
+<div class="showcase">
+<div class="sc-laptop"><img src="/assets/depths/rowhouse-desktop.png" alt="A Rowhouse desktop screenshot — ROCKPORT 2475 wallpaper, shot Dec 1 2026 on the reference Framework"><div class="sc-base"></div></div>
+</div>
+<p class="sc-cap">The shipped desktop: ROCKPORT 2475 over the Row's own rice — shot Dec 1, 2026, on the reference Framework.</p>
+<div class="showcase" style="max-width:640px">
+<div class="sc-laptop"><img src="/assets/depths/rowhouse-menu.png" alt="The Row menu launcher open over the Rowhouse desktop"><div class="sc-base"></div></div>
+</div>
+<p class="sc-cap">The Row menu — Apex, The Counter and Rockport in one launcher.</p>
+<div class="showcase" style="max-width:640px">
+<div class="sc-laptop"><img src="/assets/depths/rowhouse-browser.png" alt="Rockport live in the Rowhouse seat's own browser"><div class="sc-base"></div></div>
+</div>
+<p class="sc-cap">Rockport live in the seat's own browser.</p>
 <div class="showcase">
 <div class="sc-laptop"><img src="/rowhouse-street.webp" alt="The Row — rain-slick street under the elevated line, cyan neon, one amber doorway: the Rowhouse OS default wallpaper"><div class="sc-base"></div></div>
 </div>
@@ -48,11 +65,11 @@ description: "Rowhouse OS — Apex lives here. A Debian-based, Nocturne Row–th
 <p><b>Rockport Mesh access by default.</b> A Rowhouse install joins the world already able to reach the Mesh — not a feature to discover and enable later, a property of the system.</p>
 <p><b>The .png join functions live in the OS.</b> Joining the Mesh by navi-chip .png cartridge is an operating-system function: the cartridge format, its runner, and the join handling sit at OS level — file association, handler, the whole path — not inside any one app. A join chip works the same everywhere in the system, because the system itself knows what a chip is.</p>
 <p><b>The Mesh is its own kind of network.</b> Ideally it works independently of WiFi or regular networking — a first-class network of its own kind, with its own identity in the network plumbing and the UI, rather than a tunnel riding the regular network stack. The honest note, kept on the record: today's Mesh reaches its doors over TCP. The OS work is to give it its own network standing and, as transports allow, paths that don't depend on the ordinary network being up.</p>
-<h3 style="margin-top:26px">How it will arrive</h3>
+<h3 style="margin-top:26px">How it arrives</h3>
 <p>A <b>live image</b> with the <b>Calamares</b> installer — the installer Debian's own live images use, themed to the Row. The ISO boots live into the exact desktop it installs: test what you get, get what you tested. Guided and manual partitioning, LUKS encryption offered plainly, no surprises mid-install, and an optional persistence mode on the live USB for a carry-anywhere seat.</p>
 <h3 style="margin-top:26px">The editions</h3>
 <div class="grid">
-<div class="tile"><h3>The Rowhouse</h3><p>The full desktop — this design. SwayFX, the theme, the loadout, Navi resident. The house itself.</p><p style="color:var(--muted)">STATUS — IN DESIGN</p></div>
+<div class="tile"><h3>The Rowhouse</h3><p>The full desktop — this design. SwayFX, the theme, the loadout, Navi resident. The house itself.</p><p style="color:var(--muted)">STATUS — SHIPPED · 1.0.3 (channel 1.0.5.1)</p></div>
 <div class="tile"><h3>The Stoop</h3><p>Pia's edition, on Debian ARM: no desktop, just her three-line face on the little screen in the lid — <i>I'm alive. My address. The Mesh I'm on.</i> The rowhouse's front steps: where the house greets the street, watches it, and the drop boxes land. Once Seraph is built out, she can flag its reports on that face.</p><p style="color:var(--muted)">STATUS — IN DESIGN</p></div>
 </div>
 <p style="margin-top:14px">Future seats join the family as they earn it.</p>

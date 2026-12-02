@@ -127,7 +127,7 @@ fetch('https://api.github.com/repos/AlexKollar/Apex/releases?per_page=5').then(f
 <div class="tile"><h3>Navi's Tools</h3><p>Hers, in her place: the group Navi keeps for herself — Chips, the cartridges she runs; ChipDeck, the deck she carries on every screen; and RAG, the library she reasons over. They live on her page, the way she does.</p>
 <p style="color:var(--muted)">STATUS — SHIPPED · Apex Edge v0.6.8e</p>
 <p><a class="btn solid" href="/navi.html">Navi's Tools — on her page</a></p>
-<p><a class="btn sm" href="/nur.html">The cartridge shelf</a></p></div>
+<p><a class="btn sm" href="#nur">The cartridge shelf</a></p></div>
 </div>
 <p style="margin-top:22px">And at the foot of the rail sits <b>Utilities</b> — the housekeeping group: settings, the updater, the quiet machinery that keeps the house running. It lives inside Apex, deliberately unglamorous — plumbing, not story, and the house would flood without it.</p>
 <div class="stats"><h3>What it weighs</h3>
@@ -141,10 +141,30 @@ fetch('https://api.github.com/repos/AlexKollar/Apex/releases?per_page=5').then(f
 </div>
 <a class="btn" href="https://github.com/AlexKollar/Apex/releases">All releases</a>
 <a class="btn" href="https://github.com/AlexKollar/Apex">Apex on GitHub</a>
-<a class="btn" href="/nur.html">Chips &amp; knowledge packs — the NUR</a>
-<h3 style="margin-top:34px">Separate on purpose: the NUR</h3>
-<p>The Navi User Repo is not part of Apex, and this page won't pretend otherwise. It is the community shelf — chips and knowledge packs other people build and publish, in their own repos, under their own names. Apex can install from it; Apex doesn't own it. It keeps its own page, its own rules, and its own door.</p>
-<p><a class="btn" href="/nur.html">The NUR — its own page →</a></p>
+<a class="btn" href="#nur">Chips &amp; knowledge packs — the NUR</a>
+<h3 id="nur" style="margin-top:34px">The NUR — the Navi User Repo</h3>
+<p>The NUR is Apex's own add-on shelf, built into the app: the place chips and knowledge packs are found, installed, and updated. Two kinds of cartridge live on it. A <b>chip</b> is a tool Navi runs herself — a scanner, a log reader, a subnet calculator. A <b>knowledge pack</b> is a library she thinks with: study material she can answer from. Each is folded into a single picture — no installers, no app store; the picture <i>is</i> the program.</p>
+<p><b>Inside Apex</b>, the NUR carries the catalogue, powered by GitHub: it searches the <a href="https://github.com/topics/navi-chips">navi-chips</a> topic for chips and the <a href="https://github.com/topics/navi-rag">navi-rag</a> topic for packs — search, click Install, done. An update is simply a new release of the cartridge, found the same way. <b>By hand</b>: download a cartridge's .png below and drop it into <b>ChipDeck</b> (chips — run it from Local Chips, or in chat as <span style="font-family:ui-monospace,Menlo,Consolas,monospace">./chipname</span>) or into the <b>RAG</b> view (packs — Apex unpacks it and builds its index on your machine, and answers that draw on it cite it).</p>
+<p style="margin-bottom:6px"><b>Chips</b></p>
+<ul style="color:var(--muted);margin-top:0">
+<li><b style="color:var(--text)">Navi LabKit</b> v1.0.0 — a home-lab range officer: checksum-verified VulnHub/Vulhub targets on an isolated lab segment, never the home LAN. <a href="/navi-labkit.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/navi-labkit">GitHub</a></li>
+<li><b style="color:var(--text)">Navi Netkit</b> v1.0.0 — networking fundamentals: subnet and CIDR math, an offline port/service reference, IP classification, MAC parsing. <a href="/navi-netkit.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/navi-netkit">GitHub</a></li>
+<li><b style="color:var(--text)">Navi Scribe</b> v1.0.0 — a log reader and report writer: structure, timeline, the lines that matter, a findings draft. <a href="/navi-scribe.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/navi-scribe">GitHub</a></li>
+<li><b style="color:var(--text)">Navi Recon</b> v1.0.0 — port scanning and service fingerprinting for your own lab; public addresses refused unless you assert ownership. <a href="/navi-recon.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/navi-recon">GitHub</a></li>
+<li><b style="color:var(--text)">Navi Hashlab</b> v1.0.0 — a password &amp; hash lab companion: identify hashes by shape, crack lab hashes, learn strength from entropy. <a href="/navi-hashlab.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/navi-hashlab">GitHub</a></li>
+<li><b style="color:var(--text)">Navi Syskit</b> v1.0.0 — a hardware and Windows Server workbench: A+ reference, diagnostics, admin cheat pages. <a href="/navi-syskit.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/navi-syskit">GitHub</a></li>
+<li><b style="color:var(--text)">Navi Cisco</b> v1.0.0 — a CCNA companion for the CIS 170/171/172 spine: ACLs, VLAN planning, OSPF, an IOS survival reference. <a href="/navi-cisco.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/navi-cisco">GitHub</a></li>
+<li><b style="color:var(--text)">Navi Linuxkit</b> v1.0.0 — a Linux administration workbench: the command reference with the traps included, permission math, hardening checklists. <a href="/navi-linuxkit.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/navi-linuxkit">GitHub</a></li>
+<li><b style="color:var(--text)">Navi Cryptex</b> v2.0.3 — the cryptography toolkit: classical ciphers, encodings, hash utilities, 22 commands. The first chip, rebuilt from scratch. <a href="/navi-cryptex.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/navi-cryptex">GitHub</a></li>
+<li><b style="color:var(--text)">LOWC</b> v1.0.0 — Low Orbit Walla Cannon: a packet flooder for networks you own or are engaged to test — hard caps, every run logged, external targets refused without the affirmation. <a href="https://github.com/AlexKollar/navi-lowc/releases/download/v1.0.0/navi-lowc.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/navi-lowc">GitHub</a></li>
+</ul>
+<p style="margin-bottom:6px"><b>Knowledge packs</b></p>
+<ul style="color:var(--muted);margin-top:0">
+<li><b style="color:var(--text)">Security+ Core</b> v1.0.0 — CompTIA Security+ (SY0-701) core study pack, plus a high-frequency acronym glossary. <a href="/securityplus-core.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/securityplus-core">GitHub</a></li>
+<li><b style="color:var(--text)">Networking Core</b> v1.0.0 — CCNA-path networking core: OSI/TCP-IP, subnetting, switching, routing, services, wireless/WAN. <a href="/networking-core.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/networking-core">GitHub</a></li>
+<li><b style="color:var(--text)">Windows &amp; Linux Admin Core</b> v1.0.0 — Windows Server, Active Directory, and Linux administration core. <a href="/windows-linux-admin-core.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/windows-linux-admin-core">GitHub</a></li>
+<li><b style="color:var(--text)">A+ Hardware Core</b> v1.0.0 — CompTIA A+ (Core 1 + Core 2) hardware and operating-systems study pack. <a href="/aplus-core.png" download>Download .png</a> · <a href="https://github.com/AlexKollar/aplus-core">GitHub</a></li>
+</ul>
 <h3 style="margin-top:34px">The soul of the thing</h3>
 <p>Apex is CLI-first: commands run where you type them, and Navi reasons over what comes back.</p>
 <pre style="background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;color:var(--muted);font-size:14px">$ ./navi-hashlab identify 5f4dcc3b5aa765d61d8327deb882cf99

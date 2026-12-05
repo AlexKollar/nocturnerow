@@ -1,0 +1,143 @@
+---
+layout: default
+title: Sign in
+noindex: true
+description: "Sign in to Nocturne Row with your Row account — one login for the forum, Rockport's web door, and the House GitLab."
+---
+<main class="wrap">
+<section style="border-top:none;padding-top:52px">
+<h1 style="font-size:34px;line-height:1.2">Sign in to the Row</h1>
+<p class="sub" style="font-size:17px">One Row account — held at the House GitLab, the Row's passport office — opens the forum, Rockport's web door, and the GitLab itself. This page is the door, not the lock: the passport office does the checking, and this site keeps nothing but one tab's worth of memory.</p>
+
+<div id="signinMsg" class="stats" style="display:none"></div>
+
+<div id="stateOut">
+<p>The button takes you to the House GitLab to sign in — approved once there, you're approved everywhere the Row keeps a door. No new password for this site; the site never sees one.</p>
+<p><a class="btn solid" href="#" id="signinBtn">Sign in with Nocturne Row</a></p>
+<p style="font-size:14.5px">No Row account yet? That same GitLab page is the application desk: apply with any email, confirm it, and once a Rogue approves you, the account you made is the key to every door on this page.</p>
+</div>
+
+<div id="stateIn" style="display:none">
+<div class="stats" style="display:flex;gap:16px;align-items:center">
+<img id="memberAvatar" alt="" style="display:none;width:54px;height:54px;border-radius:50%;border:1px solid var(--line);object-fit:cover">
+<div>
+<h3 style="margin:0">Signed in as <span id="memberName">Row member</span></h3>
+<p style="margin:2px 0 0" id="memberNick"></p>
+</div>
+</div>
+<h3 style="margin-top:26px">Your doors</h3>
+<p>
+<a class="btn" href="https://forum.nocturnerow.com">Forum</a>
+<a class="btn" href="https://rockport.nocturnerow.com:4043/">Rockport — web play</a>
+<a class="btn" href="https://git.nocturnerow.com">House GitLab</a>
+</p>
+<p style="font-size:14.5px">The forum opens already signed in — the passport office vouches for you on arrival. Rockport's web door joins One Login in the next phase; until then it takes its own password, exactly as it always has.</p>
+<p><a class="btn sm" href="#" id="signoutBtn">Sign out of this site</a> <a class="btn sm" href="https://git.nocturnerow.com/sign_out">End your Row session at House GitLab</a></p>
+</div>
+</section>
+
+<section>
+<h2 style="font-size:21px">About signing out — the honest version</h2>
+<p>Signing out here clears this tab's memory of you. It does <b>not</b> end your session at the House GitLab, and it doesn't sign you out of the forum or the game: every Row door keeps its own session, and the passport office offers no "log out everywhere" switch. We'd rather show you the one extra click — the second button above — than a button that lies about what it did.</p>
+<p>And if the passport office is ever dark — the house box down, the Row having one of its nights — new sign-ins wait for it, but nothing already open closes, and the forum and Rockport still take their own passwords. The front door is never the only door.</p>
+</section>
+</main>
+<script>
+(function(){
+"use strict";
+var ISSUER="https://git.nocturnerow.com";
+var CLIENT_ID="2e6ee8b2aa63670d85978abdf1af55c83477c2f871f081aa9cab62a68895f230";
+var REDIRECT="https://nocturnerow.com/signin.html";
+var K_ID="nr-row-id",K_STATE="nr-oidc-state",K_NONCE="nr-oidc-nonce",K_VER="nr-oidc-verifier";
+var elOut=document.getElementById('stateOut'),elIn=document.getElementById('stateIn'),elMsg=document.getElementById('signinMsg');
+function show(el){el.style.display='';}
+function hide(el){el.style.display='none';}
+function msg(html){elMsg.innerHTML=html;show(elMsg);}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function b64url(bytes){var s='';for(var i=0;i<bytes.length;i++)s+=String.fromCharCode(bytes[i]);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
+function randStr(n){var a=new Uint8Array(n);crypto.getRandomValues(a);return b64url(a);}
+function b64urlDecode(str){str=str.replace(/-/g,'+').replace(/_/g,'/');while(str.length%4)str+='=';var bin=atob(str);var out=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)out[i]=bin.charCodeAt(i);return out;}
+function jwtPart(tok,i){var parts=tok.split('.');if(parts.length!==3)throw new Error('the token that came back was malformed');return JSON.parse(new TextDecoder().decode(b64urlDecode(parts[i])));}
+function verifyIdToken(tok,nonce){
+  var parts=tok.split('.');if(parts.length!==3)return Promise.reject(new Error('the token that came back was malformed'));
+  var header=jwtPart(tok,0);
+  return fetch(ISSUER+"/oauth/discovery/keys").then(function(r){if(!r.ok)throw new Error('the passport office did not publish its keys');return r.json();}).then(function(jwks){
+    var jwk=null;(jwks.keys||[]).forEach(function(k){if(k.kid===header.kid)jwk=k;});
+    if(!jwk)throw new Error('the token was signed with a key the Row does not publish');
+    return crypto.subtle.importKey('jwk',jwk,{name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'},false,['verify']).then(function(key){
+      return crypto.subtle.verify('RSASSA-PKCS1-v1_5',key,b64urlDecode(parts[2]),new TextEncoder().encode(parts[0]+'.'+parts[1]));
+    });
+  }).then(function(ok){
+    if(!ok)throw new Error('the token signature did not check out');
+    var claims=jwtPart(tok,1);
+    if(claims.iss!==ISSUER)throw new Error('the token came from somewhere else');
+    if(claims.aud!==CLIENT_ID)throw new Error('the token was not issued for this door');
+    if(!claims.exp||claims.exp*1000<Date.now())throw new Error('the token had already expired');
+    if(claims.nonce!==nonce)throw new Error('the token did not answer this sign-in attempt');
+    return claims;
+  });
+}
+function renderSignedIn(c){
+  hide(elOut);hide(elMsg);
+  document.getElementById('memberName').textContent=c.name||c.nickname||'Row member';
+  document.getElementById('memberNick').textContent=c.nickname?('@'+c.nickname+' · House GitLab'):'House GitLab';
+  var av=document.getElementById('memberAvatar');
+  if(c.picture){av.src=c.picture;av.style.display='';}else{av.style.display='none';}
+  show(elIn);
+}
+function startSignIn(e){
+  if(e)e.preventDefault();
+  var verifier=randStr(48),state=randStr(24),nonce=randStr(24);
+  try{sessionStorage.setItem(K_STATE,state);sessionStorage.setItem(K_NONCE,nonce);sessionStorage.setItem(K_VER,verifier);}catch(err){msg('<b>Sign-in can\'t start.</b> This browser is refusing tab storage, and the Row\'s door needs it to carry your key back. Try a normal (non-private) tab.');return;}
+  crypto.subtle.digest('SHA-256',new TextEncoder().encode(verifier)).then(function(hash){
+    var challenge=b64url(new Uint8Array(hash));
+    window.location.href=ISSUER+"/oauth/authorize?client_id="+encodeURIComponent(CLIENT_ID)
+      +"&redirect_uri="+encodeURIComponent(REDIRECT)
+      +"&response_type=code&scope="+encodeURIComponent("openid profile email")
+      +"&state="+encodeURIComponent(state)+"&nonce="+encodeURIComponent(nonce)
+      +"&code_challenge="+encodeURIComponent(challenge)+"&code_challenge_method=S256";
+  });
+}
+function fail(text){
+  hide(elIn);show(elOut);
+  msg('<b>Sign-in didn\'t finish.</b> '+text+' Nothing was stored. You can try again — and if the passport office is dark, the forum and Rockport still take their own passwords.');
+}
+function handleCallback(params){
+  hide(elOut);
+  var code=params.get('code'),state=params.get('state'),err=params.get('error');
+  try{history.replaceState(null,'',REDIRECT);}catch(e){}
+  if(err){fail('The passport office answered with an error: <b>'+esc(err)+'</b>.');return;}
+  var wantState=null,nonce=null,verifier=null;
+  try{wantState=sessionStorage.getItem(K_STATE);nonce=sessionStorage.getItem(K_NONCE);verifier=sessionStorage.getItem(K_VER);sessionStorage.removeItem(K_STATE);sessionStorage.removeItem(K_NONCE);sessionStorage.removeItem(K_VER);}catch(e){}
+  if(!code||!state||!wantState||state!==wantState||!verifier){fail('The answer that came back did not match the attempt this tab started — that check exists so a stray link can\'t sign you in as anyone.');return;}
+  msg('Checking your key at the passport office…');
+  var body=new URLSearchParams();
+  body.set('grant_type','authorization_code');body.set('code',code);body.set('redirect_uri',REDIRECT);body.set('client_id',CLIENT_ID);body.set('code_verifier',verifier);
+  fetch(ISSUER+"/oauth/token",{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()})
+  .then(function(r){return r.json();})
+  .then(function(tok){
+    if(!tok||!tok.id_token)throw new Error('the passport office answered without an ID token');
+    return verifyIdToken(tok.id_token,nonce);
+  })
+  .then(function(claims){
+    var keep={sub:claims.sub,name:claims.name||null,nickname:claims.nickname||null,picture:claims.picture||null,exp:claims.exp};
+    try{sessionStorage.setItem(K_ID,JSON.stringify(keep));}catch(e){}
+    renderSignedIn(keep);
+  })
+  .catch(function(e){fail('Reason: <b>'+esc(e&&e.message?e.message:'the passport office did not answer')+'</b>.');});
+}
+document.getElementById('signinBtn').addEventListener('click',startSignIn);
+document.getElementById('signoutBtn').addEventListener('click',function(e){
+  e.preventDefault();
+  try{sessionStorage.removeItem(K_ID);}catch(err){}
+  hide(elIn);show(elOut);
+  msg('Signed out of this site — this tab has forgotten you. Your Row session at the House GitLab is its own thing; end it there with the second button whenever you want the full act.');
+});
+var params=new URLSearchParams(window.location.search);
+if(params.has('code')||params.has('error')){handleCallback(params);}
+else{
+  var raw=null;try{raw=sessionStorage.getItem(K_ID);}catch(e){}
+  if(raw){try{var c=JSON.parse(raw);if(c&&c.exp&&c.exp*1000>Date.now()){renderSignedIn(c);}else{try{sessionStorage.removeItem(K_ID);}catch(e){}}}catch(e){}}
+}
+})();
+</script>

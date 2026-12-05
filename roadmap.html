@@ -806,6 +806,15 @@ description: "The story of Navi — set down by Ciel, the Row's chronicler, who 
 </div>
 </details>
 
+<details class="tl-item">
+<summary><span class="tl-date">05 DEC 2026</span><span class="tl-title">Chapter 72 &#8212; The Un-Unfucked Build</span><span class="tl-tag">SHIPPED</span></summary>
+<div class="tl-body">
+<p><b>Shipped 05 Dec 2026 &#8212; Apex v0.10.1e.</b> The unfucked build's window never opened on the operator's own seat: the pull completed, and Apex launched in the browser while the launcher exited in silence. The shell, run directly, refused by name &#8212; and its words found two bugs in its own backend loader. It required a &#8220;WebKitGtk&#8221; namespace that does not exist (the WebKitGTK 6.0 namespace is <b>WebKit</b>), so the GTK 4 backend had never loaded anywhere; and it pinned Gtk 4.0 before that failure, so on a mixed seat the GTK 3 fallback died on the pin and the refusal reported the fallback's error, prescribing a cure that could not cure &#8212; the seat installed the complete 6.0 pair and the refusal came back byte-identical. The loader is rebuilt: it reads the seat's typelib catalogue without pinning a version, chooses the first complete pair (GTK 4 / WebKit 6.0, then GTK 3 / WebKit2 4.1), and requires that pair exactly once; a refusal now names the seat's real gaps, or the chosen pair's real failure. The 6.0 call shapes are audited against the real API, and the launcher runs the shell's own verify probe and speaks its verdict on the terminal &#8212; no more silent skip. The .deb is rebuilt beside the zip, staged for the house apt channel the moment the Rowhouse 1.2.1 publish frees it.</p>
+<p>Field proof owed: the window opening on the operator's mixed seat on the pull of v0.10.1e &#8212; both backend pairs complete there now, no installs needed &#8212; named in the release, not claimed by any bench.</p>
+<p class="tl-links"><a href="https://github.com/AlexKollar/Apex/releases/tag/v0.10.1e">Apex v0.10.1e &#8212; the release</a></p>
+</div>
+</details>
+
 </details>
 </div>
 </section>

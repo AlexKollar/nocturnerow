@@ -1,0 +1,71 @@
+---
+layout: default
+title: Log out of the Row
+permalink: /logout.html
+share_image: /share-logout.png
+noindex: true
+description: "Signing out of the Row, honestly: the passport office offers no log-out-everywhere switch, so this page is a tour — this site ends here, in place, and every other door gets a stop that names the exact control that ends its session."
+---
+<main class="wrap">
+<div class="hero">
+<p class="txhead">SIGNING OUT OF THE ROW — THE HONEST TOUR</p>
+<h1><span class="hglitch" data-text="A tour, not a switch."><span class="tagline-cursor">A tour, not a switch.</span></span></h1>
+<p class="sub">One key opens every door on the Row — but no key turns them all off at once. The House GitLab, the passport office behind One Login, offers no "log out everywhere" signal; that switch does not exist upstream, and this page will not pretend otherwise. What exists is a short walk: four stops, in the order that closes the act fastest. The first stop happens right here. The rest open in their own tabs and name the exact control to click — because a stop this page cannot make for you, it will not claim to have made.</p>
+</div>
+
+<section class="card" data-stop="site" style="margin:14px 0">
+<h2>Stop 0 — This site, here and now</h2>
+<p>This one is real the moment you press it: the tab forgets your name, your avatar, and your key's claims — the same forgetting the sign-in page's own sign-out performs — and word goes out on the Row's channel so the onboarding guide and any other Row tab showing you signed in update on the spot. Nothing is stored in a cookie or kept between visits; there is nothing else here to end.</p>
+<p><a class="btn solid" href="#" id="loStop0Btn">Sign out of this site — here, now</a></p>
+<p id="loStop0Status" style="margin-top:10px"></p>
+</section>
+
+<section class="card" data-stop="gitlab" style="margin:14px 0">
+<h2>Stop 1 — The House GitLab, the master stop</h2>
+<p>The passport office is the session every auto door reads. End it and the wave-through ends with it: the forum and the city will find no key in your hand and stop at their password doors, exactly as they do for a stranger. The office accepts no sign-out from another page — its own door is the only one — so this stop opens the office in a new tab and names the control:</p>
+<p><b>Your avatar, top-right → Sign out.</b></p>
+<p><a class="btn" href="https://git.nocturnerow.com/" target="_blank" rel="noopener">Open the House GitLab</a></p>
+<p>Opening the office does not sign you out; the click there does. When the office shows you its sign-in page again, this stop is done.</p>
+</section>
+
+<section class="card" data-stop="forum" style="margin:14px 0">
+<h2>Stop 2 — The forum</h2>
+<p>The forum keeps its own session — seven days on its clock, the same as the office's, aligned the night this page shipped — and it ends at its own control:</p>
+<p><b>Your avatar, top-right → Log Out.</b></p>
+<p><a class="btn" href="https://forum.nocturnerow.com/" target="_blank" rel="noopener">Open the forum</a></p>
+<p>Opening the forum does not sign you out; the click there does. When the forum greets you as a guest again, this stop is done.</p>
+</section>
+
+<section class="card" data-stop="rockport" style="margin:14px 0">
+<h2>Stop 3 — Rockport's web door</h2>
+<p>The city's web door keeps its own session too — seven days, aligned the same night — and its menu carries the control:</p>
+<p><b>The menu's Log Out button.</b></p>
+<p><a class="btn" href="https://rockport.nocturnerow.com:4043/" target="_blank" rel="noopener">Open Rockport</a></p>
+<p>Opening the city does not sign you out; the click there does. When the city's door shows you its sign-in page again, this stop is done. The desktop client and telnet were never part of One Login — they sign in with your game password directly and end when you close them, as they always have.</p>
+</section>
+
+<section>
+<h2>What this tour cannot do</h2>
+<p>Printed plainly, the way the Row prints its limits: GitLab CE's sign-in service publishes no end-session signal, so no page — this one included — can reach into the other doors and close them for you. Sessions already issued live on their own clocks until they expire or you end them at their stops; what Stop 1 buys you immediately is that no <i>new</i> door can wave you through. Walk all four stops and the act is closed everywhere it was ever opened. Skip one, and that one door still knows your name until its seven days run out. That is the whole truth of signing out of the Row — a tour, not a switch, and every stop on it real.</p>
+<p><a class="btn" href="/signin.html">Back to the sign-in page</a> <a class="btn" href="/onboarding.html">New operator onboarding</a></p>
+</section>
+</main>
+<script>
+(function(){
+"use strict";
+var K_ID="nr-row-id",K_STATE="nr-oidc-state",K_NONCE="nr-oidc-nonce",K_VER="nr-oidc-verifier";
+var bc=null;
+try{if('BroadcastChannel' in window)bc=new BroadcastChannel('nr-row');}catch(e){}
+var btn=document.getElementById('loStop0Btn');
+var status=document.getElementById('loStop0Status');
+function signedInHere(){try{var raw=sessionStorage.getItem(K_ID);if(!raw)return false;var c=JSON.parse(raw);return !!(c&&c.exp&&c.exp*1000>Date.now());}catch(e){return false;}}
+if(status&&!signedInHere())status.textContent="This tab is not signed in on this site — Stop 0 has nothing to end here. The other stops still stand, if their doors know you.";
+if(btn)btn.addEventListener('click',function(e){
+  e.preventDefault();
+  var had=signedInHere();
+  try{sessionStorage.removeItem(K_ID);sessionStorage.removeItem(K_STATE);sessionStorage.removeItem(K_NONCE);sessionStorage.removeItem(K_VER);}catch(err){}
+  try{if(bc)bc.postMessage({t:'out'});}catch(err){}
+  if(status)status.textContent=had?"Done — this tab has forgotten you, and the word has gone out to the guide and your other Row tabs. On to Stop 1: the office itself.":"This tab had already forgotten you — nothing was stored here to end. The other stops still stand, if their doors know you.";
+});
+})();
+</script>

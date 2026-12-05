@@ -33,13 +33,13 @@ description: "Sign in to Nocturne Row with your Row account — one login for th
 <a class="btn" href="https://git.nocturnerow.com" target="_blank" rel="noopener">House GitLab</a>
 </p>
 <p style="font-size:14.5px">The forum opens already signed in — the passport office vouches for you on arrival. Rockport's web door takes the key too: if you already hold a city account, link it once from the city's Row Login page — sign in with your game password first, then link — and the key opens it from then on. Your game password keeps working either way; linking adds a door, it removes none. Every door above opens in its own tab, so this page stays put as your home base.</p>
-<p><a class="btn sm" href="#" id="signoutBtn">Sign out of this site</a> <a class="btn sm" href="https://git.nocturnerow.com/sign_out" target="_blank" rel="noopener">End your Row session at House GitLab</a></p>
+<p><a class="btn sm" href="#" id="signoutBtn">Sign out of this site</a> <a class="btn sm" href="/logout.html">Log out of the Row — the full tour</a></p>
 </div>
 </section>
 
 <section>
 <h2 style="font-size:21px">About signing out — the honest version</h2>
-<p>Signing out here clears this tab's memory of you. It does <b>not</b> end your session at the House GitLab, and it doesn't sign you out of the forum or the game: every Row door keeps its own session, and the passport office offers no "log out everywhere" switch. We'd rather show you the one extra click — the second button above — than a button that lies about what it did.</p>
+<p>Signing out here clears this tab's memory of you. It does <b>not</b> end your session at the House GitLab, and it doesn't sign you out of the forum or the game: every Row door keeps its own session, and the passport office offers no "log out everywhere" switch. We'd rather walk you through the real thing than hand you a button that lies about what it did — so the Row keeps a <a href="/logout.html">logout tour</a>: this site ends in place, and every other door gets a stop that names the exact control that ends its session, the office's own sign-out included.</p>
 <p>And if the passport office is ever dark — the house box down, the Row having one of its nights — new sign-ins wait for it, but nothing already open closes, and the forum and Rockport still take their own passwords. The front door is never the only door.</p>
 </section>
 </main>
@@ -147,7 +147,7 @@ document.getElementById('signoutBtn').addEventListener('click',function(e){
   try{sessionStorage.removeItem(K_ID);}catch(err){}
   ping('out');
   hide(elIn);show(elOut);
-  msg('Signed out of this site — this tab has forgotten you. Your Row session at the House GitLab is its own thing; end it there with the second button whenever you want the full act.');
+  msg('Signed out of this site — this tab has forgotten you. Your Row session at the House GitLab is its own thing; the logout tour walks every door when you want the full act.');
 });
 var params=new URLSearchParams(window.location.search);
 if(params.has('code')||params.has('error')){handleCallback(params);}

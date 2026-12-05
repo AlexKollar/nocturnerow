@@ -1,0 +1,326 @@
+---
+layout: default
+title: The Mesh, Live
+permalink: /mesh-viewer.html
+share_image: /share-mesh-viewer.png
+description: "The Rockport Mesh, drawn as it actually is — every node on the gateway-signed roster, the awake ones lit, the sleeping ones gone to embers. A live cloud you can turn in your hands, fed by the founding gateway's own records."
+---
+<main class="wrap">
+<div class="hero">
+<p class="txhead">APEX | MESH — THE SKY OVER THE ROW</p>
+<h1><span class="hglitch" data-text="The Mesh, live."><span id="mv-tagline" class="tagline-cursor">The Mesh, live.</span></span></h1>
+<p class="sub">Every node on the Rockport Mesh roster, drawn as it actually is. The awake ones burn bone-white and teal; the sleeping ones have gone to embers. Drag to turn the sky. It is fed by the founding gateway's own records, refreshed every few minutes — nothing here is staged.</p>
+<p class="mv-counts" id="mvCounts">Reading the sky…</p>
+</div>
+<section>
+<style>
+.mv-counts{margin-top:16px;color:var(--muted);font-size:14.5px;letter-spacing:.03em}
+.mv-counts b{color:var(--text)}
+.mv-stage{position:relative;margin:10px auto 4px;max-width:900px;border:1px solid var(--line);border-radius:14px;background:radial-gradient(120% 90% at 50% 40%, #0a1210 0%, #05080d 62%, #030509 100%);overflow:hidden}
+.mv-stage canvas{display:block;width:100%;height:min(62vh,560px);touch-action:none;cursor:grab}
+.mv-stage canvas:active{cursor:grabbing}
+.mv-legend{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;color:var(--muted);font-size:13px;margin:12px auto 2px;max-width:900px}
+.mv-legend .sw{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:0}
+.mv-note{max-width:760px;margin:18px auto 0;color:var(--muted);font-size:14.5px;line-height:1.65}
+.mv-note b{color:var(--text)}
+.mv-roster{max-width:900px;margin:26px auto 0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.mv-roster table{width:100%;border-collapse:collapse;font-size:14px}
+.mv-roster th,.mv-roster td{padding:9px 14px;text-align:left;border-bottom:1px solid var(--line)}
+.mv-roster th{color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.mv-roster tr:last-child td{border-bottom:none}
+.mv-roster .st-live{color:#2dd4bf}
+.mv-roster .st-dormant{color:#a06a3a}
+.mv-roster td.seen{color:var(--muted)}
+</style>
+<div class="mv-stage"><canvas id="mvCanvas" role="img" aria-label="A slowly turning cloud of nodes: the Rockport Mesh roster rendered in 3D. Neo-Arcadia, the founding gateway, sits at the heart; awake nodes glow, sleeping nodes are dim embers."></canvas></div>
+<div class="mv-legend">
+<span><span class="sw" style="background:#e6edf3;box-shadow:0 0 7px #2dd4bf"></span>Awake — heard from within the last 30 minutes</span>
+<span><span class="sw" style="background:#8a4d1d"></span>Asleep — on the roster, gone quiet</span>
+<span><span class="sw" style="background:#2dd4bf"></span>A pulse — the gateway's ledger recording the Mesh at work</span>
+</div>
+<p class="mv-note"><b>A pulse is not decoration.</b> It fires only when the gateway's own ledger records the Mesh doing something — a node waking up, or a borrow being served along that road. A quiet sky means a quiet Mesh. This is the Mesh <b>as seen from its founding gateway</b>, Neo-Arcadia: every road drawn here runs to the gateway, because that is where the record is kept. Membership is the signed roster itself — a node does not leave the sky by sleeping, and it is never drawn awake on a guess.</p>
+<div class="mv-roster" id="mvRoster" hidden>
+<table>
+<thead><tr><th>Node</th><th>Kind</th><th>State</th><th>Last heard</th></tr></thead>
+<tbody id="mvRosterBody"></tbody>
+</table>
+</div>
+<p style="margin-top:26px"><a class="btn" href="/mesh.html">How the Mesh works</a> <a class="btn solid" href="/rockport-mesh.html">Join Rockport Mesh</a></p>
+</section>
+</main>
+<script>
+(function(){
+"use strict";
+var FEED = "/mesh-roster.json";
+var canvas = document.getElementById("mvCanvas");
+var ctx = canvas.getContext("2d");
+var countsEl = document.getElementById("mvCounts");
+var rosterBox = document.getElementById("mvRoster");
+var rosterBody = document.getElementById("mvRosterBody");
+var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var feed = null, nodes = [], edges = [], pulses = [];
+var byId = {};
+var lastEventTs = 0;
+var rotY = 0.6, rotX = -0.35, zoom = 1.0;
+var dragging = false, lastPX = 0, lastPY = 0, hover = null;
+var W = 0, H = 0, DPR = 1;
+
+function makeSprite(color, core){
+  var s = document.createElement("canvas"); s.width = s.height = 64;
+  var c = s.getContext("2d");
+  var g = c.createRadialGradient(32,32,0,32,32,32);
+  g.addColorStop(0, core); g.addColorStop(0.25, color); g.addColorStop(1, "rgba(0,0,0,0)");
+  c.fillStyle = g; c.fillRect(0,0,64,64);
+  return s;
+}
+var sprLive = makeSprite("rgba(45,212,191,0.55)", "rgba(230,237,243,1)");
+var sprEmber = makeSprite("rgba(138,77,29,0.5)", "rgba(196,110,44,0.9)");
+var sprGw = makeSprite("rgba(45,212,191,0.8)", "rgba(230,237,243,1)");
+
+function ago(ts, now){
+  if(!ts) return "never";
+  var s = Math.max(0, now - ts);
+  if(s < 90) return "just now";
+  if(s < 5400) return Math.round(s/60) + " min ago";
+  if(s < 172800) return Math.round(s/3600) + " h ago";
+  return Math.round(s/86400) + " d ago";
+}
+function stateOf(n, now){
+  if(n.kind === "gateway") return "live";
+  if(!n.lastSeen) return "dormant";
+  return (now - n.lastSeen <= feed.liveWindowSec) ? "live" : "dormant";
+}
+function settle(){
+  var i, j, a, b, iter, dx, dy, dz, d2, d, f;
+  for(iter = 0; iter < 140; iter++){
+    for(i = 0; i < nodes.length; i++){
+      a = nodes[i]; if(a.kind === "gateway") continue;
+      for(j = i + 1; j < nodes.length; j++){
+        b = nodes[j];
+        dx = a.x - b.x; dy = a.y - b.y; dz = a.z - b.z;
+        d2 = dx*dx + dy*dy + dz*dz + 0.01; d = Math.sqrt(d2);
+        f = 900 / (d2 * d);
+        if(b.kind !== "gateway"){ b.x -= dx * f; b.y -= dy * f; b.z -= dz * f; }
+        a.x += dx * f; a.y += dy * f; a.z += dz * f;
+      }
+    }
+    for(i = 0; i < edges.length; i++){
+      a = byId[edges[i].a]; b = byId[edges[i].b]; if(!a || !b) continue;
+      dx = b.x - a.x; dy = b.y - a.y; dz = b.z - a.z;
+      d = Math.sqrt(dx*dx + dy*dy + dz*dz) + 0.001;
+      f = (d - 130) / d * 0.02;
+      if(a.kind !== "gateway"){ a.x += dx * f; a.y += dy * f; a.z += dz * f; }
+      if(b.kind !== "gateway"){ b.x -= dx * f; b.y -= dy * f; b.z -= dz * f; }
+    }
+    for(i = 0; i < nodes.length; i++){
+      a = nodes[i]; if(a.kind === "gateway") continue;
+      a.x *= 0.995; a.y *= 0.995; a.z *= 0.995;
+    }
+  }
+}
+function firePulse(nodeId, type){
+  var n = byId[nodeId]; if(!n || n.kind === "gateway") return;
+  var gw = null;
+  nodes.forEach(function(x){ if(x.kind === "gateway") gw = x; });
+  if(!gw) return;
+  pulses.push({ a: type === "woke" ? n : gw, b: type === "woke" ? gw : n,
+                t0: performance.now(), dur: 1400, type: type });
+}
+function applyFeed(data, first){
+  feed = data;
+  var now = Math.floor(Date.now() / 1000);
+  var seen = {};
+  data.nodes.forEach(function(n){
+    seen[n.id] = true;
+    var ex = byId[n.id];
+    if(ex){ ex.label = n.label; ex.kind = n.kind; ex.lastSeen = n.lastSeen; }
+    else{
+      var th = Math.random() * Math.PI * 2, ph = Math.acos(2 * Math.random() - 1), r = 120 + Math.random() * 60;
+      var node = { id: n.id, label: n.label, kind: n.kind, lastSeen: n.lastSeen,
+        x: r * Math.sin(ph) * Math.cos(th), y: r * Math.sin(ph) * Math.sin(th), z: r * Math.cos(ph) };
+      if(n.kind === "gateway"){ node.x = 0; node.y = 0; node.z = 0; }
+      nodes.push(node); byId[n.id] = node;
+    }
+  });
+  nodes = nodes.filter(function(n){ return seen[n.id]; });
+  byId = {}; nodes.forEach(function(n){ byId[n.id] = n; });
+  edges = data.edges || [];
+  if(first){
+    settle();
+    var cutoff = now - 120;
+    (data.events || []).forEach(function(ev){
+      if(ev.ts >= cutoff) firePulse(ev.node, ev.type);
+      if(ev.ts > lastEventTs) lastEventTs = ev.ts;
+    });
+  } else {
+    (data.events || []).forEach(function(ev){
+      if(ev.ts > lastEventTs){ firePulse(ev.node, ev.type); lastEventTs = ev.ts; }
+    });
+  }
+  renderCounts(now);
+  renderRoster(now);
+}
+function renderCounts(now){
+  if(!feed) return;
+  var live = nodes.filter(function(n){ return stateOf(n, now) === "live"; }).length;
+  countsEl.innerHTML = "<b>" + nodes.length + "</b> nodes on the roster · <b>" + live +
+    "</b> awake now · feed read at the gateway, updated " +
+    new Date(feed.generatedTs * 1000).toISOString().slice(11, 19) + " UTC";
+}
+function renderRoster(now){
+  if(!feed) return;
+  var rows = nodes.slice().sort(function(a, b){
+    var ga = a.kind === "gateway" ? 0 : 1, gb = b.kind === "gateway" ? 0 : 1;
+    if(ga !== gb) return ga - gb;
+    var sa = stateOf(a, now) === "live" ? 0 : 1, sb = stateOf(b, now) === "live" ? 0 : 1;
+    if(sa !== sb) return sa - sb;
+    return (b.lastSeen || 0) - (a.lastSeen || 0);
+  }).map(function(n){
+    var st = stateOf(n, now);
+    return "<tr><td>" + n.label + "</td><td>" + (n.kind === "gateway" ? "Gateway — Node № 001" : "Seat") +
+      "</td><td class=\"st-" + st + "\">" + (st === "live" ? "Awake" : "Asleep") +
+      "</td><td class=\"seen\">" + (n.kind === "gateway" ? "this record's keeper" : ago(n.lastSeen, now)) + "</td></tr>";
+  }).join("");
+  rosterBody.innerHTML = rows;
+  rosterBox.hidden = false;
+}
+function resize(){
+  var r = canvas.getBoundingClientRect();
+  DPR = Math.min(window.devicePixelRatio || 1, 2);
+  W = r.width; H = r.height;
+  canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
+}
+function project(n){
+  var cx = Math.cos(rotX), sx = Math.sin(rotX), cy = Math.cos(rotY), sy = Math.sin(rotY);
+  var x = n.x * cy + n.z * sy, z = -n.x * sy + n.z * cy;
+  var y = n.y * cx - z * sx; z = n.y * sx + z * cx;
+  var fov = 620, s = (fov / (fov + z)) * zoom;
+  return { x: W / 2 + x * s, y: H / 2 + y * s, s: s, z: z };
+}
+function draw(nowMs){
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  if(!nodes.length){
+    ctx.fillStyle = "#9fb0c1"; ctx.font = "15px sans-serif"; ctx.textAlign = "center";
+    ctx.fillText("The sky has not answered yet.", W / 2, H / 2);
+    return;
+  }
+  var now = Math.floor(Date.now() / 1000);
+  var pts = {};
+  nodes.forEach(function(n){ pts[n.id] = project(n); });
+  var es = edges.slice().sort(function(e1, e2){
+    return (pts[e2.a].z + pts[e2.b].z) - (pts[e1.a].z + pts[e1.b].z);
+  });
+  es.forEach(function(e){
+    var a = pts[e.a], b = pts[e.b]; if(!a || !b) return;
+    var bothLive = stateOf(byId[e.a], now) === "live" && stateOf(byId[e.b], now) === "live";
+    ctx.strokeStyle = e.kind === "borrow"
+      ? (bothLive ? "rgba(45,212,191,0.4)" : "rgba(45,212,191,0.13)")
+      : "rgba(159,176,193,0.13)";
+    ctx.lineWidth = e.kind === "borrow" ? 1.3 : 1;
+    ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+  });
+  pulses = pulses.filter(function(p){ return nowMs - p.t0 < p.dur; });
+  pulses.forEach(function(p){
+    var pa = project(p.a), pb = project(p.b);
+    var t = (nowMs - p.t0) / p.dur;
+    for(var k = 0; k < 4; k++){
+      var tt = t - k * 0.045; if(tt < 0 || tt > 1) continue;
+      var x = pa.x + (pb.x - pa.x) * tt, y = pa.y + (pb.y - pa.y) * tt;
+      ctx.globalAlpha = (1 - k * 0.22) * (t < 0.85 ? 1 : (1 - t) / 0.15);
+      ctx.fillStyle = "#2dd4bf";
+      ctx.beginPath(); ctx.arc(x, y, (k === 0 ? 3.4 : 2.2) * pa.s, 0, 6.2832); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+  });
+  var ns = nodes.slice().sort(function(a, b){ return pts[b.id].z - pts[a.id].z; });
+  ns.forEach(function(n){
+    var p = pts[n.id], st = stateOf(n, now), R;
+    if(n.kind === "gateway"){
+      R = 15 * p.s;
+      ctx.drawImage(sprGw, p.x - R * 2.2, p.y - R * 2.2, R * 4.4, R * 4.4);
+      ctx.strokeStyle = "#2dd4bf"; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(p.x, p.y, R, 0, 6.2832); ctx.stroke();
+      ctx.fillStyle = "#e6edf3";
+      ctx.beginPath(); ctx.arc(p.x, p.y, 3.4 * p.s, 0, 6.2832); ctx.fill();
+    } else if(st === "live"){
+      R = 10 * p.s;
+      ctx.drawImage(sprLive, p.x - R * 2, p.y - R * 2, R * 4, R * 4);
+      ctx.fillStyle = "#e6edf3";
+      ctx.beginPath(); ctx.arc(p.x, p.y, 3 * p.s, 0, 6.2832); ctx.fill();
+    } else {
+      R = 7 * p.s;
+      ctx.drawImage(sprEmber, p.x - R * 2, p.y - R * 2, R * 4, R * 4);
+      ctx.fillStyle = "rgba(196,110,44,0.85)";
+      ctx.beginPath(); ctx.arc(p.x, p.y, 2.1 * p.s, 0, 6.2832); ctx.fill();
+    }
+    if(n.kind === "gateway" || st === "live" || hover === n){
+      ctx.font = "600 " + Math.max(11, 12 * p.s) + "px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillStyle = n.kind === "gateway" ? "#2dd4bf" : "rgba(230,237,243,0.92)";
+      ctx.fillText(n.label, p.x, p.y + (n.kind === "gateway" ? 30 : 22) * p.s + 8);
+    }
+  });
+}
+var running = true, lastFrame = 0;
+function loop(ts){
+  if(!running) return;
+  requestAnimationFrame(loop);
+  if(ts - lastFrame < 33) return;
+  lastFrame = ts;
+  if(!dragging && !reduceMotion) rotY += 0.0016;
+  draw(ts);
+}
+function loadFeed(first){
+  fetch(FEED, { cache: "no-store" }).then(function(r){ return r.json(); }).then(function(d){
+    applyFeed(d, first);
+  }).catch(function(){
+    if(first && !feed){
+      countsEl.textContent = "The feed is quiet — the gateway's record could not be read just now. The sky will try again shortly.";
+    }
+  });
+}
+canvas.addEventListener("pointerdown", function(e){
+  dragging = true; lastPX = e.clientX; lastPY = e.clientY;
+  canvas.setPointerCapture(e.pointerId);
+});
+canvas.addEventListener("pointermove", function(e){
+  if(dragging){
+    rotY += (e.clientX - lastPX) * 0.005;
+    rotX += (e.clientY - lastPY) * 0.005;
+    rotX = Math.max(-1.2, Math.min(1.2, rotX));
+    lastPX = e.clientX; lastPY = e.clientY;
+  } else {
+    var r = canvas.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top, best = null, bd = 26;
+    nodes.forEach(function(n){
+      var p = project(n), d = Math.hypot(p.x - mx, p.y - my);
+      if(d < bd){ bd = d; best = n; }
+    });
+    hover = best;
+    canvas.style.cursor = best ? "pointer" : "grab";
+  }
+});
+["pointerup", "pointercancel", "pointerleave"].forEach(function(ev){
+  canvas.addEventListener(ev, function(){ dragging = false; if(ev === "pointerleave") hover = null; });
+});
+canvas.addEventListener("wheel", function(e){
+  e.preventDefault();
+  zoom = Math.max(0.55, Math.min(2.2, zoom * (e.deltaY < 0 ? 1.08 : 0.93)));
+}, { passive: false });
+document.addEventListener("visibilitychange", function(){
+  if(document.hidden){ running = false; }
+  else if(!running){ running = true; requestAnimationFrame(loop); }
+});
+window.addEventListener("resize", resize);
+resize();
+loadFeed(true);
+requestAnimationFrame(loop);
+setInterval(function(){ loadFeed(false); }, 60000);
+setInterval(function(){
+  if(feed){ var now = Math.floor(Date.now() / 1000); renderCounts(now); renderRoster(now); }
+}, 30000);
+})();
+</script>
+<script>
+(function(){var el=document.getElementById('mv-tagline');if(!el)return;var text='The Mesh, live.';if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var i=0;el.textContent='';el.parentNode.setAttribute('data-text','');el.parentNode.classList.add('typing');function tick(){var s=text.slice(0,i);el.textContent=s;el.parentNode.setAttribute('data-text',s);if(i<text.length){i++;setTimeout(tick,55+Math.random()*70);}else{el.parentNode.classList.remove('typing');}}setTimeout(tick,400);})();
+</script>

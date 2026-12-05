@@ -73,7 +73,7 @@ var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches
 var feed = null, nodes = [], edges = [], pulses = [];
 var byId = {};
 var lastEventTs = 0;
-var rotY = 0.6, rotX = -0.35, zoom = 1.0;
+var rotY = 0.6, rotX = -0.35, zoom = 1.0, fitZ = 1;
 var dragging = false, lastPX = 0, lastPY = 0, hover = null;
 var W = 0, H = 0, DPR = 1;
 
@@ -201,12 +201,13 @@ function resize(){
   DPR = Math.min(window.devicePixelRatio || 1, 2);
   W = r.width; H = r.height;
   canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
+  fitZ = Math.min(W / 900, H / 560) || 1;
 }
 function project(n){
   var cx = Math.cos(rotX), sx = Math.sin(rotX), cy = Math.cos(rotY), sy = Math.sin(rotY);
   var x = n.x * cy + n.z * sy, z = -n.x * sy + n.z * cy;
   var y = n.y * cx - z * sx; z = n.y * sx + z * cx;
-  var fov = 620, s = (fov / (fov + z)) * zoom;
+  var fov = 620, s = (fov / (fov + z)) * zoom * fitZ;
   return { x: W / 2 + x * s, y: H / 2 + y * s, s: s, z: z };
 }
 function draw(nowMs){

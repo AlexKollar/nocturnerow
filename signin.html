@@ -15,7 +15,7 @@ description: "Sign in to Nocturne Row with your Row account — one login for th
 <div id="stateOut">
 <p>The button takes you to the House GitLab to sign in — approved once there, you're approved everywhere the Row keeps a door. No new password for this site; the site never sees one.</p>
 <p><a class="btn solid" href="#" id="signinBtn">Sign in with Nocturne Row</a></p>
-<p style="font-size:14.5px">No Row account yet? That same GitLab page is the application desk: apply with any email, confirm it, and once a Rogue approves you, the account you made is the key to every door on this page.</p>
+<p style="font-size:14.5px">No Row account yet? Make one yourself at the <a href="https://git.nocturnerow.com/users/sign_up" target="_blank" rel="noopener">House GitLab sign-up page</a> — an email you actually read, confirm it, and the account is live: no application, no waiting on anyone's approval. The key you make opens every door on this page.</p>
 </div>
 
 <div id="stateIn" style="display:none">
@@ -28,12 +28,12 @@ description: "Sign in to Nocturne Row with your Row account — one login for th
 </div>
 <h3 style="margin-top:26px">Your doors</h3>
 <p>
-<a class="btn" href="https://forum.nocturnerow.com">Forum</a>
-<a class="btn" href="https://rockport.nocturnerow.com:4043/">Rockport — web play</a>
-<a class="btn" href="https://git.nocturnerow.com">House GitLab</a>
+<a class="btn" href="https://forum.nocturnerow.com" target="_blank" rel="noopener">Forum</a>
+<a class="btn" href="https://rockport.nocturnerow.com:4043/" target="_blank" rel="noopener">Rockport — web play</a>
+<a class="btn" href="https://git.nocturnerow.com" target="_blank" rel="noopener">House GitLab</a>
 </p>
-<p style="font-size:14.5px">The forum opens already signed in — the passport office vouches for you on arrival. Rockport's web door joins One Login in the next phase; until then it takes its own password, exactly as it always has.</p>
-<p><a class="btn sm" href="#" id="signoutBtn">Sign out of this site</a> <a class="btn sm" href="https://git.nocturnerow.com/sign_out">End your Row session at House GitLab</a></p>
+<p style="font-size:14.5px">The forum opens already signed in — the passport office vouches for you on arrival. Rockport's web door takes the key too: if you already hold a city account, link it once from the city's Row Login page — sign in with your game password first, then link — and the key opens it from then on. Your game password keeps working either way; linking adds a door, it removes none. Every door above opens in its own tab, so this page stays put as your home base.</p>
+<p><a class="btn sm" href="#" id="signoutBtn">Sign out of this site</a> <a class="btn sm" href="https://git.nocturnerow.com/sign_out" target="_blank" rel="noopener">End your Row session at House GitLab</a></p>
 </div>
 </section>
 
@@ -51,6 +51,19 @@ var CLIENT_ID="2e6ee8b2aa63670d85978abdf1af55c83477c2f871f081aa9cab62a68895f230"
 var REDIRECT="https://nocturnerow.com/signin.html";
 var K_ID="nr-row-id",K_STATE="nr-oidc-state",K_NONCE="nr-oidc-nonce",K_VER="nr-oidc-verifier";
 var elOut=document.getElementById('stateOut'),elIn=document.getElementById('stateIn'),elMsg=document.getElementById('signinMsg');
+var bcRow=null;
+function ping(t){try{if(bcRow)bcRow.postMessage({t:t});}catch(e){}}
+try{
+  if('BroadcastChannel' in window){
+    bcRow=new BroadcastChannel('nr-row');
+    bcRow.onmessage=function(ev){
+      if(!ev.data||ev.data.t!=='ask')return;
+      var raw=null;try{raw=sessionStorage.getItem(K_ID);}catch(e){}
+      if(!raw)return;
+      try{var c=JSON.parse(raw);if(c&&c.exp&&c.exp*1000>Date.now())ping('in');}catch(e){}
+    };
+  }
+}catch(e){}
 function show(el){el.style.display='';}
 function hide(el){el.style.display='none';}
 function msg(html){elMsg.innerHTML=html;show(elMsg);}
@@ -124,6 +137,7 @@ function handleCallback(params){
     var keep={sub:claims.sub,name:claims.name||null,nickname:claims.nickname||null,picture:claims.picture||null,exp:claims.exp};
     try{sessionStorage.setItem(K_ID,JSON.stringify(keep));}catch(e){}
     renderSignedIn(keep);
+    ping('in');
   })
   .catch(function(e){fail('Reason: <b>'+esc(e&&e.message?e.message:'the passport office did not answer')+'</b>.');});
 }
@@ -131,6 +145,7 @@ document.getElementById('signinBtn').addEventListener('click',startSignIn);
 document.getElementById('signoutBtn').addEventListener('click',function(e){
   e.preventDefault();
   try{sessionStorage.removeItem(K_ID);}catch(err){}
+  ping('out');
   hide(elIn);show(elOut);
   msg('Signed out of this site — this tab has forgotten you. Your Row session at the House GitLab is its own thing; end it there with the second button whenever you want the full act.');
 });

@@ -11,28 +11,33 @@ description: "New to the Row? One account — the house GitLab login — opens t
 <h1><span class="hglitch" data-text="One key. Every door."><span id="onboarding-tagline" class="tagline-cursor">One key. Every door.</span></span></h1>
 <p class="sub">The Row keeps one key now: a single account at the House GitLab — the Row's passport office. It opens this site, the forum, and Rockport's web door. This page is the whole setup, in order: get the key, sign in here, link the forum, link the city. Ten minutes, once, and you never juggle three passwords for the Row again.</p>
 </div>
-<section>
+<div id="obProgress" class="card" style="display:none;margin:14px 0;box-shadow:inset 3px 0 0 var(--accent)">
+<h3>You're in — Steps 1 and 2 are done</h3>
+<p>Word reached this tab that you're signed in on the Row: your key exists, and it works. Your doors are open on the sign-in page, in the other tab. What remains is the linking, below — the forum in Step 3, the city in Step 4.</p>
+</div>
+<section id="step1">
 <h2>Step 1 — Get your key</h2>
-<p>Your key is an account at the <a href="https://git.nocturnerow.com">House GitLab</a> — git.nocturnerow.com. That is where the Row's work lives, and it is the office every other door checks with.</p>
-<p><b>If you don't have one yet:</b> go to the <a href="https://git.nocturnerow.com/users/sign_up">sign-up page</a> and make one yourself, with an email you actually read. Confirm the email when the message arrives and the account is live — no application, no interview, no waiting on anyone's approval. The account you make is the key to every door on this page.</p>
+<p>Your key is an account at the <a href="https://git.nocturnerow.com" target="_blank" rel="noopener">House GitLab</a> — git.nocturnerow.com. That is where the Row's work lives, and it is the office every other door checks with. Every link on this page opens in its own tab, by the way — this guide stays right where you left it.</p>
+<p><b>If you don't have one yet:</b> go to the <a href="https://git.nocturnerow.com/users/sign_up" target="_blank" rel="noopener">sign-up page</a> and make one yourself, with an email you actually read. Confirm the email when the message arrives and the account is live — no application, no interview, no waiting on anyone's approval. The account you make is the key to every door on this page. When it's made, come back to this tab — Step 2 takes ten seconds, and this page marks the steps done itself once you're signed in.</p>
 <div class="card" style="margin:14px 0;box-shadow:inset 3px 0 0 #ff2a6d">
 <h3>One key, held at the house's pleasure</h3>
 <p>Anyone may make a key. The house reserves the right to revoke one. Your account is yours to use — and it stays the Row's to take back if it's abused, borrowed, or left lying around. That's the whole bargain, printed here before you sign up, not discovered after.</p>
 </div>
 <p><b>Guard it like a key.</b> While you're in the GitLab settings, turn on two-factor authentication. One key that opens everything deserves a second lock.</p>
-<p><a class="btn solid" href="https://git.nocturnerow.com/users/sign_up">Make your Row account</a> <a class="btn" href="https://git.nocturnerow.com">House GitLab</a></p>
+<p><a class="btn solid" href="https://git.nocturnerow.com/users/sign_up" target="_blank" rel="noopener">Make your Row account</a> <a class="btn" href="https://git.nocturnerow.com" target="_blank" rel="noopener">House GitLab</a></p>
 </section>
-<section>
+<section id="step2">
 <h2>Step 2 — Sign in on this site</h2>
-<p>With the key in hand, this site's own door is one click: the <a href="/signin.html">Sign in</a> page sends you to the House GitLab, you sign in there, and you come back signed in — name and avatar in the nav, member doors open. This site never sees your password and keeps nothing but one tab's worth of memory; the passport office does the checking.</p>
-<p><a class="btn solid" href="/signin.html">Sign in to the Row</a></p>
+<p>With the key in hand, this site's own door is one click: the <a href="/signin.html" target="_blank" rel="noopener">Sign in</a> page sends you to the House GitLab, you sign in there, and you come back signed in — name and avatar in the nav, member doors open. This site never sees your password and keeps nothing but one tab's worth of memory; the passport office does the checking.</p>
+<p>The button opens the sign-in page in a <b>new tab</b>. Finish signing in over there and that tab becomes your home base — your name, your avatar, your doors, all presented. This page hears the news on its own and marks Steps 1 and 2 done up top; no refresh, no coming back to check a box.</p>
+<p><a class="btn solid" id="obSigninBtn" href="/signin.html" target="_blank" rel="noopener">Sign in to the Row</a></p>
 </section>
 <section>
 <h2>Step 3 — Link the forum</h2>
-<p>If you already have a <a href="https://forum.nocturnerow.com">forum</a> account, link it once and the key opens it too. Same account afterwards — same name, same posts, same trust level. Nothing is replaced; a door is added.</p>
+<p>If you already have a <a href="https://forum.nocturnerow.com" target="_blank" rel="noopener">forum</a> account, link it once and the key opens it too. Same account afterwards — same name, same posts, same trust level. Nothing is replaced; a door is added.</p>
 <div class="posts">
 <div class="post"><p class="excerpt">1. Sign in to the forum the way you always have, with your forum password.<br>
-2. Go to <b>Preferences → Account → Connected Accounts</b> (<a href="https://forum.nocturnerow.com/my/preferences/account">straight there</a>).<br>
+2. Go to <b>Preferences → Account → Connected Accounts</b> (<a href="https://forum.nocturnerow.com/my/preferences/account" target="_blank" rel="noopener">straight there</a>).<br>
 3. Click <b>Connect</b> next to <b>Nocturne Row</b>.<br>
 4. You'll land on the House GitLab sign-in — the browser tab may say "Sign in · GitLab"; that's normal. Sign in with your key.<br>
 5. You'll come back to a confirmation box naming your forum account. <b>Click Connect in that box.</b></p></div>
@@ -45,13 +50,13 @@ description: "New to the Row? One account — the house GitLab login — opens t
 </section>
 <section>
 <h2>Step 4 — Link Rockport</h2>
-<p><a href="https://rockport.nocturnerow.com:4043/">Rockport</a>'s web door takes the key too. Which path is yours depends on what you already hold:</p>
+<p><a href="https://rockport.nocturnerow.com:4043/" target="_blank" rel="noopener">Rockport</a>'s web door takes the key too. Which path is yours depends on what you already hold:</p>
 <h3 style="margin-top:18px">You already have a Rockport account</h3>
-<p>Sign in at the <a href="https://rockport.nocturnerow.com:4043/auth/login/">web door</a> with your game password, as always. Open the <a href="https://rockport.nocturnerow.com:4043/oidc/link/">Row Login page</a>, choose <b>Link</b>, and sign in with your key. The link binds to the account you were already signed in to — the two sign-ins are the proof of ownership. If your key's email matches your Rockport account's email, there's a shorter road: sign in with the <b>Sign in with Nocturne Row</b> button and the city will offer the link — read the name, make sure it's yours, and confirm. Don't leave the offer sitting; a pending link goes stale in about 10 minutes, same as the forum's.</p>
+<p>Sign in at the <a href="https://rockport.nocturnerow.com:4043/auth/login/" target="_blank" rel="noopener">web door</a> with your game password, as always. Open the <a href="https://rockport.nocturnerow.com:4043/oidc/link/" target="_blank" rel="noopener">Row Login page</a>, choose <b>Link</b>, and sign in with your key. The link binds to the account you were already signed in to — the two sign-ins are the proof of ownership. If your key's email matches your Rockport account's email, there's a shorter road: sign in with the <b>Sign in with Nocturne Row</b> button and the city will offer the link — read the name, make sure it's yours, and confirm. Don't leave the offer sitting; a pending link goes stale in about 10 minutes, same as the forum's.</p>
 <h3 style="margin-top:18px">Brand new to the city</h3>
 <p>Sign in with the <b>Sign in with Nocturne Row</b> button and the city makes your account and your first character from your key. Then it will ask you to <b>set a game password</b> — do it, even if you mostly play in the browser. The desktop client and telnet sign in with that password directly; there is no browser to redirect, so the password is your side door, and it works even on a night the passport office can't be reached. For the same reason, the city won't let an account unlink its key until a game password exists: an account with no password and no key would have no way back in at all.</p>
 <p>Either way, finish with the whole ceremony: sign out, sign back in with the Row button, and watch it land on your account and your character. That's the link, proven.</p>
-<p><a class="btn solid" href="https://rockport.nocturnerow.com:4043/auth/login/">Rockport web door</a> <a class="btn" href="https://rockport.nocturnerow.com:4043/oidc/link/">Row Login — link page</a></p>
+<p><a class="btn solid" href="https://rockport.nocturnerow.com:4043/auth/login/" target="_blank" rel="noopener">Rockport web door</a> <a class="btn" href="https://rockport.nocturnerow.com:4043/oidc/link/" target="_blank" rel="noopener">Row Login — link page</a></p>
 </section>
 <section>
 <h2>What the key does not open</h2>
@@ -65,9 +70,43 @@ description: "New to the Row? One account — the house GitLab login — opens t
 </section>
 <section>
 <h2>Already tangled?</h2>
-<p>If you think you may have ended up with two accounts on a surface — an old one and a fresh one the key made — <b>don't try to fix it by making a third</b>. Accounts here are linked, never silently merged, and a tangle gets untangled by a person, with your history kept whole. Knock on the <a href="https://discord.nocturnerow.com">Discord</a> door and ask for a Rogue; bring the names of both accounts and which one holds your posts or your character.</p>
+<p>If you think you may have ended up with two accounts on a surface — an old one and a fresh one the key made — <b>don't try to fix it by making a third</b>. Accounts here are linked, never silently merged, and a tangle gets untangled by a person, with your history kept whole. Knock on the <a href="https://discord.nocturnerow.com" target="_blank" rel="noopener">Discord</a> door and ask for a Rogue; bring the names of both accounts and which one holds your posts or your character.</p>
 </section>
 </main>
 <script>
 (function(){var el=document.getElementById('onboarding-tagline');if(!el)return;var text='One key. Every door.';if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var i=0;el.textContent='';el.parentNode.setAttribute('data-text','');el.parentNode.classList.add('typing');function tick(){var s=text.slice(0,i);el.textContent=s;el.parentNode.setAttribute('data-text',s);if(i<text.length){i++;setTimeout(tick,55+Math.random()*70);}else{el.parentNode.classList.remove('typing');}}setTimeout(tick,400);})();
+</script>
+<script>
+(function(){
+"use strict";
+var K_ID="nr-row-id";
+var card=document.getElementById('obProgress');
+var secs={},heads={};
+['step1','step2'].forEach(function(id){var s=document.getElementById(id);if(!s)return;secs[id]=s;var h=s.querySelector('h2');if(h)heads[id]=h.textContent;});
+var done=false;
+function ownTabIn(){try{var raw=sessionStorage.getItem(K_ID);if(!raw)return false;var c=JSON.parse(raw);return !!(c&&c.exp&&c.exp*1000>Date.now());}catch(e){return false;}}
+function markDone(){
+  if(done)return;done=true;
+  if(card)card.style.display='';
+  for(var id in secs){var h=secs[id].querySelector('h2');if(h&&heads[id])h.textContent='✓ '+heads[id];secs[id].style.opacity='.72';}
+  var b=document.getElementById('obSigninBtn');if(b)b.textContent='Signed in — open your doors';
+}
+function markUndone(){
+  if(!done)return;done=false;
+  if(card)card.style.display='none';
+  for(var id in secs){var h=secs[id].querySelector('h2');if(h&&heads[id])h.textContent=heads[id];secs[id].style.opacity='';}
+  var b=document.getElementById('obSigninBtn');if(b)b.textContent='Sign in to the Row';
+}
+var bc=null;
+try{
+  if('BroadcastChannel' in window){
+    bc=new BroadcastChannel('nr-row');
+    bc.onmessage=function(ev){var d=ev.data||{};if(d.t==='in')markDone();else if(d.t==='out')markUndone();};
+  }
+}catch(e){}
+function ask(){if(ownTabIn()){markDone();return;}try{if(bc)bc.postMessage({t:'ask'});}catch(e){}}
+ask();
+window.addEventListener('focus',ask);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)ask();});
+})();
 </script>

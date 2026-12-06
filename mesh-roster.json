@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T05:29:14Z",
- "generatedTs": 1796534954,
+ "generated": "2026-12-06T05:31:37Z",
+ "generatedTs": 1796535097,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 32,
-  "live": 2
+  "known": 5,
+  "live": 1
  },
  "nodes": [
   {
@@ -14,7 +14,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1796534954,
+   "lastSeen": 1796535097,
    "joined": 1794634567
   },
   {
@@ -34,14 +34,6 @@
    "joined": 1794804138
   },
   {
-   "id": 6,
-   "label": "rowhouse № 6",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1796533394,
-   "joined": 1796151994
-  },
-  {
    "id": 7,
    "label": "parrot",
    "kind": "seat",
@@ -50,220 +42,12 @@
    "joined": 1796151996
   },
   {
-   "id": 8,
-   "label": "rowhouse № 8",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796399707
-  },
-  {
-   "id": 9,
-   "label": "rowhouse № 9",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796400503
-  },
-  {
-   "id": 10,
-   "label": "rowhouse-fresh",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796403911
-  },
-  {
    "id": 11,
    "label": "BlackRingsHome",
    "kind": "seat",
    "state": "dormant",
    "lastSeen": null,
    "joined": 1796432194
-  },
-  {
-   "id": 12,
-   "label": "htch-runtime",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796443371,
-   "joined": 1796443357
-  },
-  {
-   "id": 13,
-   "label": "rowhouse № 13",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796450769
-  },
-  {
-   "id": 14,
-   "label": "rowhouse № 14",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796451493,
-   "joined": 1796451424
-  },
-  {
-   "id": 15,
-   "label": "rowhouse № 15",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796453865,
-   "joined": 1796453800
-  },
-  {
-   "id": 16,
-   "label": "rowhouse № 16",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796454140
-  },
-  {
-   "id": 17,
-   "label": "rowhouse № 17",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796454619
-  },
-  {
-   "id": 18,
-   "label": "rowhouse № 18",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796459043,
-   "joined": 1796458977
-  },
-  {
-   "id": 19,
-   "label": "rowhouse № 19",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796459326
-  },
-  {
-   "id": 20,
-   "label": "rowhouse № 20",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796470234,
-   "joined": 1796470116
-  },
-  {
-   "id": 21,
-   "label": "rowhouse № 21",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796470927,
-   "joined": 1796470784
-  },
-  {
-   "id": 22,
-   "label": "rowhouse № 22",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796471305
-  },
-  {
-   "id": 23,
-   "label": "rowhouse № 23",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796472500,
-   "joined": 1796472055
-  },
-  {
-   "id": 24,
-   "label": "rowhouse № 24",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796477696
-  },
-  {
-   "id": 25,
-   "label": "rowhouse № 25",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796479060,
-   "joined": 1796478701
-  },
-  {
-   "id": 26,
-   "label": "rowhouse № 26",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796479183,
-   "joined": 1796479073
-  },
-  {
-   "id": 27,
-   "label": "rowhouse № 27",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796480655,
-   "joined": 1796480597
-  },
-  {
-   "id": 28,
-   "label": "rowhouse № 28",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796508529
-  },
-  {
-   "id": 29,
-   "label": "rowhouse № 29",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796509422
-  },
-  {
-   "id": 30,
-   "label": "rowhouse № 30",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796510382,
-   "joined": 1796510332
-  },
-  {
-   "id": 31,
-   "label": "rowhouse № 31",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796512113,
-   "joined": 1796512068
-  },
-  {
-   "id": 32,
-   "label": "rowhouse № 32",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796513910,
-   "joined": 1796513862
-  },
-  {
-   "id": 33,
-   "label": "rowhouse № 33",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796514783
-  },
-  {
-   "id": 34,
-   "label": "rowhouse № 34",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796515055
   }
  ],
  "edges": [
@@ -279,147 +63,12 @@
   },
   {
    "a": 1,
-   "b": 6,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
    "b": 7,
    "kind": "member"
   },
   {
    "a": 1,
-   "b": 8,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 9,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 10,
-   "kind": "member"
-  },
-  {
-   "a": 1,
    "b": 11,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 12,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 13,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 14,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 15,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 16,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 17,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 18,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 19,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 20,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 21,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 22,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 23,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 24,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 25,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 26,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 27,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 28,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 29,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 30,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 31,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 32,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 33,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 34,
    "kind": "member"
   }
  ],

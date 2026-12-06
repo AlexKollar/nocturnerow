@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-06T07:55:14Z",
- "generatedTs": 1796543714,
+ "generated": "2026-12-06T08:00:44Z",
+ "generatedTs": 1796544044,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 11,
+  "known": 12,
   "live": 2
  },
  "nodes": [
@@ -14,7 +14,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1796543714,
+   "lastSeen": 1796544044,
    "joined": 1794634567
   },
   {
@@ -53,7 +53,7 @@
    "id": 18,
    "label": "rowhouse № 18",
    "kind": "seat",
-   "state": "live",
+   "state": "dormant",
    "lastSeen": 1796542080,
    "joined": 1796539742
   },
@@ -83,7 +83,7 @@
   },
   {
    "id": 22,
-   "label": "htch-runtime",
+   "label": "htch-runtime № 22",
    "kind": "seat",
    "state": "dormant",
    "lastSeen": null,
@@ -93,9 +93,17 @@
    "id": 23,
    "label": "rowhouse № 23",
    "kind": "seat",
+   "state": "live",
+   "lastSeen": 1796543872,
+   "joined": 1796543689
+  },
+  {
+   "id": 24,
+   "label": "htch-runtime № 24",
+   "kind": "seat",
    "state": "dormant",
    "lastSeen": null,
-   "joined": 1796543689
+   "joined": 1796543958
   }
  ],
  "edges": [
@@ -147,15 +155,15 @@
   {
    "a": 1,
    "b": 23,
+   "kind": "borrow"
+  },
+  {
+   "a": 1,
+   "b": 24,
    "kind": "member"
   }
  ],
  "events": [
-  {
-   "ts": 1796542080,
-   "type": "borrow",
-   "node": 18
-  },
   {
    "ts": 1796542394,
    "type": "woke",
@@ -180,6 +188,46 @@
    "ts": 1796543714,
    "type": "joined",
    "node": 23
+  },
+  {
+   "ts": 1796543716,
+   "type": "borrow",
+   "node": 23
+  },
+  {
+   "ts": 1796543749,
+   "type": "borrow",
+   "node": 23
+  },
+  {
+   "ts": 1796543775,
+   "type": "borrow",
+   "node": 23
+  },
+  {
+   "ts": 1796543807,
+   "type": "borrow",
+   "node": 23
+  },
+  {
+   "ts": 1796543826,
+   "type": "borrow",
+   "node": 23
+  },
+  {
+   "ts": 1796543872,
+   "type": "borrow",
+   "node": 23
+  },
+  {
+   "ts": 1796544044,
+   "type": "woke",
+   "node": 23
+  },
+  {
+   "ts": 1796544044,
+   "type": "joined",
+   "node": 24
   }
  ]
 }

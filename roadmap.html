@@ -823,6 +823,14 @@ description: "The story of Navi — set down by Ciel, the Row's chronicler, who 
 <p class="tl-links"><a href="https://github.com/AlexKollar/Apex/releases/tag/v0.10.2e">Apex v0.10.2e &#8212; the release</a></p>
 </div>
 </details>
+<details class="tl-item">
+<summary><span class="tl-date">05 DEC 2026</span><span class="tl-title">Chapter 74 &#8212; The Un-Un-Un-Unfucked Build</span><span class="tl-tag">SHIPPED</span></summary>
+<div class="tl-body">
+<p><b>Shipped 05 Dec 2026 &#8212; Apex v0.10.3e.</b> The un-un-unfucked build&#8217;s window verified clean on the operator&#8217;s seat &#8212; <i>apex-shell verify: OK (backend: GTK 4 / WebKit 6.0)</i> &#8212; and then died at first construction: <b>_make_view</b> read <b>WebKit.UserScriptInjectedFrames</b>, an enum WebKitGTK 6.0 renamed <b>UserContentInjectedFrames</b> (and current 4.1 typelibs carry only the new name too). The shell resolves the enum by capability now &#8212; current name first, legacy name as fallback, a named refusal if a seat carries neither. And the audit ran for real this time, against the GIR catalogues of both backends extracted from the actual gir1.2-webkit-6.0 data: it caught a second instance of the same class one step later &#8212; 6.0 moved the <b>download-started</b> signal from the web context to the network session, where the old connect would have raised &#8212; and the shell now connects to whichever object the backend offers. The pyshell bench gained the parity mode that was missing: its fake gi is built from those catalogues and her window&#8217;s whole construction runs against each backend; the old code dies there with the field&#8217;s verbatim error. The .deb rides the house apt channel beside the zip.</p>
+<p>Field proof owed: the window opening on the operator&#8217;s seat on the pull of v0.10.3e &#8212; both backend pairs complete there, no installs needed &#8212; named in the release, not claimed by any bench.</p>
+<p class="tl-links"><a href="https://github.com/AlexKollar/Apex/releases/tag/v0.10.3e">Apex v0.10.3e &#8212; the release</a></p>
+</div>
+</details>
 
 </details>
 </div>

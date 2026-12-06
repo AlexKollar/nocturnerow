@@ -815,6 +815,15 @@ description: "The story of Navi — set down by Ciel, the Row's chronicler, who 
 </div>
 </details>
 
+<details class="tl-item">
+<summary><span class="tl-date">05 DEC 2026</span><span class="tl-title">Chapter 73 &#8212; The Un-Un-Unfucked Build</span><span class="tl-tag">SHIPPED</span></summary>
+<div class="tl-body">
+<p><b>Shipped 05 Dec 2026 &#8212; Apex v0.10.2e.</b> The un-unfucked build's window still never opened on the operator's seat &#8212; two defects, both found by the field within the hour. The loader chose the right backend pair and then could not load it: it read the namespaces off the <b>gi.repository</b> package with getattr, but importing the package does not load its submodules, so the load died with &#8220;module 'gi.repository' has no attribute 'Gtk'&#8221; &#8212; and the bench never saw it, because its fake gi resolved getattr happily while the real import died. The namespaces are loaded by importing their submodules now, GIRepository is versioned through the same machinery, and the bench's fake models real PyGObject import semantics, so the old loader benches red with the field's own words. And the updater's pull left its own tree unstamped: the installer's verify-and-stamp was skipped whole under the headless determination the apply path always runs under, so the launcher refused the pulled tree as STALE. The probe is display-free, so it runs on every install now &#8212; one stamp contract on every path, benched whole: an updater-applied install that stamps its seat, and a launcher that launches it. The .deb is rebuilt beside the zip, staged for the house apt channel the moment the Rowhouse 1.2.1 publish frees it.</p>
+<p>Field proof owed: the window opening on the operator's seat on the pull of v0.10.2e &#8212; both backend pairs complete there, no installs needed &#8212; named in the release, not claimed by any bench.</p>
+<p class="tl-links"><a href="https://github.com/AlexKollar/Apex/releases/tag/v0.10.2e">Apex v0.10.2e &#8212; the release</a></p>
+</div>
+</details>
+
 </details>
 </div>
 </section>

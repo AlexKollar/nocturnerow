@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T10:28:44Z",
- "generatedTs": 1796552924,
+ "generated": "2026-12-06T10:34:14Z",
+ "generatedTs": 1796553254,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 9,
-  "live": 2
+  "known": 12,
+  "live": 4
  },
  "nodes": [
   {
@@ -14,7 +14,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1796552924,
+   "lastSeen": 1796553254,
    "joined": 1794634567
   },
   {
@@ -75,11 +75,35 @@
   },
   {
    "id": 17,
-   "label": "navicore-gate",
+   "label": "navicore-gate № 17",
    "kind": "seat",
    "state": "live",
    "lastSeen": 1796552913,
    "joined": 1796552799
+  },
+  {
+   "id": 18,
+   "label": "navicore-gate № 18",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1796553041,
+   "joined": 1796553028
+  },
+  {
+   "id": 19,
+   "label": "navicore-gate № 19",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1796553139,
+   "joined": 1796553125
+  },
+  {
+   "id": 20,
+   "label": "navicore-gate № 20",
+   "kind": "seat",
+   "state": "dormant",
+   "lastSeen": null,
+   "joined": 1796553151
   }
  ],
  "edges": [
@@ -122,6 +146,21 @@
    "a": 1,
    "b": 17,
    "kind": "borrow"
+  },
+  {
+   "a": 1,
+   "b": 18,
+   "kind": "borrow"
+  },
+  {
+   "a": 1,
+   "b": 19,
+   "kind": "borrow"
+  },
+  {
+   "a": 1,
+   "b": 20,
+   "kind": "member"
   }
  ],
  "events": [
@@ -144,6 +183,31 @@
    "ts": 1796552924,
    "type": "joined",
    "node": 17
+  },
+  {
+   "ts": 1796553041,
+   "type": "borrow",
+   "node": 18
+  },
+  {
+   "ts": 1796553139,
+   "type": "borrow",
+   "node": 19
+  },
+  {
+   "ts": 1796553254,
+   "type": "joined",
+   "node": 18
+  },
+  {
+   "ts": 1796553254,
+   "type": "joined",
+   "node": 19
+  },
+  {
+   "ts": 1796553254,
+   "type": "joined",
+   "node": 20
   }
  ]
 }

@@ -831,6 +831,14 @@ description: "The story of Navi — set down by Ciel, the Row's chronicler, who 
 <p class="tl-links"><a href="https://github.com/AlexKollar/Apex/releases/tag/v0.10.3e">Apex v0.10.3e &#8212; the release</a></p>
 </div>
 </details>
+<details class="tl-item">
+<summary><span class="tl-date">05 DEC 2026</span><span class="tl-title">Chapter 75 &#8212; The Last Unfucked Build</span><span class="tl-tag">SHIPPED</span></summary>
+<div class="tl-body">
+<p><b>Shipped 05 Dec 2026 &#8212; Apex v0.10.4e.</b> The code was already proven &#8212; the window popped on the operator&#8217;s seat the same night &#8212; so this build fixes the layer that was actually broken: the <b>.deb</b>. It could not be installed on a Rowhouse seat at all (<b>rowhouse-firstrun</b> owned the same desktop file, and dpkg refused the overwrite); its payload carried its staging tree&#8217;s locked modes (<b>root:nogroup, 2770/0660</b>) onto every seat; and it never minted the shell stamp, so the launcher refused its own shell as <b>STALE</b> on every clean apt install. All three are fixed and gated against the built package itself: the control declares <b>Replaces: rowhouse-firstrun (&lt;&lt; 1.2.2)</b> and a bare-root dpkg test installs it over a firstrun with no force; the payload stages from the shipped zip at honest modes (root:root, 755/644) under a mode audit; and the stamp ships in the package, proven by the launcher&#8217;s own verdict over the unpacked .deb. The launcher&#8217;s log also finds a writable home when its tree is root-owned, said once, never spammed. And by the operator&#8217;s own rider, <b>her French voice &#8212; Siwis &#8212; is the default</b> a fresh seat hears; a seat still carrying the old default migrates, and a voice anyone actually chose stands.</p>
+<p>Field proof owed: the clean apt road &#8212; <i>apt install navi-apex</i> on a seat that has never hand-mended anything, window up with zero hand-work &#8212; named in the release, not claimed by any gate.</p>
+<p class="tl-links"><a href="https://github.com/AlexKollar/Apex/releases/tag/v0.10.4e">Apex v0.10.4e &#8212; the release</a></p>
+</div>
+</details>
 
 </details>
 </div>

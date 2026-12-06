@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T08:50:14Z",
- "generatedTs": 1796547014,
+ "generated": "2026-12-06T08:55:44Z",
+ "generatedTs": 1796547344,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 14,
-  "live": 2
+  "known": 5,
+  "live": 1
  },
  "nodes": [
   {
@@ -14,7 +14,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1796547014,
+   "lastSeen": 1796547344,
    "joined": 1794634567
   },
   {
@@ -48,78 +48,6 @@
    "state": "dormant",
    "lastSeen": null,
    "joined": 1796432194
-  },
-  {
-   "id": 18,
-   "label": "rowhouse № 18",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1796546859,
-   "joined": 1796539742
-  },
-  {
-   "id": 19,
-   "label": "rowhouse № 19",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796541037
-  },
-  {
-   "id": 20,
-   "label": "rowhouse № 20",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796542655
-  },
-  {
-   "id": 21,
-   "label": "rowhouse № 21",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796542739
-  },
-  {
-   "id": 22,
-   "label": "htch-runtime № 22",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796542807
-  },
-  {
-   "id": 23,
-   "label": "rowhouse № 23",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796543872,
-   "joined": 1796543689
-  },
-  {
-   "id": 24,
-   "label": "htch-runtime № 24",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796543958
-  },
-  {
-   "id": 25,
-   "label": "rowhouse № 25",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796545245
-  },
-  {
-   "id": 26,
-   "label": "navicore-gate",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796546554
   }
  ],
  "edges": [
@@ -142,59 +70,9 @@
    "a": 1,
    "b": 11,
    "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 18,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 19,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 20,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 21,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 22,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 23,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 24,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 25,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 26,
-   "kind": "member"
   }
  ],
  "events": [
-  {
-   "ts": 1796545364,
-   "type": "joined",
-   "node": 25
-  },
   {
    "ts": 1796546684,
    "type": "joined",

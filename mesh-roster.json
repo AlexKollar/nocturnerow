@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T06:39:18Z",
- "generatedTs": 1796539158,
+ "generated": "2026-12-06T06:44:18Z",
+ "generatedTs": 1796539458,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 11,
-  "live": 4
+  "known": 6,
+  "live": 1
  },
  "nodes": [
   {
@@ -14,7 +14,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1796539158,
+   "lastSeen": 1796539458,
    "joined": 1794634567
   },
   {
@@ -50,48 +50,8 @@
    "joined": 1796432194
   },
   {
-   "id": 12,
-   "label": "htch-runtime № 12",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1796537378,
-   "joined": 1796537241
-  },
-  {
-   "id": 13,
-   "label": "htch-runtime № 13",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1796537436,
-   "joined": 1796537420
-  },
-  {
-   "id": 14,
-   "label": "navicore-gate № 14",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796538044
-  },
-  {
-   "id": 15,
-   "label": "rowhouse",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1796538449
-  },
-  {
-   "id": 16,
-   "label": "navicore-gate № 16",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1796538625,
-   "joined": 1796538619
-  },
-  {
    "id": 17,
-   "label": "htch-runtime № 17",
+   "label": "htch-runtime",
    "kind": "seat",
    "state": "dormant",
    "lastSeen": null,
@@ -121,56 +81,11 @@
   },
   {
    "a": 1,
-   "b": 12,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 13,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 14,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 15,
-   "kind": "member"
-  },
-  {
-   "a": 1,
-   "b": 16,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
    "b": 17,
    "kind": "member"
   }
  ],
  "events": [
-  {
-   "ts": 1796537378,
-   "type": "borrow",
-   "node": 12
-  },
-  {
-   "ts": 1796537436,
-   "type": "borrow",
-   "node": 13
-  },
-  {
-   "ts": 1796537564,
-   "type": "joined",
-   "node": 12
-  },
-  {
-   "ts": 1796537564,
-   "type": "joined",
-   "node": 13
-  },
   {
    "ts": 1796538194,
    "type": "joined",

@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T05:00:44Z",
- "generatedTs": 1796619644,
+ "generated": "2026-12-07T05:06:14Z",
+ "generatedTs": 1796619974,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 36,
-  "live": 1
+  "live": 2
  },
  "nodes": [
   {
@@ -14,7 +14,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1796619644,
+   "lastSeen": 1796619974,
    "joined": 1794634567
   },
   {
@@ -45,8 +45,8 @@
    "id": 11,
    "label": "BlackRingsHome",
    "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1796595383,
+   "state": "live",
+   "lastSeen": 1796619685,
    "joined": 1796432194
   },
   {
@@ -475,5 +475,11 @@
    "kind": "borrow"
   }
  ],
- "events": []
+ "events": [
+  {
+   "ts": 1796619974,
+   "type": "woke",
+   "node": 11
+  }
+ ]
 }

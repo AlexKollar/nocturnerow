@@ -3,13 +3,13 @@ layout: default
 title: The Mesh, Live
 permalink: /mesh-viewer.html
 share_image: /share-mesh-viewer.png
-description: "The Rockport Mesh, drawn as it actually is — every node on the gateway-signed roster, the awake ones lit, the sleeping ones gone to embers. A live cloud you can turn in your hands, fed by the founding gateway's own records."
+description: "The Rockport Mesh, drawn as it actually is — only the nodes awake on the mesh right now, lit bone-white and teal; asleep nodes leave the sky until they stir. A live cloud you can turn in your hands, fed by the founding gateway's own records."
 ---
 <main class="wrap">
 <div class="hero">
 <p class="txhead">APEX | MESH — THE SKY OVER THE ROW</p>
 <h1><span class="hglitch" data-text="The Mesh, live."><span id="mv-tagline" class="tagline-cursor">The Mesh, live.</span></span></h1>
-<p class="sub">Every node on the Rockport Mesh roster, drawn as it actually is. The awake ones burn bone-white and teal; the sleeping ones have gone to embers. Drag to turn the sky. It is fed by the founding gateway's own records, refreshed every few minutes — nothing here is staged.</p>
+<p class="sub">Every node awake on the Rockport Mesh right now, drawn as it actually is — they burn bone-white and teal. Asleep nodes leave the sky until they stir: this list is the living mesh, not the whole roster. Drag to turn the sky. It is fed by the founding gateway's own records, refreshed every few minutes — nothing here is staged.</p>
 <p class="mv-counts" id="mvCounts">Reading the sky…</p>
 </div>
 <section>
@@ -41,16 +41,16 @@ description: "The Rockport Mesh, drawn as it actually is — every node on the g
 .mv-roster .st-dormant{color:#a06a3a}
 .mv-roster td.seen{color:var(--muted)}
 </style>
-<div class="mv-stage" id="mvStage"><button class="mv-fs" id="mvFsBtn" type="button">Full screen</button><canvas id="mvCanvas" role="img" aria-label="A slowly turning cloud of nodes: the Rockport Mesh roster rendered in 3D. Neo-Arcadia, the founding gateway, sits at the heart; awake nodes glow, sleeping nodes are dim embers."></canvas></div>
+<div class="mv-stage" id="mvStage"><button class="mv-fs" id="mvFsBtn" type="button">Full screen</button><canvas id="mvCanvas" role="img" aria-label="A slowly turning cloud of nodes: the Rockport Mesh rendered in 3D, showing only the nodes awake right now. Neo-Arcadia, the founding gateway, sits at the heart; awake nodes glow."></canvas></div>
 <div class="mv-legend">
 <span><span class="sw" style="background:#e6edf3;box-shadow:0 0 7px #2dd4bf"></span>Awake — heard from within the last 30 minutes</span>
-<span><span class="sw" style="background:#8a4d1d"></span>Asleep — on the roster, gone quiet</span>
+<span><span class="sw" style="background:#8a4d1d"></span>Asleep — off the sky until it stirs</span>
 <span><span class="sw" style="background:#2dd4bf"></span>A pulse — the gateway's ledger recording the Mesh at work</span>
 </div>
-<p class="mv-note"><b>A pulse is not decoration.</b> It fires only when the gateway's own ledger records the Mesh doing something — a node waking up, or a borrow being served along that road. A quiet sky means a quiet Mesh. This is the Mesh <b>as seen from its founding gateway</b>, Neo-Arcadia: every road drawn here runs to the gateway, because that is where the record is kept. Membership is the signed roster itself — a node does not leave the sky by sleeping, and it is never drawn awake on a guess.</p>
+<p class="mv-note"><b>A pulse is not decoration.</b> It fires only when the gateway's own ledger records the Mesh doing something — a node waking up, or a borrow being served along that road. A quiet sky means a quiet Mesh. This is the Mesh <b>as seen from its founding gateway</b>, Neo-Arcadia: every road drawn here runs to the gateway, because that is where the record is kept. Membership is the signed roster itself, and a member keeps its seat while it sleeps — but the sky shows only the awake: a sleeping node leaves this list until it stirs, and nothing is ever drawn awake on a guess.</p>
 <div class="mv-roster" id="mvRoster" hidden>
 <details id="mvLedger">
-<summary>The ledger — every node, in plain text</summary>
+<summary>The ledger — every awake node, in plain text</summary>
 <table>
 <thead><tr><th>Node</th><th>Kind</th><th>State</th><th>Last heard</th></tr></thead>
 <tbody id="mvRosterBody"></tbody>
@@ -175,8 +175,10 @@ function applyFeed(data, first){
 function renderCounts(now){
   if(!feed) return;
   var live = nodes.filter(function(n){ return stateOf(n, now) === "live"; }).length;
-  countsEl.innerHTML = "<b>" + nodes.length + "</b> nodes on the roster · <b>" + live +
-    "</b> awake now · feed read at the gateway, updated " +
+  var dormant = (feed.counts && feed.counts.dormant) || 0;
+  countsEl.innerHTML = "<b>" + live + "</b> awake on the mesh now" +
+    (dormant ? " · " + dormant + " member" + (dormant === 1 ? "" : "s") + " asleep, off the sky" : "") +
+    " · feed read at the gateway, updated " +
     new Date(feed.generatedTs * 1000).toISOString().slice(11, 19) + " UTC";
 }
 function renderRoster(now){

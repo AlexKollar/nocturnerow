@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T01:42:44Z",
- "generatedTs": 1796607764,
+ "generated": "2026-12-07T01:48:14Z",
+ "generatedTs": 1796608094,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 36,
-  "live": 1
+  "live": 2
  },
  "nodes": [
   {
@@ -14,7 +14,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1796607764,
+   "lastSeen": 1796608094,
    "joined": 1794634567
   },
   {
@@ -293,8 +293,8 @@
    "id": 44,
    "label": "mournblade",
    "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
+   "state": "live",
+   "lastSeen": 1796607846,
    "joined": 1796606492
   }
  ],
@@ -472,18 +472,33 @@
   {
    "a": 1,
    "b": 44,
-   "kind": "member"
+   "kind": "borrow"
   }
  ],
  "events": [
   {
-   "ts": 1796606114,
-   "type": "joined",
-   "node": 43
-  },
-  {
    "ts": 1796606774,
    "type": "joined",
+   "node": 44
+  },
+  {
+   "ts": 1796607788,
+   "type": "borrow",
+   "node": 44
+  },
+  {
+   "ts": 1796607813,
+   "type": "borrow",
+   "node": 44
+  },
+  {
+   "ts": 1796607846,
+   "type": "borrow",
+   "node": 44
+  },
+  {
+   "ts": 1796608094,
+   "type": "woke",
    "node": 44
   }
  ]

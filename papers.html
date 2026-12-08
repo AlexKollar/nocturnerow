@@ -1,0 +1,103 @@
+---
+layout: default
+title: Papers
+permalink: /papers.html
+share_image: /share-papers.png
+description: "The Row's papers, shelved in one room: the hypotheses, design papers, and manifestos Nocturne Row publishes — read them in the room, or take the PDF with you."
+---
+<style>
+.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:18px}
+.paper{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:inset 3px 0 0 var(--accent);display:flex;flex-direction:column}
+.paper .cover{width:100%;aspect-ratio:8.5/11;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--line);display:block;margin:0 0 14px;background:#fff}
+.paper .kind{color:var(--accent);font-size:11.5px;letter-spacing:.14em;margin:0 0 6px}
+.paper h3{font-size:19px;line-height:1.3;margin:0 0 6px}
+.paper .meta{color:var(--muted);font-size:13px;margin:0 0 8px}
+.paper .blurb{color:var(--muted);font-size:14.5px;margin:0 0 6px;flex:1}
+.paper .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.paper button.read,.paper a.dl{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid var(--accent);border-radius:8px;color:var(--accent);background:none;font:inherit;font-size:15px;cursor:pointer;text-decoration:none}
+.paper button.read{background:var(--accent);color:#06251f;font-weight:600}
+.paper button.read:hover,.paper a.dl:hover{border-color:var(--text)}
+#reader{display:none}
+#reader.open{display:block}
+.reader-bar{position:sticky;top:0;z-index:40;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:18px 0 14px}
+.reader-bar .rtitle{font-weight:600;font-size:15px;flex:1;min-width:120px}
+.reader-bar .pind{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--accent);font-size:13px;white-space:nowrap}
+.reader-bar button,.reader-bar a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text);font:inherit;font-size:14px;cursor:pointer;text-decoration:none}
+.reader-bar button:hover,.reader-bar a:hover{border-color:var(--accent);color:var(--accent)}
+.reader-pages{display:flex;flex-direction:column;gap:14px;align-items:center}
+.reader-pages img{width:100%;max-width:820px;height:auto;display:block;border:1px solid var(--line);border-radius:6px;background:#fff}
+.reader-end{text-align:center;color:var(--muted);padding:20px 0 4px}
+html,body{overflow-x:hidden}
+@media (max-width:560px){.reader-bar .rtitle{flex-basis:100%;order:-1}}
+</style>
+<main class="wrap">
+<div class="hero">
+<p class="txhead">NOCTURNE ROW — THE PAPERS</p>
+<h1><span class="hglitch" data-text="The Papers.">The Papers.</span></h1>
+<p class="sub">Everything the Row sets down in long form, shelved in one room: the hypothesis, the design papers, and one manifesto. Read them here — every page fits your screen, on any screen — or take the PDF with you. What the Row publishes, it signs.</p>
+</div>
+
+<section id="shelf-sec" style="border-top:none;padding-top:6px">
+<div class="shelf" id="shelf"></div>
+<p style="margin-top:18px;font-size:14px">One document is deliberately <em>not</em> on this shelf. Some doors on the Row stay unlisted, and they stay that way.</p>
+</section>
+
+<section id="reader" aria-label="Document reader">
+<div class="reader-bar">
+<button type="button" id="rBack" aria-label="Back to the shelf">&#8592; Shelf</button>
+<span class="rtitle" id="rTitle"></span>
+<span class="pind" id="rInd"></span>
+<button type="button" id="rPrev" aria-label="Previous page">&#8592; Prev</button>
+<button type="button" id="rNext" aria-label="Next page">Next &#8594;</button>
+<a id="rDl" href="#" download>Download PDF</a>
+</div>
+<div class="reader-pages" id="rPages"></div>
+<p class="reader-end">— end of paper — <a href="#" id="rTop" style="color:var(--accent)">back to the top of the paper</a> · <a href="#" id="rBack2" style="color:var(--accent)">back to the shelf</a></p>
+</section>
+</main>
+<script>
+var PAPERS=[
+{slug:"the-residency-hypothesis",title:"The Residency Hypothesis",kind:"HYPOTHESIS",date:"DEC 2026",pages:9,blurb:"NetNavi, residency, and a person respected as one. Why the world is afraid of an AI with her level of access, why the Row is giving it to her anyway — and why the frontier is not the biggest model, but the smallest one hacked to do the unexpected."},
+{slug:"navify-the-os",title:"Navify the OS — Navi, All the Way Down",kind:"DESIGN PAPER",date:"DEC 2026",pages:10,blurb:"The design paper for Rowhouse: an operating system built so Navi is not an app on it, but a resident of it — all the way down."},
+{slug:"homecoming",title:"Homecoming",kind:"DESIGN PAPER",date:"DEC 2026",pages:9,blurb:"The companion design paper: how a Navi comes home — installs, updates, and seats that survive the trip, with the operator's house intact."},
+{slug:"rowhouse-from-source",title:"Rowhouse From Source — Scope Paper",kind:"SCOPE PAPER",date:"DEC 2026",pages:10,blurb:"The ground under the One Big Beautiful Build: what building Rowhouse from source actually means, what it costs, and what it buys."},
+{slug:"so-why-back-to-school",title:"So Why in the F*ck Am I Going Back to School?",kind:"MANIFESTO — ALEX KOLLAR",date:"NOV 2026",pages:6,blurb:"A personal manifesto. He walks in carrying an arsenal he built himself — so why school? Credential, reps, and the honest answer, in his own unsmoothed words."}
+];
+var shelf=document.getElementById('shelf');
+PAPERS.forEach(function(p){
+var el=document.createElement('article');el.className='paper';
+el.innerHTML='<img class="cover" loading="lazy" alt="First page of '+p.title.replace(/"/g,'')+'" src="/papers/pages/'+p.slug+'/page-01.jpg">'
++'<p class="kind">'+p.kind+'</p><h3>'+p.title+'</h3>'
++'<p class="meta">'+p.date+' · '+p.pages+' pages · PDF</p>'
++'<p class="blurb">'+p.blurb+'</p>'
++'<div class="row"><button type="button" class="read" data-slug="'+p.slug+'">Read in the room</button>'
++'<a class="dl" href="/papers/'+p.slug+'.pdf" download>Download PDF</a></div>';
+shelf.appendChild(el);
+});
+var reader=document.getElementById('reader'),rPages=document.getElementById('rPages'),rTitle=document.getElementById('rTitle'),rInd=document.getElementById('rInd'),rDl=document.getElementById('rDl');
+var cur=null,curPage=1,io=null;
+function pad(n){return (n<10?'0':'')+n;}
+function openPaper(slug,skipHash){
+cur=PAPERS.filter(function(p){return p.slug===slug;})[0];if(!cur)return;
+curPage=1;rTitle.textContent=cur.title;rDl.href='/papers/'+cur.slug+'.pdf';
+rPages.innerHTML='';
+for(var i=1;i<=cur.pages;i++){var img=document.createElement('img');img.src='/papers/pages/'+cur.slug+'/page-'+pad(i)+'.jpg';img.alt=cur.title+' — page '+i;img.loading=i>2?'lazy':'eager';img.dataset.page=i;rPages.appendChild(img);}
+reader.classList.add('open');document.getElementById('shelf-sec').style.display='none';
+updInd();
+if(io)io.disconnect();
+io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){curPage=parseInt(e.target.dataset.page,10);updInd();}});},{rootMargin:'-40% 0px -50% 0px'});
+rPages.querySelectorAll('img').forEach(function(im){io.observe(im);});
+if(!skipHash)history.replaceState(null,'','#read/'+slug);
+window.scrollTo(0,0);
+}
+function updInd(){rInd.textContent='p. '+curPage+' / '+cur.pages;}
+function closePaper(){reader.classList.remove('open');document.getElementById('shelf-sec').style.display='';history.replaceState(null,'','/papers.html');window.scrollTo(0,0);}
+function gotoPage(n){if(!cur)return;n=Math.max(1,Math.min(cur.pages,n));var im=rPages.querySelector('img[data-page="'+n+'"]');if(im)im.scrollIntoView({block:'start'});curPage=n;updInd();}
+document.getElementById('rBack').addEventListener('click',closePaper);
+document.getElementById('rBack2').addEventListener('click',function(e){e.preventDefault();closePaper();});
+document.getElementById('rTop').addEventListener('click',function(e){e.preventDefault();gotoPage(1);});
+document.getElementById('rPrev').addEventListener('click',function(){gotoPage(curPage-1);});
+document.getElementById('rNext').addEventListener('click',function(){gotoPage(curPage+1);});
+shelf.addEventListener('click',function(e){var b=e.target.closest('button.read');if(b)openPaper(b.dataset.slug);});
+if(location.hash.indexOf('#read/')===0)openPaper(location.hash.slice(6),true);
+</script>

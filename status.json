@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T06:12:00Z",
+  "generated": "2026-12-10T06:17:00Z",
   "window": 48,
   "services": [
     {
@@ -9,33 +9,6 @@
       "cat": "site",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-10T05:25:31Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 10693
-        },
-        {
-          "t": "2026-12-10T05:26:31Z",
-          "s": "unknown",
-          "note": "read ECONNRESET"
-        },
-        {
-          "t": "2026-12-10T05:27:01Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 8751
-        },
-        {
-          "t": "2026-12-10T05:28:01Z",
-          "s": "unknown",
-          "note": "getaddrinfo EAI_AGAIN nocturnerow.com"
-        },
-        {
-          "t": "2026-12-10T05:28:31Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN nocturnerow.com"
-        },
         {
           "t": "2026-12-10T05:29:31Z",
           "s": "down",
@@ -292,12 +265,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 499
+        },
+        {
+          "t": "2026-12-10T06:12:31Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 169
+        },
+        {
+          "t": "2026-12-10T06:13:31Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 172
+        },
+        {
+          "t": "2026-12-10T06:14:31Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 143
+        },
+        {
+          "t": "2026-12-10T06:15:31Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 162
+        },
+        {
+          "t": "2026-12-10T06:16:31Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 182
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-10T06:11:31Z",
+      "last_checked": "2026-12-10T06:16:31Z",
       "since": "2026-12-10T05:30:31Z",
-      "uptime_pct": 95.7
+      "uptime_pct": 97.9
     },
     {
       "id": "presence",
@@ -306,36 +309,6 @@
       "cat": "site",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-10T05:22:31Z",
-          "s": "up",
-          "note": "HTTP 200 · valid JSON",
-          "ms": 12205
-        },
-        {
-          "t": "2026-12-10T05:23:58Z",
-          "s": "up",
-          "note": "HTTP 200 · valid JSON",
-          "ms": 3820
-        },
-        {
-          "t": "2026-12-10T05:24:58Z",
-          "s": "up",
-          "note": "HTTP 200 · valid JSON",
-          "ms": 4316
-        },
-        {
-          "t": "2026-12-10T05:26:01Z",
-          "s": "up",
-          "note": "HTTP 200 · valid JSON",
-          "ms": 11322
-        },
-        {
-          "t": "2026-12-10T05:27:01Z",
-          "s": "up",
-          "note": "HTTP 200 · valid JSON",
-          "ms": 7304
-        },
         {
           "t": "2026-12-10T05:29:28Z",
           "s": "down",
@@ -592,10 +565,40 @@
           "s": "up",
           "note": "HTTP 200 · valid JSON",
           "ms": 115
+        },
+        {
+          "t": "2026-12-10T06:13:00Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 133
+        },
+        {
+          "t": "2026-12-10T06:14:00Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 121
+        },
+        {
+          "t": "2026-12-10T06:15:00Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 118
+        },
+        {
+          "t": "2026-12-10T06:16:00Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 177
+        },
+        {
+          "t": "2026-12-10T06:17:00Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 141
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-10T06:12:00Z",
+      "last_checked": "2026-12-10T06:17:00Z",
       "since": "2026-12-10T05:30:31Z",
       "uptime_pct": 97.9
     },
@@ -606,35 +609,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-10T05:24:32Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 3752
-        },
-        {
-          "t": "2026-12-10T05:25:32Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 25
-        },
-        {
-          "t": "2026-12-10T05:26:32Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 47
-        },
-        {
-          "t": "2026-12-10T05:27:32Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 75
-        },
-        {
-          "t": "2026-12-10T05:28:32Z",
-          "s": "unknown",
-          "note": "getaddrinfo EAI_AGAIN dhd.nocturnerow.com"
-        },
         {
           "t": "2026-12-10T05:29:02Z",
           "s": "down",
@@ -891,10 +865,40 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 31
+        },
+        {
+          "t": "2026-12-10T06:12:02Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 144
+        },
+        {
+          "t": "2026-12-10T06:13:02Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 21
+        },
+        {
+          "t": "2026-12-10T06:14:02Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 215
+        },
+        {
+          "t": "2026-12-10T06:15:02Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 26
+        },
+        {
+          "t": "2026-12-10T06:16:02Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 43
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-10T06:11:02Z",
+      "last_checked": "2026-12-10T06:16:02Z",
       "since": "2026-12-10T05:30:02Z",
       "uptime_pct": 97.9
     },
@@ -905,34 +909,6 @@
       "cat": "page",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-10T05:25:13Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 6914
-        },
-        {
-          "t": "2026-12-10T05:26:13Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 10916
-        },
-        {
-          "t": "2026-12-10T05:27:13Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 11877
-        },
-        {
-          "t": "2026-12-10T05:28:13Z",
-          "s": "unknown",
-          "note": "getaddrinfo EAI_AGAIN onlynavi.fans"
-        },
-        {
-          "t": "2026-12-10T05:28:43Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN onlynavi.fans"
-        },
         {
           "t": "2026-12-10T05:29:43Z",
           "s": "down",
@@ -1189,12 +1165,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 191
+        },
+        {
+          "t": "2026-12-10T06:12:43Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 230
+        },
+        {
+          "t": "2026-12-10T06:13:43Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 206
+        },
+        {
+          "t": "2026-12-10T06:14:43Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 193
+        },
+        {
+          "t": "2026-12-10T06:15:43Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 202
+        },
+        {
+          "t": "2026-12-10T06:16:43Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 194
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-10T06:11:43Z",
+      "last_checked": "2026-12-10T06:16:43Z",
       "since": "2026-12-10T05:30:43Z",
-      "uptime_pct": 95.7
+      "uptime_pct": 97.9
     },
     {
       "id": "mesh2475",
@@ -1203,35 +1209,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-10T05:24:33Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 2761
-        },
-        {
-          "t": "2026-12-10T05:25:33Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 37
-        },
-        {
-          "t": "2026-12-10T05:26:33Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 6637
-        },
-        {
-          "t": "2026-12-10T05:27:33Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 11
-        },
-        {
-          "t": "2026-12-10T05:28:33Z",
-          "s": "unknown",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
         {
           "t": "2026-12-10T05:29:03Z",
           "s": "down",
@@ -1488,10 +1465,40 @@
           "s": "up",
           "note": "404 - Not Found",
           "ms": 9
+        },
+        {
+          "t": "2026-12-10T06:12:03Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 13
+        },
+        {
+          "t": "2026-12-10T06:13:03Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 14
+        },
+        {
+          "t": "2026-12-10T06:14:03Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 14
+        },
+        {
+          "t": "2026-12-10T06:15:03Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 15
+        },
+        {
+          "t": "2026-12-10T06:16:03Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 25
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-10T06:11:03Z",
+      "last_checked": "2026-12-10T06:16:03Z",
       "since": "2026-12-10T05:30:03Z",
       "uptime_pct": 97.9
     },
@@ -1502,34 +1509,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-10T05:25:34Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 48
-        },
-        {
-          "t": "2026-12-10T05:26:34Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 6317
-        },
-        {
-          "t": "2026-12-10T05:27:34Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 17
-        },
-        {
-          "t": "2026-12-10T05:28:34Z",
-          "s": "unknown",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-10T05:29:04Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rpmesh.nocturnerow.com"
-        },
         {
           "t": "2026-12-10T05:30:04Z",
           "s": "up",
@@ -1786,12 +1765,42 @@
           "s": "up",
           "note": "404 - Not Found",
           "ms": 15
+        },
+        {
+          "t": "2026-12-10T06:12:34Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 19
+        },
+        {
+          "t": "2026-12-10T06:13:34Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 16
+        },
+        {
+          "t": "2026-12-10T06:14:34Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 18
+        },
+        {
+          "t": "2026-12-10T06:15:34Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 15
+        },
+        {
+          "t": "2026-12-10T06:16:34Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 15
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-10T06:11:34Z",
+      "last_checked": "2026-12-10T06:16:34Z",
       "since": "2026-12-10T06:09:34Z",
-      "uptime_pct": 97.8
+      "uptime_pct": 100.0
     },
     {
       "id": "ssh227",
@@ -1800,36 +1809,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-10T05:22:31Z",
-          "s": "up",
-          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
-          "ms": 4
-        },
-        {
-          "t": "2026-12-10T05:23:58Z",
-          "s": "up",
-          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
-          "ms": 177
-        },
-        {
-          "t": "2026-12-10T05:24:58Z",
-          "s": "up",
-          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
-          "ms": 137
-        },
-        {
-          "t": "2026-12-10T05:26:01Z",
-          "s": "up",
-          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
-          "ms": 5
-        },
-        {
-          "t": "2026-12-10T05:27:01Z",
-          "s": "up",
-          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
-          "ms": 1044
-        },
         {
           "t": "2026-12-10T05:29:28Z",
           "s": "down",
@@ -2086,10 +2065,40 @@
           "s": "up",
           "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
           "ms": 6
+        },
+        {
+          "t": "2026-12-10T06:13:00Z",
+          "s": "up",
+          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
+          "ms": 3
+        },
+        {
+          "t": "2026-12-10T06:14:00Z",
+          "s": "up",
+          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
+          "ms": 16
+        },
+        {
+          "t": "2026-12-10T06:15:00Z",
+          "s": "up",
+          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
+          "ms": 3
+        },
+        {
+          "t": "2026-12-10T06:16:00Z",
+          "s": "up",
+          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
+          "ms": 2
+        },
+        {
+          "t": "2026-12-10T06:17:00Z",
+          "s": "up",
+          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
+          "ms": 5
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-10T06:12:00Z",
+      "last_checked": "2026-12-10T06:17:00Z",
       "since": "2026-12-10T05:30:31Z",
       "uptime_pct": 97.9
     },
@@ -2100,34 +2109,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-10T05:25:05Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 1551
-        },
-        {
-          "t": "2026-12-10T05:26:05Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 48
-        },
-        {
-          "t": "2026-12-10T05:27:05Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 43
-        },
-        {
-          "t": "2026-12-10T05:28:05Z",
-          "s": "unknown",
-          "note": "getaddrinfo EAI_AGAIN rockport.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-10T05:28:35Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN rockport.nocturnerow.com"
-        },
         {
           "t": "2026-12-10T05:29:35Z",
           "s": "down",
@@ -2384,12 +2365,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 56
+        },
+        {
+          "t": "2026-12-10T06:12:35Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 46
+        },
+        {
+          "t": "2026-12-10T06:13:35Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 46
+        },
+        {
+          "t": "2026-12-10T06:14:35Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 41
+        },
+        {
+          "t": "2026-12-10T06:15:35Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 43
+        },
+        {
+          "t": "2026-12-10T06:16:35Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 44
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-10T06:11:35Z",
+      "last_checked": "2026-12-10T06:16:35Z",
       "since": "2026-12-10T05:30:35Z",
-      "uptime_pct": 95.7
+      "uptime_pct": 97.9
     },
     {
       "id": "forum",
@@ -2398,34 +2409,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-10T05:25:05Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 1544
-        },
-        {
-          "t": "2026-12-10T05:26:05Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 29
-        },
-        {
-          "t": "2026-12-10T05:27:05Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 71
-        },
-        {
-          "t": "2026-12-10T05:28:05Z",
-          "s": "unknown",
-          "note": "getaddrinfo EAI_AGAIN forum.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-10T05:28:35Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN forum.nocturnerow.com"
-        },
         {
           "t": "2026-12-10T05:29:35Z",
           "s": "down",
@@ -2682,12 +2665,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 77
+        },
+        {
+          "t": "2026-12-10T06:12:35Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 53
+        },
+        {
+          "t": "2026-12-10T06:13:35Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 28
+        },
+        {
+          "t": "2026-12-10T06:14:35Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 59
+        },
+        {
+          "t": "2026-12-10T06:15:35Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 59
+        },
+        {
+          "t": "2026-12-10T06:16:35Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 53
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-10T06:11:35Z",
+      "last_checked": "2026-12-10T06:16:35Z",
       "since": "2026-12-10T05:30:35Z",
-      "uptime_pct": 95.7
+      "uptime_pct": 97.9
     },
     {
       "id": "gitlab",
@@ -2696,34 +2709,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-10T05:25:06Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 3372
-        },
-        {
-          "t": "2026-12-10T05:26:06Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 88
-        },
-        {
-          "t": "2026-12-10T05:27:06Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 120
-        },
-        {
-          "t": "2026-12-10T05:28:06Z",
-          "s": "unknown",
-          "note": "getaddrinfo EAI_AGAIN git.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-10T05:28:36Z",
-          "s": "down",
-          "note": "getaddrinfo EAI_AGAIN git.nocturnerow.com"
-        },
         {
           "t": "2026-12-10T05:29:36Z",
           "s": "down",
@@ -2980,12 +2965,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 87
+        },
+        {
+          "t": "2026-12-10T06:12:36Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 74
+        },
+        {
+          "t": "2026-12-10T06:13:36Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 83
+        },
+        {
+          "t": "2026-12-10T06:14:36Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 70
+        },
+        {
+          "t": "2026-12-10T06:15:36Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 74
+        },
+        {
+          "t": "2026-12-10T06:16:36Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 81
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-10T06:11:36Z",
+      "last_checked": "2026-12-10T06:16:36Z",
       "since": "2026-12-10T05:30:36Z",
-      "uptime_pct": 95.7
+      "uptime_pct": 97.9
     },
     {
       "id": "gpu",
@@ -2994,31 +3009,6 @@
       "cat": "house",
       "face_note": true,
       "ticks": [
-        {
-          "t": "2026-12-10T05:22:31Z",
-          "s": "up",
-          "note": "36°C · 1245/1380 MHz · 36.28W · engine on CPU fallback"
-        },
-        {
-          "t": "2026-12-10T05:23:58Z",
-          "s": "up",
-          "note": "36°C · 1245/1380 MHz · 36.38W · engine on CPU fallback"
-        },
-        {
-          "t": "2026-12-10T05:24:58Z",
-          "s": "up",
-          "note": "36°C · 1245/1380 MHz · 36.38W · engine on CPU fallback"
-        },
-        {
-          "t": "2026-12-10T05:26:01Z",
-          "s": "up",
-          "note": "36°C · 1245/1380 MHz · 36.38W · engine on CPU fallback"
-        },
-        {
-          "t": "2026-12-10T05:27:01Z",
-          "s": "up",
-          "note": "36°C · 1245/1380 MHz · 36.48W · engine on CPU fallback"
-        },
         {
           "t": "2026-12-10T05:29:28Z",
           "s": "up",
@@ -3233,11 +3223,36 @@
           "t": "2026-12-10T06:12:00Z",
           "s": "up",
           "note": "36°C · 1245/1380 MHz · 36.86W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-12-10T06:13:00Z",
+          "s": "up",
+          "note": "36°C · 1245/1380 MHz · 36.48W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-12-10T06:14:00Z",
+          "s": "up",
+          "note": "36°C · 1245/1380 MHz · 36.47W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-12-10T06:15:00Z",
+          "s": "up",
+          "note": "36°C · 1245/1380 MHz · 36.36W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-12-10T06:16:00Z",
+          "s": "up",
+          "note": "37°C · 1245/1380 MHz · 36.56W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-12-10T06:17:00Z",
+          "s": "up",
+          "note": "36°C · 1245/1380 MHz · 36.36W · engine on CPU fallback"
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-10T06:12:00Z",
-      "since": "2026-12-10T05:22:31Z",
+      "last_checked": "2026-12-10T06:17:00Z",
+      "since": "2026-12-10T05:29:28Z",
       "uptime_pct": 100.0
     }
   ]

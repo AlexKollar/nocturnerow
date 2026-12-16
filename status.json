@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T08:14:31Z",
+  "generated": "2026-12-16T08:19:31Z",
   "window": 48,
   "services": [
     {
@@ -9,31 +9,6 @@
       "cat": "site",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-16T07:27:02Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:28:02Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:29:02Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:30:02Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:31:02Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND nocturnerow.com"
-        },
         {
           "t": "2026-12-16T07:32:02Z",
           "s": "down",
@@ -269,12 +244,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 168
+        },
+        {
+          "t": "2026-12-16T08:15:02Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 118
+        },
+        {
+          "t": "2026-12-16T08:16:02Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 167
+        },
+        {
+          "t": "2026-12-16T08:17:02Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 167
+        },
+        {
+          "t": "2026-12-16T08:18:02Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 157
+        },
+        {
+          "t": "2026-12-16T08:19:02Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 217
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-16T08:14:02Z",
+      "last_checked": "2026-12-16T08:19:02Z",
       "since": "2026-12-16T07:54:02Z",
-      "uptime_pct": 43.8
+      "uptime_pct": 54.2
     },
     {
       "id": "presence",
@@ -283,31 +288,6 @@
       "cat": "site",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-16T07:27:26Z",
-          "s": "down",
-          "note": "no answer (URLError)"
-        },
-        {
-          "t": "2026-12-16T07:28:26Z",
-          "s": "down",
-          "note": "no answer (URLError)"
-        },
-        {
-          "t": "2026-12-16T07:29:26Z",
-          "s": "down",
-          "note": "no answer (URLError)"
-        },
-        {
-          "t": "2026-12-16T07:30:26Z",
-          "s": "down",
-          "note": "no answer (URLError)"
-        },
-        {
-          "t": "2026-12-16T07:31:26Z",
-          "s": "down",
-          "note": "no answer (URLError)"
-        },
         {
           "t": "2026-12-16T07:32:26Z",
           "s": "down",
@@ -544,12 +524,42 @@
           "s": "up",
           "note": "HTTP 200 · valid JSON",
           "ms": 103
+        },
+        {
+          "t": "2026-12-16T08:15:31Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 124
+        },
+        {
+          "t": "2026-12-16T08:16:31Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 138
+        },
+        {
+          "t": "2026-12-16T08:17:31Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 106
+        },
+        {
+          "t": "2026-12-16T08:18:31Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 189
+        },
+        {
+          "t": "2026-12-16T08:19:31Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 383
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-16T08:14:31Z",
+      "last_checked": "2026-12-16T08:19:31Z",
       "since": "2026-12-16T07:53:28Z",
-      "uptime_pct": 45.8
+      "uptime_pct": 56.2
     },
     {
       "id": "dhd",
@@ -558,31 +568,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-16T07:26:33Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND dhd.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:27:33Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND dhd.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:28:33Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND dhd.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:29:33Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND dhd.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:30:33Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND dhd.nocturnerow.com"
-        },
         {
           "t": "2026-12-16T07:31:33Z",
           "s": "down",
@@ -797,11 +782,36 @@
           "t": "2026-12-16T08:13:33Z",
           "s": "down",
           "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:14:33Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:15:33Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:16:33Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:17:33Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:18:33Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
         }
       ],
       "state": "down",
-      "last_checked": "2026-12-16T08:13:33Z",
-      "since": "2026-12-16T07:26:33Z",
+      "last_checked": "2026-12-16T08:18:33Z",
+      "since": "2026-12-16T07:31:33Z",
       "uptime_pct": 0.0
     },
     {
@@ -811,31 +821,6 @@
       "cat": "page",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-16T07:26:44Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND onlynavi.fans"
-        },
-        {
-          "t": "2026-12-16T07:27:44Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND onlynavi.fans"
-        },
-        {
-          "t": "2026-12-16T07:28:44Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND onlynavi.fans"
-        },
-        {
-          "t": "2026-12-16T07:29:44Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND onlynavi.fans"
-        },
-        {
-          "t": "2026-12-16T07:30:44Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND onlynavi.fans"
-        },
         {
           "t": "2026-12-16T07:31:44Z",
           "s": "down",
@@ -1071,12 +1056,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 274
+        },
+        {
+          "t": "2026-12-16T08:14:44Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 327
+        },
+        {
+          "t": "2026-12-16T08:15:44Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 369
+        },
+        {
+          "t": "2026-12-16T08:16:44Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 203
+        },
+        {
+          "t": "2026-12-16T08:17:44Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 309
+        },
+        {
+          "t": "2026-12-16T08:18:44Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 283
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-16T08:13:44Z",
+      "last_checked": "2026-12-16T08:18:44Z",
       "since": "2026-12-16T07:53:44Z",
-      "uptime_pct": 43.8
+      "uptime_pct": 54.2
     },
     {
       "id": "mesh2475",
@@ -1085,31 +1100,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-16T07:26:04Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:27:04Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:28:04Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:29:04Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:30:04Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rpmesh.nocturnerow.com"
-        },
         {
           "t": "2026-12-16T07:31:04Z",
           "s": "down",
@@ -1324,11 +1314,36 @@
           "t": "2026-12-16T08:13:04Z",
           "s": "down",
           "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:14:04Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:15:04Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:16:04Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:17:04Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:18:04Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
         }
       ],
       "state": "down",
-      "last_checked": "2026-12-16T08:13:04Z",
-      "since": "2026-12-16T07:26:04Z",
+      "last_checked": "2026-12-16T08:18:04Z",
+      "since": "2026-12-16T07:31:04Z",
       "uptime_pct": 0.0
     },
     {
@@ -1338,31 +1353,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-16T07:26:05Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:27:05Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:28:05Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:29:05Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rpmesh.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:30:05Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rpmesh.nocturnerow.com"
-        },
         {
           "t": "2026-12-16T07:31:05Z",
           "s": "down",
@@ -1577,11 +1567,36 @@
           "t": "2026-12-16T08:13:05Z",
           "s": "down",
           "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:14:05Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:15:05Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:16:05Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:17:05Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:18:05Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
         }
       ],
       "state": "down",
-      "last_checked": "2026-12-16T08:13:05Z",
-      "since": "2026-12-16T07:26:05Z",
+      "last_checked": "2026-12-16T08:18:05Z",
+      "since": "2026-12-16T07:31:05Z",
       "uptime_pct": 0.0
     },
     {
@@ -1591,31 +1606,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-16T07:27:26Z",
-          "s": "down",
-          "note": "no answer (gaierror: [Errno -2] Name or service not known)"
-        },
-        {
-          "t": "2026-12-16T07:28:26Z",
-          "s": "down",
-          "note": "no answer (gaierror: [Errno -2] Name or service not known)"
-        },
-        {
-          "t": "2026-12-16T07:29:26Z",
-          "s": "down",
-          "note": "no answer (gaierror: [Errno -2] Name or service not known)"
-        },
-        {
-          "t": "2026-12-16T07:30:26Z",
-          "s": "down",
-          "note": "no answer (gaierror: [Errno -2] Name or service not known)"
-        },
-        {
-          "t": "2026-12-16T07:31:26Z",
-          "s": "down",
-          "note": "no answer (gaierror: [Errno -2] Name or service not known)"
-        },
         {
           "t": "2026-12-16T07:32:26Z",
           "s": "down",
@@ -1830,11 +1820,36 @@
           "t": "2026-12-16T08:14:31Z",
           "s": "down",
           "note": "no answer (TimeoutError: timed out)"
+        },
+        {
+          "t": "2026-12-16T08:15:31Z",
+          "s": "down",
+          "note": "no answer (TimeoutError: timed out)"
+        },
+        {
+          "t": "2026-12-16T08:16:31Z",
+          "s": "down",
+          "note": "no answer (TimeoutError: timed out)"
+        },
+        {
+          "t": "2026-12-16T08:17:31Z",
+          "s": "down",
+          "note": "no answer (TimeoutError: timed out)"
+        },
+        {
+          "t": "2026-12-16T08:18:31Z",
+          "s": "down",
+          "note": "no answer (TimeoutError: timed out)"
+        },
+        {
+          "t": "2026-12-16T08:19:31Z",
+          "s": "down",
+          "note": "no answer (TimeoutError: timed out)"
         }
       ],
       "state": "down",
-      "last_checked": "2026-12-16T08:14:31Z",
-      "since": "2026-12-16T07:27:26Z",
+      "last_checked": "2026-12-16T08:19:31Z",
+      "since": "2026-12-16T07:32:26Z",
       "uptime_pct": 0.0
     },
     {
@@ -1844,31 +1859,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-16T07:26:37Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rockport.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:27:37Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rockport.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:28:37Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rockport.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:29:37Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rockport.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:30:37Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND rockport.nocturnerow.com"
-        },
         {
           "t": "2026-12-16T07:31:37Z",
           "s": "down",
@@ -2083,11 +2073,36 @@
           "t": "2026-12-16T08:13:37Z",
           "s": "down",
           "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:14:37Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:15:37Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:16:37Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:17:37Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:18:37Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
         }
       ],
       "state": "down",
-      "last_checked": "2026-12-16T08:13:37Z",
-      "since": "2026-12-16T07:26:37Z",
+      "last_checked": "2026-12-16T08:18:37Z",
+      "since": "2026-12-16T07:31:37Z",
       "uptime_pct": 0.0
     },
     {
@@ -2098,31 +2113,6 @@
       "face_note": false,
       "ticks": [
         {
-          "t": "2026-12-16T07:27:06Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND forum.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:28:06Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND forum.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:29:06Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND forum.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:30:06Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND forum.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:31:06Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND forum.nocturnerow.com"
-        },
-        {
           "t": "2026-12-16T07:32:06Z",
           "s": "down",
           "note": "getaddrinfo ENOTFOUND forum.nocturnerow.com"
@@ -2336,11 +2326,36 @@
           "t": "2026-12-16T08:14:06Z",
           "s": "down",
           "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:15:06Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:16:06Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:17:06Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:18:06Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:19:06Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
         }
       ],
       "state": "down",
-      "last_checked": "2026-12-16T08:14:06Z",
-      "since": "2026-12-16T07:27:06Z",
+      "last_checked": "2026-12-16T08:19:06Z",
+      "since": "2026-12-16T07:32:06Z",
       "uptime_pct": 0.0
     },
     {
@@ -2351,31 +2366,6 @@
       "face_note": false,
       "ticks": [
         {
-          "t": "2026-12-16T07:27:06Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND git.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:28:06Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND git.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:29:06Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND git.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:30:06Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND git.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-16T07:31:06Z",
-          "s": "down",
-          "note": "getaddrinfo ENOTFOUND git.nocturnerow.com"
-        },
-        {
           "t": "2026-12-16T07:32:06Z",
           "s": "down",
           "note": "getaddrinfo ENOTFOUND git.nocturnerow.com"
@@ -2589,11 +2579,36 @@
           "t": "2026-12-16T08:14:06Z",
           "s": "down",
           "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:15:06Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:16:06Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:17:06Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:18:06Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
+        },
+        {
+          "t": "2026-12-16T08:19:06Z",
+          "s": "down",
+          "note": "timeout of 30000ms exceeded"
         }
       ],
       "state": "down",
-      "last_checked": "2026-12-16T08:14:06Z",
-      "since": "2026-12-16T07:27:06Z",
+      "last_checked": "2026-12-16T08:19:06Z",
+      "since": "2026-12-16T07:32:06Z",
       "uptime_pct": 0.0
     },
     {
@@ -2603,31 +2618,6 @@
       "cat": "house",
       "face_note": true,
       "ticks": [
-        {
-          "t": "2026-12-16T07:27:26Z",
-          "s": "up",
-          "note": "37°C · 1245/1380 MHz · 37.37W · engine on CPU fallback"
-        },
-        {
-          "t": "2026-12-16T07:28:26Z",
-          "s": "up",
-          "note": "37°C · 1245/1380 MHz · 37.37W · engine on CPU fallback"
-        },
-        {
-          "t": "2026-12-16T07:29:26Z",
-          "s": "up",
-          "note": "37°C · 1245/1380 MHz · 37.27W · engine on CPU fallback"
-        },
-        {
-          "t": "2026-12-16T07:30:26Z",
-          "s": "up",
-          "note": "37°C · 1245/1380 MHz · 37.27W · engine on CPU fallback"
-        },
-        {
-          "t": "2026-12-16T07:31:26Z",
-          "s": "up",
-          "note": "37°C · 1245/1380 MHz · 37.27W · engine on CPU fallback"
-        },
         {
           "t": "2026-12-16T07:32:26Z",
           "s": "up",
@@ -2842,11 +2832,36 @@
           "t": "2026-12-16T08:14:31Z",
           "s": "up",
           "note": "37°C · 1245/1380 MHz · 37.18W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-12-16T08:15:31Z",
+          "s": "up",
+          "note": "37°C · 1245/1380 MHz · 37.17W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-12-16T08:16:31Z",
+          "s": "up",
+          "note": "37°C · 1245/1380 MHz · 37.27W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-12-16T08:17:31Z",
+          "s": "up",
+          "note": "37°C · 1245/1380 MHz · 37.27W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-12-16T08:18:31Z",
+          "s": "up",
+          "note": "37°C · 1245/1380 MHz · 37.27W · engine on CPU fallback"
+        },
+        {
+          "t": "2026-12-16T08:19:31Z",
+          "s": "up",
+          "note": "37°C · 1245/1380 MHz · 37.18W · engine on CPU fallback"
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-16T08:14:31Z",
-      "since": "2026-12-16T07:27:26Z",
+      "last_checked": "2026-12-16T08:19:31Z",
+      "since": "2026-12-16T07:32:26Z",
       "uptime_pct": 100.0
     }
   ]

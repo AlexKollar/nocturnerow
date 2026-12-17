@@ -28,6 +28,41 @@
 <meta name="twitter:image" content="https://nocturnerow.com{{ shareimg | default: '/logo.png' }}">
 {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
 <link rel="icon" href="/logo.png">
+{% unless page.noanalytics %}
+<!-- The ledger. GoatCounter on the Row's own hardware (ledger.nocturnerow.com):
+     cookieless, no address stored, no third party, aggregates only -- it exists
+     to answer whether anyone's out there. Opt out with #toggle-goatcounter.
+     Pages that carry secrets in the URL set noanalytics: true and aren't counted at all. -->
+<script data-goatcounter="https://ledger.nocturnerow.com/count" async src="/ledger.js"></script>
+<script>
+(function(){
+  var sent={};
+  window.nrLedgerEvent=function(name,title){
+    if(!name||sent[name])return; sent[name]=1;
+    var tries=0;
+    (function go(){
+      if(window.goatcounter&&window.goatcounter.count){
+        window.goatcounter.count({event:true,path:name,title:title||name,referrer:''});
+      }else if(tries++<40){ setTimeout(go,250); }
+    })();
+  };
+  // Podcast plays: 'play' doesn't bubble, so listen in the capture phase.
+  // One event per episode per page load -- pause/resume isn't a new listener.
+  document.addEventListener('play',function(e){
+    var a=e.target; if(!a||a.tagName!=='AUDIO')return;
+    var src=a.currentSrc||a.src||'', m=src.match(/\/([^\/?#]+)\.mp3/);
+    if(m) window.nrLedgerEvent('play-'+m[1], 'Podcast play: '+m[1]);
+  },true);
+  // Paper PDF downloads (the reader itself reports reads from papers.html).
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a[href$=".pdf"]'):null;
+    if(!a)return;
+    var m=(a.getAttribute('href')||'').match(/\/([^\/?#]+)\.pdf$/);
+    if(m) window.nrLedgerEvent('pdf-'+m[1], 'Paper PDF: '+m[1]);
+  },true);
+})();
+</script>
+{% endunless %}
 <style>
 :root{--bg:#0b0f14;--panel:#111823;--line:#1f2c3d;--text:#e6edf3;--muted:#9fb0c1;--accent:#2dd4bf;--ease-open:cubic-bezier(.22,.8,.3,1);--open-time:.65s}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}

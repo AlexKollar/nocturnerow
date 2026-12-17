@@ -88,6 +88,7 @@ updInd();
 if(io)io.disconnect();
 io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){curPage=parseInt(e.target.dataset.page,10);updInd();}});},{rootMargin:'-40% 0px -50% 0px'});
 rPages.querySelectorAll('img').forEach(function(im){io.observe(im);});
+if(window.nrLedgerEvent)nrLedgerEvent('paper-'+slug,'Paper read: '+cur.title);
 if(!skipHash)history.replaceState(null,'','#read/'+slug);
 window.scrollTo(0,0);
 }

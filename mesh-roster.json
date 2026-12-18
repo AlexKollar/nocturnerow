@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-18T10:13:22Z",
- "generatedTs": 1797588802,
+ "generated": "2026-12-18T10:18:22Z",
+ "generatedTs": 1797589102,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 9,
+  "known": 10,
   "live": 3,
-  "dormant": 6
+  "dormant": 7
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797588802,
+   "lastSeen": 1797589102,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,12 +28,12 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797588795,
+   "lastSeen": 1797589096,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
    "person": "alex",
-   "borrowing": true,
+   "borrowing": false,
    "lastBorrow": 1797587114
   },
   {
@@ -41,7 +41,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797588717,
+   "lastSeen": 1797589019,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -57,7 +57,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797588802,
+   "lastSeen": 1797589102,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -131,16 +131,29 @@
    "lastBorrow": 1796613944
   },
   {
+   "id": 45,
+   "label": "htch-runtime",
+   "kind": "seat",
+   "state": "dormant",
+   "lastSeen": null,
+   "joined": 1797588818,
+   "source": "fedinet",
+   "trust": "test-rig",
+   "person": null,
+   "borrowing": false,
+   "lastBorrow": null
+  },
+  {
    "id": 217538,
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797588795,
+   "lastSeen": 1797589096,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
    "person": "alex",
-   "borrowing": true,
+   "borrowing": false,
    "lastBorrow": 1797587114
   },
   {
@@ -162,7 +175,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797588717,
+   "lastSeen": 1797589019,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -189,21 +202,5 @@
    "kind": "same-person"
   }
  ],
- "events": [
-  {
-   "ts": 1797587012,
-   "type": "borrow",
-   "node": 217538
-  },
-  {
-   "ts": 1797587114,
-   "type": "borrow",
-   "node": 217538
-  },
-  {
-   "ts": 1797587152,
-   "type": "woke",
-   "node": 978170
-  }
- ]
+ "events": []
 }

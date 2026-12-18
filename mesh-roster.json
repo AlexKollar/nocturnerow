@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T09:12:52Z",
- "generatedTs": 1797585172,
+ "generated": "2026-12-18T09:18:22Z",
+ "generatedTs": 1797585502,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797585172,
+   "lastSeen": 1797585502,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,13 +28,13 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797585134,
+   "lastSeen": 1797585485,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
    "person": "alex",
    "borrowing": true,
-   "lastBorrow": 1797585134
+   "lastBorrow": 1797585460
   }
  ],
  "roster": [
@@ -43,7 +43,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797585172,
+   "lastSeen": 1797585502,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -121,13 +121,13 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797585134,
+   "lastSeen": 1797585485,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
    "person": "alex",
    "borrowing": true,
-   "lastBorrow": 1797585134
+   "lastBorrow": 1797585460
   },
   {
    "id": 930133,
@@ -166,31 +166,6 @@
   }
  ],
  "events": [
-  {
-   "ts": 1797583373,
-   "type": "borrow",
-   "node": 217538
-  },
-  {
-   "ts": 1797583414,
-   "type": "borrow",
-   "node": 217538
-  },
-  {
-   "ts": 1797583494,
-   "type": "borrow",
-   "node": 217538
-  },
-  {
-   "ts": 1797583558,
-   "type": "borrow",
-   "node": 217538
-  },
-  {
-   "ts": 1797583634,
-   "type": "borrow",
-   "node": 217538
-  },
   {
    "ts": 1797583717,
    "type": "borrow",
@@ -258,6 +233,21 @@
   },
   {
    "ts": 1797585134,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797585263,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797585397,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797585460,
    "type": "borrow",
    "node": 217538
   }

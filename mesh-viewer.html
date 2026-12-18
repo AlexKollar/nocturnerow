@@ -3,13 +3,13 @@ layout: default
 title: The Mesh, Live
 permalink: /mesh-viewer.html
 share_image: /share-mesh-viewer.png
-description: "The Rockport Mesh, drawn as it actually is — only the nodes awake on the mesh right now, lit bone-white and teal; asleep nodes leave the sky until they stir. A live cloud you can turn in your hands, fed by the founding gateway's own records."
+description: "The Rockport Mesh, drawn as it actually is — only the nodes awake right now, each colored for how it's connected — Rowhouse, PET, Apex, federation, paired direct, test rig. Asleep nodes leave the sky until they stir, and stay in the ledger below. A live cloud you can turn in your hands, fed by the founding gateway's own records."
 ---
 <main class="wrap">
 <div class="hero">
 <p class="txhead">APEX | MESH — THE SKY OVER THE ROW</p>
 <h1><span class="hglitch" data-text="The Mesh, live."><span id="mv-tagline" class="tagline-cursor">The Mesh, live.</span></span></h1>
-<p class="sub">Every node awake on the Rockport Mesh right now, drawn as it actually is — they burn bone-white and teal. Asleep nodes leave the sky until they stir: this list is the living mesh, not the whole roster. Drag to turn the sky. It is fed by the founding gateway's own records, refreshed every few minutes — nothing here is staged.</p>
+<p class="sub">Every node awake on the Rockport Mesh right now, drawn as it actually is — the color says how someone is connected, not just that they are. Asleep nodes leave the sky until they stir; the ledger below keeps the whole roster, dimmed where it sleeps. Drag to turn the sky. It is fed by the founding gateway's own records, refreshed every few minutes — nothing here is staged.</p>
 <p class="mv-counts" id="mvCounts">Reading the sky…</p>
 </div>
 <section>
@@ -24,6 +24,10 @@ description: "The Rockport Mesh, drawn as it actually is — only the nodes awak
 .mv-note{max-width:760px;margin:18px auto 0;color:var(--muted);font-size:14.5px;line-height:1.65}
 .mv-note b{color:var(--text)}
 .mv-roster{max-width:900px;margin:26px auto 0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.mv-roster .scroll{overflow-x:auto}
+.mv-roster tr.asleep td{opacity:.5}
+.mv-roster .sw{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+@media(max-width:640px){.mv-stage canvas{height:420px}.mv-roster th,.mv-roster td{padding:8px 10px;font-size:13px;white-space:nowrap}.mv-legend{justify-content:flex-start}}
 .mv-roster table{width:100%;border-collapse:collapse;font-size:14px}
 .mv-roster th,.mv-roster td{padding:9px 14px;text-align:left;border-bottom:1px solid var(--line)}
 .mv-roster th{color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
@@ -42,19 +46,15 @@ description: "The Rockport Mesh, drawn as it actually is — only the nodes awak
 .mv-roster td.seen{color:var(--muted)}
 </style>
 <div class="mv-stage" id="mvStage"><button class="mv-fs" id="mvFsBtn" type="button">Full screen</button><canvas id="mvCanvas" role="img" aria-label="A slowly turning cloud of nodes: the Rockport Mesh rendered in 3D, showing only the nodes awake right now. Neo-Arcadia, the founding gateway, sits at the heart; awake nodes glow."></canvas></div>
-<div class="mv-legend">
-<span><span class="sw" style="background:#e6edf3;box-shadow:0 0 7px #2dd4bf"></span>Awake — heard from within the last 30 minutes</span>
-<span><span class="sw" style="background:#8a4d1d"></span>Asleep — off the sky until it stirs</span>
-<span><span class="sw" style="background:#2dd4bf"></span>A pulse — the gateway's ledger recording the Mesh at work</span>
-</div>
-<p class="mv-note"><b>A pulse is not decoration.</b> It fires only when the gateway's own ledger records the Mesh doing something — a node waking up, or a borrow being served along that road. A quiet sky means a quiet Mesh. This is the Mesh <b>as seen from its founding gateway</b>, Neo-Arcadia: every road drawn here runs to the gateway, because that is where the record is kept. Membership is the signed roster itself, and a member keeps its seat while it sleeps — but the sky shows only the awake: a sleeping node leaves this list until it stirs, and nothing is ever drawn awake on a guess.</p>
+<div class="mv-legend" id="mvLegend"></div>
+<p class="mv-note"><b>A pulse is not decoration.</b> It fires only when the gateway's own ledger records the Mesh doing something — a node waking up, or a borrow being served along that road. A quiet sky means a quiet Mesh. This is the Mesh <b>as seen from its founding gateway</b>, Neo-Arcadia: every road drawn here runs to the gateway, because that is where the record is kept. The colors come from evidence, not guesses: a seat reports what it runs, the house knows a few seats by name, and everyone else is named for the trust the house actually holds — federation member or paired direct — until their own bridge says more. A PET node is a person's account rather than a machine, so a phone and a laptop that belong to the same person draw linked, never as strangers. Test rigs enroll themselves under auto-admit, and they read as rigs. The sky shows only the awake, and nothing is ever drawn awake on a guess.</p>
 <div class="mv-roster" id="mvRoster" hidden>
 <details id="mvLedger">
-<summary>The ledger — every awake node, in plain text</summary>
-<table>
-<thead><tr><th>Node</th><th>Kind</th><th>State</th><th>Last heard</th></tr></thead>
+<summary>The ledger — everyone the house knows, in plain text</summary>
+<div class="scroll"><table>
+<thead><tr><th>Node</th><th>Trust</th><th>How</th><th>State</th><th>Last heard</th></tr></thead>
 <tbody id="mvRosterBody"></tbody>
-</table>
+</table></div>
 </details>
 </div>
 <p style="margin-top:26px"><a class="btn" href="/mesh.html">How the Mesh works</a> <a class="btn solid" href="/rockport-mesh.html">Join Rockport Mesh</a></p>
@@ -88,7 +88,24 @@ function makeSprite(color, core){
 var sprLive = makeSprite("rgba(45,212,191,0.55)", "rgba(230,237,243,1)");
 var sprEmber = makeSprite("rgba(138,77,29,0.5)", "rgba(196,110,44,0.9)");
 var sprGw = makeSprite("rgba(45,212,191,0.8)", "rgba(230,237,243,1)");
+var TRUST = {
+  "gateway":    {c:"#e6edf3", glow:"rgba(230,237,243,0.8)", name:"The house", why:"Neo-Arcadia, the founding gateway"},
+  "rowhouse":   {c:"#2dd4bf", glow:"rgba(45,212,191,0.6)", name:"Rowhouse", why:"the OS itself, Navi native to it"},
+  "pet":        {c:"#f472b6", glow:"rgba(244,114,182,0.6)", name:"PET access", why:"a person's account — phone or web"},
+  "apex":       {c:"#a78bfa", glow:"rgba(167,139,250,0.6)", name:"Apex", why:"Apex in the wild, no whole OS required"},
+  "federation": {c:"#60a5fa", glow:"rgba(96,165,250,0.55)", name:"Federation", why:"signed roster, client not yet reported"},
+  "paired":     {c:"#cbd5e1", glow:"rgba(203,213,225,0.5)", name:"Paired direct", why:"paired to the house, client not yet reported"},
+  "test-rig":   {c:"#6b7280", glow:"rgba(107,114,128,0.4)", name:"Test rig", why:"the house's own machinery, not a person"}
+};
+Object.keys(TRUST).forEach(function(k){ TRUST[k].spr = makeSprite(TRUST[k].glow, "rgba(230,237,243,0.95)"); });
+function trustOf(n){ return TRUST[n.trust] || TRUST[n.kind === "gateway" ? "gateway" : "paired"]; }
+(function(){ var el=document.getElementById("mvLegend"); if(!el) return;
+  el.innerHTML = Object.keys(TRUST).map(function(k){ var t=TRUST[k];
+    return '<span><span class="sw" style="background:'+t.c+';box-shadow:0 0 7px '+t.c+'"></span><b style="color:var(--text)">'+t.name+'</b> — '+t.why+'</span>';
+  }).join("") + '<span><span class="sw" style="background:#8a4d1d"></span>Asleep — off the sky, dimmed in the ledger</span>';
+})();
 
+function esc(x){ return String(x==null?"":x).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
 function ago(ts, now){
   if(!ts) return "never";
   var s = Math.max(0, now - ts);
@@ -145,10 +162,10 @@ function applyFeed(data, first){
   data.nodes.forEach(function(n){
     seen[n.id] = true;
     var ex = byId[n.id];
-    if(ex){ ex.label = n.label; ex.kind = n.kind; ex.lastSeen = n.lastSeen; ex.borrowing = n.borrowing; ex.source = n.source; }
+    if(ex){ ex.label = n.label; ex.kind = n.kind; ex.lastSeen = n.lastSeen; ex.borrowing = n.borrowing; ex.source = n.source; ex.trust = n.trust; ex.person = n.person; ex.door = n.door; }
     else{
       var th = Math.random() * Math.PI * 2, ph = Math.acos(2 * Math.random() - 1), r = 120 + Math.random() * 60;
-      var node = { id: n.id, label: n.label, kind: n.kind, lastSeen: n.lastSeen, borrowing: n.borrowing, source: n.source,
+      var node = { id: n.id, label: n.label, kind: n.kind, lastSeen: n.lastSeen, borrowing: n.borrowing, source: n.source, trust: n.trust, person: n.person, door: n.door,
         x: r * Math.sin(ph) * Math.cos(th), y: r * Math.sin(ph) * Math.sin(th), z: r * Math.cos(ph) };
       if(n.kind === "gateway"){ node.x = 0; node.y = 0; node.z = 0; }
       nodes.push(node); byId[n.id] = node;
@@ -183,7 +200,7 @@ function renderCounts(now){
 }
 function renderRoster(now){
   if(!feed) return;
-  var rows = nodes.slice().sort(function(a, b){
+  var rows = (feed.roster || nodes).slice().sort(function(a, b){
     var ga = a.kind === "gateway" ? 0 : 1, gb = b.kind === "gateway" ? 0 : 1;
     if(ga !== gb) return ga - gb;
     var sa = stateOf(a, now) === "live" ? 0 : 1, sb = stateOf(b, now) === "live" ? 0 : 1;
@@ -191,7 +208,11 @@ function renderRoster(now){
     return (b.lastSeen || 0) - (a.lastSeen || 0);
   }).map(function(n){
     var st = stateOf(n, now);
-    return "<tr><td>" + n.label + "</td><td>" + (n.kind === "gateway" ? "Gateway — Node № 001" : "Seat" + (n.source === "paired" ? " — paired direct" : "") + (n.borrowing ? " · borrowing Navi" : "")) +
+    var t = trustOf(n);
+    var how = n.kind === "gateway" ? "Gateway \u2014 Node \u2116 001"
+      : n.trust === "pet" ? "PET account" + (n.door ? " \u00b7 last door " + n.door : "") + (n.person ? " \u00b7 same person as their seat" : "")
+      : (n.source === "paired" ? "Paired direct to the house" : n.source === "pet" ? "PET test account" : "Signed federation roster") + (n.borrowing ? " \u00b7 borrowing Navi" : "");
+    return "<tr" + (st === "live" ? "" : ' class="asleep"') + "><td>" + esc(n.label) + '</td><td><span class="sw" style="background:' + t.c + '"></span>' + t.name + "</td><td>" + how +
       "</td><td class=\"st-" + st + "\">" + (st === "live" ? "Awake" : "Asleep") +
       "</td><td class=\"seen\">" + (n.kind === "gateway" ? "this record's keeper" : ago(n.lastSeen, now)) + "</td></tr>";
   }).join("");
@@ -229,11 +250,14 @@ function draw(nowMs){
   es.forEach(function(e){
     var a = pts[e.a], b = pts[e.b]; if(!a || !b) return;
     var bothLive = stateOf(byId[e.a], now) === "live" && stateOf(byId[e.b], now) === "live";
-    ctx.strokeStyle = e.kind === "borrow"
+    ctx.setLineDash(e.kind === "same-person" ? [4,4] : []);
+    ctx.strokeStyle = e.kind === "same-person" ? "rgba(244,114,182,0.55)"
+      : e.kind === "access" ? "rgba(244,114,182,0.3)"
+      : e.kind === "borrow"
       ? (bothLive ? "rgba(45,212,191,0.4)" : "rgba(45,212,191,0.13)")
       : "rgba(159,176,193,0.13)";
     ctx.lineWidth = e.kind === "borrow" ? 1.3 : 1;
-    ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); ctx.setLineDash([]);
   });
   pulses = pulses.filter(function(p){ return nowMs - p.t0 < p.dur; });
   pulses.forEach(function(p){
@@ -260,8 +284,8 @@ function draw(nowMs){
       ctx.beginPath(); ctx.arc(p.x, p.y, 3.4 * p.s, 0, 6.2832); ctx.fill();
     } else if(st === "live"){
       R = 10 * p.s;
-      ctx.drawImage(sprLive, p.x - R * 2, p.y - R * 2, R * 4, R * 4);
-      ctx.fillStyle = "#e6edf3";
+      ctx.drawImage(trustOf(n).spr, p.x - R * 2, p.y - R * 2, R * 4, R * 4);
+      ctx.fillStyle = trustOf(n).c;
       ctx.beginPath(); ctx.arc(p.x, p.y, 3 * p.s, 0, 6.2832); ctx.fill();
     } else {
       R = 7 * p.s;
@@ -274,6 +298,8 @@ function draw(nowMs){
       ctx.textAlign = "center";
       ctx.fillStyle = n.kind === "gateway" ? "#2dd4bf" : "rgba(230,237,243,0.92)";
       ctx.fillText(n.label, p.x, p.y + (n.kind === "gateway" ? 30 : 22) * p.s + 8);
+      if(hover === n && n.kind !== "gateway"){ ctx.font = "11px sans-serif"; ctx.fillStyle = trustOf(n).c;
+        ctx.fillText(trustOf(n).name + " \u00b7 " + ago(n.lastSeen, now), p.x, p.y + 22 * p.s + 24); }
     }
   });
 }
@@ -335,6 +361,9 @@ document.addEventListener("fullscreenchange", function(){
   fsBtn.textContent = document.fullscreenElement ? "Exit full screen" : "Full screen";
   resize();
 });
+var ledger = document.getElementById("mvLedger");
+try{ if(localStorage.getItem("mv-ledger-open") === "1") ledger.open = true; }catch(e){}
+ledger.addEventListener("toggle", function(){ try{ localStorage.setItem("mv-ledger-open", ledger.open ? "1" : "0"); }catch(e){} });
 window.addEventListener("resize", resize);
 resize();
 loadFeed(true);

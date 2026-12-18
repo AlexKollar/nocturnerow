@@ -186,6 +186,7 @@ function applyFeed(data, first){
       if(ev.ts > lastEventTs){ firePulse(ev.node, ev.type); lastEventTs = ev.ts; }
     });
   }
+  resize();
   renderCounts(now);
   renderRoster(now);
 }
@@ -224,7 +225,7 @@ function resize(){
   DPR = Math.min(window.devicePixelRatio || 1, 2);
   W = r.width; H = r.height;
   canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
-  fitZ = Math.min(W / 900, H / 560) || 1;
+  fitZ = (Math.min(W / 900, H / 560) || 1) * (nodes.length && nodes.length <= 4 ? 1.9 : nodes.length <= 8 ? 1.3 : 1);
 }
 function project(n){
   var cx = Math.cos(rotX), sx = Math.sin(rotX), cy = Math.cos(rotY), sy = Math.sin(rotY);

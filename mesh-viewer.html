@@ -145,10 +145,10 @@ function applyFeed(data, first){
   data.nodes.forEach(function(n){
     seen[n.id] = true;
     var ex = byId[n.id];
-    if(ex){ ex.label = n.label; ex.kind = n.kind; ex.lastSeen = n.lastSeen; }
+    if(ex){ ex.label = n.label; ex.kind = n.kind; ex.lastSeen = n.lastSeen; ex.borrowing = n.borrowing; ex.source = n.source; }
     else{
       var th = Math.random() * Math.PI * 2, ph = Math.acos(2 * Math.random() - 1), r = 120 + Math.random() * 60;
-      var node = { id: n.id, label: n.label, kind: n.kind, lastSeen: n.lastSeen,
+      var node = { id: n.id, label: n.label, kind: n.kind, lastSeen: n.lastSeen, borrowing: n.borrowing, source: n.source,
         x: r * Math.sin(ph) * Math.cos(th), y: r * Math.sin(ph) * Math.sin(th), z: r * Math.cos(ph) };
       if(n.kind === "gateway"){ node.x = 0; node.y = 0; node.z = 0; }
       nodes.push(node); byId[n.id] = node;
@@ -191,7 +191,7 @@ function renderRoster(now){
     return (b.lastSeen || 0) - (a.lastSeen || 0);
   }).map(function(n){
     var st = stateOf(n, now);
-    return "<tr><td>" + n.label + "</td><td>" + (n.kind === "gateway" ? "Gateway — Node № 001" : "Seat") +
+    return "<tr><td>" + n.label + "</td><td>" + (n.kind === "gateway" ? "Gateway — Node № 001" : "Seat" + (n.source === "paired" ? " — paired direct" : "") + (n.borrowing ? " · borrowing Navi" : "")) +
       "</td><td class=\"st-" + st + "\">" + (st === "live" ? "Awake" : "Asleep") +
       "</td><td class=\"seen\">" + (n.kind === "gateway" ? "this record's keeper" : ago(n.lastSeen, now)) + "</td></tr>";
   }).join("");

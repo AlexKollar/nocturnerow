@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-18T07:50:22Z",
- "generatedTs": 1797580222,
+ "generated": "2026-12-18T07:50:48Z",
+ "generatedTs": 1797580248,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 2,
+  "known": 9,
   "live": 2,
-  "dormant": 5
+  "dormant": 7
  },
  "nodes": [
   {
@@ -15,9 +15,11 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797580222,
+   "lastSeen": 1797580248,
    "joined": 1794634567,
    "source": "gateway",
+   "trust": "gateway",
+   "person": null,
    "borrowing": false,
    "lastBorrow": null
   },
@@ -26,11 +28,134 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797580222,
+   "lastSeen": 1797580244,
    "joined": null,
    "source": "paired",
+   "trust": "rowhouse",
+   "person": "alex",
    "borrowing": true,
    "lastBorrow": 1797578984
+  }
+ ],
+ "roster": [
+  {
+   "id": 1,
+   "label": "Neo-Arcadia",
+   "kind": "gateway",
+   "state": "live",
+   "lastSeen": 1797580248,
+   "joined": 1794634567,
+   "source": "gateway",
+   "trust": "gateway",
+   "person": null,
+   "borrowing": false,
+   "lastBorrow": null
+  },
+  {
+   "id": 3,
+   "label": "Tim (bazzite)",
+   "kind": "seat",
+   "state": "dormant",
+   "lastSeen": 1797182536,
+   "joined": 1794769104,
+   "source": "fedinet",
+   "trust": "apex",
+   "person": "tim",
+   "borrowing": false,
+   "lastBorrow": 1796370357
+  },
+  {
+   "id": 4,
+   "label": "Spartan (SKYNET2)",
+   "kind": "seat",
+   "state": "dormant",
+   "lastSeen": 1794879214,
+   "joined": 1794804138,
+   "source": "fedinet",
+   "trust": "apex",
+   "person": "spartan",
+   "borrowing": false,
+   "lastBorrow": 1794810642
+  },
+  {
+   "id": 7,
+   "label": "Parrot",
+   "kind": "seat",
+   "state": "dormant",
+   "lastSeen": 1796278988,
+   "joined": 1796151996,
+   "source": "fedinet",
+   "trust": "federation",
+   "person": null,
+   "borrowing": false,
+   "lastBorrow": null
+  },
+  {
+   "id": 11,
+   "label": "BlackRings",
+   "kind": "seat",
+   "state": "dormant",
+   "lastSeen": 1797570608,
+   "joined": 1796432194,
+   "source": "fedinet",
+   "trust": "federation",
+   "person": null,
+   "borrowing": false,
+   "lastBorrow": null
+  },
+  {
+   "id": 44,
+   "label": "Mournblade",
+   "kind": "seat",
+   "state": "dormant",
+   "lastSeen": 1796613944,
+   "joined": 1796606492,
+   "source": "fedinet",
+   "trust": "federation",
+   "person": null,
+   "borrowing": false,
+   "lastBorrow": 1796613944
+  },
+  {
+   "id": 217538,
+   "label": "Alex's laptop",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797580244,
+   "joined": null,
+   "source": "paired",
+   "trust": "rowhouse",
+   "person": "alex",
+   "borrowing": true,
+   "lastBorrow": 1797578984
+  },
+  {
+   "id": 930133,
+   "label": "bob.row",
+   "kind": "seat",
+   "state": "dormant",
+   "lastSeen": 1797034121,
+   "joined": 1797034121,
+   "source": "pet",
+   "trust": "test-rig",
+   "person": null,
+   "door": null,
+   "borrowing": false,
+   "lastBorrow": null
+  },
+  {
+   "id": 978170,
+   "label": "Alex — PET",
+   "kind": "seat",
+   "state": "dormant",
+   "lastSeen": 1797577695,
+   "joined": 1797034121,
+   "source": "pet",
+   "trust": "pet",
+   "person": "alex",
+   "door": "iPhone",
+   "borrowing": false,
+   "lastBorrow": null
   }
  ],
  "edges": [

@@ -195,7 +195,7 @@ function renderCounts(now){
   var live = nodes.filter(function(n){ return stateOf(n, now) === "live"; }).length;
   var dormant = (feed.counts && feed.counts.dormant) || 0;
   countsEl.innerHTML = "<b>" + live + "</b> awake on the mesh now" +
-    (dormant ? " · " + dormant + " member" + (dormant === 1 ? "" : "s") + " asleep, off the sky" : "") +
+    (dormant ? " · " + dormant + " known node" + (dormant === 1 ? "" : "s") + " asleep, off the sky" : "") +
     " · feed read at the gateway, updated " +
     new Date(feed.generatedTs * 1000).toISOString().slice(11, 19) + " UTC";
 }

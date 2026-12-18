@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-18T08:39:52Z",
- "generatedTs": 1797583192,
+ "generated": "2026-12-18T08:45:22Z",
+ "generatedTs": 1797583522,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 9,
-  "live": 3,
-  "dormant": 6
+  "live": 2,
+  "dormant": 7
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797583192,
+   "lastSeen": 1797583522,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,27 +28,13 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797583177,
+   "lastSeen": 1797583520,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
    "person": "alex",
    "borrowing": true,
-   "lastBorrow": 1797583007
-  },
-  {
-   "id": 978170,
-   "label": "Alex — PET",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1797581542,
-   "joined": 1797034121,
-   "source": "pet",
-   "trust": "pet",
-   "person": "alex",
-   "door": "iPhone",
-   "borrowing": false,
-   "lastBorrow": null
+   "lastBorrow": 1797583494
   }
  ],
  "roster": [
@@ -57,7 +43,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797583192,
+   "lastSeen": 1797583522,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -135,13 +121,13 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797583177,
+   "lastSeen": 1797583520,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
    "person": "alex",
    "borrowing": true,
-   "lastBorrow": 1797583007
+   "lastBorrow": 1797583494
   },
   {
    "id": 930133,
@@ -161,7 +147,7 @@
    "id": 978170,
    "label": "Alex — PET",
    "kind": "seat",
-   "state": "live",
+   "state": "dormant",
    "lastSeen": 1797581542,
    "joined": 1797034121,
    "source": "pet",
@@ -177,16 +163,6 @@
    "a": 1,
    "b": 217538,
    "kind": "borrow"
-  },
-  {
-   "a": 1,
-   "b": 978170,
-   "kind": "access"
-  },
-  {
-   "a": 217538,
-   "b": 978170,
-   "kind": "same-person"
   }
  ],
  "events": [
@@ -227,6 +203,41 @@
   },
   {
    "ts": 1797583007,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797583209,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797583258,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797583298,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797583336,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797583373,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797583414,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797583494,
    "type": "borrow",
    "node": 217538
   }

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-18T11:34:22Z",
- "generatedTs": 1797593662,
+ "generated": "2026-12-18T11:39:52Z",
+ "generatedTs": 1797593992,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 13,
-  "live": 2,
-  "dormant": 11
+  "live": 3,
+  "dormant": 10
  },
  "nodes": [
   {
@@ -15,10 +15,23 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797593662,
+   "lastSeen": 1797593992,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
+   "person": null,
+   "borrowing": false,
+   "lastBorrow": null
+  },
+  {
+   "id": 11,
+   "label": "BlackRings",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797593723,
+   "joined": 1796432194,
+   "source": "fedinet",
+   "trust": "federation",
    "person": null,
    "borrowing": false,
    "lastBorrow": null
@@ -44,7 +57,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797593662,
+   "lastSeen": 1797593992,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -95,8 +108,8 @@
    "id": 11,
    "label": "BlackRings",
    "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1797570608,
+   "state": "live",
+   "lastSeen": 1797593723,
    "joined": 1796432194,
    "source": "fedinet",
    "trust": "federation",
@@ -214,9 +227,20 @@
  "edges": [
   {
    "a": 1,
+   "b": 11,
+   "kind": "member"
+  },
+  {
+   "a": 1,
    "b": 978170,
    "kind": "access"
   }
  ],
- "events": []
+ "events": [
+  {
+   "ts": 1797593992,
+   "type": "woke",
+   "node": 11
+  }
+ ]
 }

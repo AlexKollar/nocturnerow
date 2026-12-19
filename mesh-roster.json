@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T02:54:52Z",
- "generatedTs": 1797648892,
+ "generated": "2026-12-19T03:00:22Z",
+ "generatedTs": 1797649222,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797648892,
+   "lastSeen": 1797649222,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,25 +28,25 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797648841,
+   "lastSeen": 1797649202,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
    "person": "alex",
    "borrowing": true,
-   "lastBorrow": 1797648505
+   "lastBorrow": 1797649115
   },
   {
    "id": 978170,
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797648828,
+   "lastSeen": 1797649105,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
-   "door": "iPhone",
+   "door": "web",
    "borrowing": false,
    "lastBorrow": null
   }
@@ -57,7 +57,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797648892,
+   "lastSeen": 1797649222,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -187,13 +187,13 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797648841,
+   "lastSeen": 1797649202,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
    "person": "alex",
    "borrowing": true,
-   "lastBorrow": 1797648505
+   "lastBorrow": 1797649115
   },
   {
    "id": 930133,
@@ -214,12 +214,12 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797648828,
+   "lastSeen": 1797649105,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
-   "door": "iPhone",
+   "door": "web",
    "borrowing": false,
    "lastBorrow": null
   }
@@ -244,6 +244,21 @@
  "events": [
   {
    "ts": 1797648505,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797649041,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797649081,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797649115,
    "type": "borrow",
    "node": 217538
   }

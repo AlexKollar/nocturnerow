@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T05:45:22Z",
- "generatedTs": 1797659122,
+ "generated": "2026-12-19T05:50:52Z",
+ "generatedTs": 1797659452,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797659122,
+   "lastSeen": 1797659452,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,20 +28,20 @@
    "label": "Mournblade",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797658324,
+   "lastSeen": 1797659406,
    "joined": 1796606492,
    "source": "fedinet",
    "trust": "federation",
    "person": null,
    "borrowing": true,
-   "lastBorrow": 1797658324
+   "lastBorrow": 1797659406
   },
   {
    "id": 45,
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797659080,
+   "lastSeen": 1797659448,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -54,7 +54,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797659038,
+   "lastSeen": 1797659340,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -68,7 +68,7 @@
    "label": "Elric — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797658981,
+   "lastSeen": 1797659282,
    "joined": 1797655302,
    "source": "pet",
    "trust": "pet",
@@ -84,7 +84,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797659122,
+   "lastSeen": 1797659452,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -149,20 +149,20 @@
    "label": "Mournblade",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797658324,
+   "lastSeen": 1797659406,
    "joined": 1796606492,
    "source": "fedinet",
    "trust": "federation",
    "person": null,
    "borrowing": true,
-   "lastBorrow": 1797658324
+   "lastBorrow": 1797659406
   },
   {
    "id": 45,
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797659080,
+   "lastSeen": 1797659448,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -189,7 +189,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797659038,
+   "lastSeen": 1797659340,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -203,7 +203,7 @@
    "label": "Elric — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797658981,
+   "lastSeen": 1797659282,
    "joined": 1797655302,
    "source": "pet",
    "trust": "pet",
@@ -254,6 +254,26 @@
   {
    "ts": 1797658462,
    "type": "woke",
+   "node": 44
+  },
+  {
+   "ts": 1797659241,
+   "type": "borrow",
+   "node": 44
+  },
+  {
+   "ts": 1797659264,
+   "type": "borrow",
+   "node": 44
+  },
+  {
+   "ts": 1797659360,
+   "type": "borrow",
+   "node": 44
+  },
+  {
+   "ts": 1797659406,
+   "type": "borrow",
    "node": 44
   }
  ]

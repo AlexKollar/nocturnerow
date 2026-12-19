@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T03:22:22Z",
- "generatedTs": 1797650542,
+ "generated": "2026-12-19T03:27:52Z",
+ "generatedTs": 1797650872,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797650542,
+   "lastSeen": 1797650872,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,7 +28,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797650480,
+   "lastSeen": 1797650864,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
@@ -41,12 +41,12 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797650316,
+   "lastSeen": 1797650646,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
-   "door": "web",
+   "door": "iPhone",
    "borrowing": false,
    "lastBorrow": null
   }
@@ -57,7 +57,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797650542,
+   "lastSeen": 1797650872,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -187,7 +187,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797650480,
+   "lastSeen": 1797650864,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
@@ -214,12 +214,12 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797650316,
+   "lastSeen": 1797650646,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
-   "door": "web",
+   "door": "iPhone",
    "borrowing": false,
    "lastBorrow": null
   }
@@ -242,11 +242,6 @@
   }
  ],
  "events": [
-  {
-   "ts": 1797649041,
-   "type": "borrow",
-   "node": 217538
-  },
   {
    "ts": 1797649081,
    "type": "borrow",

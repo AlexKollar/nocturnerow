@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T05:12:22Z",
- "generatedTs": 1797657142,
+ "generated": "2026-12-19T05:17:52Z",
+ "generatedTs": 1797657472,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797657142,
+   "lastSeen": 1797657472,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,7 +28,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797657081,
+   "lastSeen": 1797657432,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -41,7 +41,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797656920,
+   "lastSeen": 1797657223,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -55,7 +55,7 @@
    "label": "Elric — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797656859,
+   "lastSeen": 1797657468,
    "joined": 1797655302,
    "source": "pet",
    "trust": "pet",
@@ -71,7 +71,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797657142,
+   "lastSeen": 1797657472,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -149,7 +149,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797657081,
+   "lastSeen": 1797657432,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -176,7 +176,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797656920,
+   "lastSeen": 1797657223,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -190,7 +190,7 @@
    "label": "Elric — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797656859,
+   "lastSeen": 1797657468,
    "joined": 1797655302,
    "source": "pet",
    "trust": "pet",
@@ -222,11 +222,5 @@
    "kind": "access"
   }
  ],
- "events": [
-  {
-   "ts": 1797655492,
-   "type": "joined",
-   "node": 946533
-  }
- ]
+ "events": []
 }

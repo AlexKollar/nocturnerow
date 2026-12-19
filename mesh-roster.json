@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-19T04:06:22Z",
- "generatedTs": 1797653182,
+ "generated": "2026-12-19T04:11:52Z",
+ "generatedTs": 1797653512,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 13,
+  "known": 9,
   "live": 3,
-  "dormant": 10
+  "dormant": 6
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797653182,
+   "lastSeen": 1797653512,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,20 +28,20 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797653132,
+   "lastSeen": 1797653510,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
    "person": "alex",
    "borrowing": true,
-   "lastBorrow": 1797651422
+   "lastBorrow": 1797653510
   },
   {
    "id": 978170,
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797653031,
+   "lastSeen": 1797653332,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -57,7 +57,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797653182,
+   "lastSeen": 1797653512,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -131,69 +131,17 @@
    "lastBorrow": 1796613944
   },
   {
-   "id": 45,
-   "label": "htch-runtime № 45",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1797588818,
-   "source": "fedinet",
-   "trust": "test-rig",
-   "person": null,
-   "borrowing": false,
-   "lastBorrow": null
-  },
-  {
-   "id": 46,
-   "label": "htch-runtime № 46",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1797589840,
-   "source": "fedinet",
-   "trust": "test-rig",
-   "person": null,
-   "borrowing": false,
-   "lastBorrow": null
-  },
-  {
-   "id": 47,
-   "label": "htch-runtime № 47",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1797589972,
-   "source": "fedinet",
-   "trust": "test-rig",
-   "person": null,
-   "borrowing": false,
-   "lastBorrow": null
-  },
-  {
-   "id": 48,
-   "label": "htch-runtime № 48",
-   "kind": "seat",
-   "state": "dormant",
-   "lastSeen": null,
-   "joined": 1797590081,
-   "source": "fedinet",
-   "trust": "test-rig",
-   "person": null,
-   "borrowing": false,
-   "lastBorrow": null
-  },
-  {
    "id": 217538,
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797653132,
+   "lastSeen": 1797653510,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
    "person": "alex",
    "borrowing": true,
-   "lastBorrow": 1797651422
+   "lastBorrow": 1797653510
   },
   {
    "id": 930133,
@@ -214,7 +162,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797653031,
+   "lastSeen": 1797653332,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -243,7 +191,7 @@
  ],
  "events": [
   {
-   "ts": 1797651422,
+   "ts": 1797653510,
    "type": "borrow",
    "node": 217538
   }

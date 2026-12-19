@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-19T06:56:52Z",
- "generatedTs": 1797663412,
+ "generated": "2026-12-19T07:02:22Z",
+ "generatedTs": 1797663742,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 10,
-  "live": 6,
-  "dormant": 4
+  "live": 5,
+  "dormant": 5
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797663412,
+   "lastSeen": 1797663742,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -37,24 +37,11 @@
    "lastBorrow": 1796370357
   },
   {
-   "id": 44,
-   "label": "Mournblade",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1797661927,
-   "joined": 1796606492,
-   "source": "fedinet",
-   "trust": "federation",
-   "person": null,
-   "borrowing": true,
-   "lastBorrow": 1797661927
-  },
-  {
    "id": 45,
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797663350,
+   "lastSeen": 1797663708,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -67,7 +54,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797663264,
+   "lastSeen": 1797663565,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -97,7 +84,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797663412,
+   "lastSeen": 1797663742,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -161,13 +148,13 @@
    "id": 44,
    "label": "Mournblade",
    "kind": "seat",
-   "state": "live",
+   "state": "dormant",
    "lastSeen": 1797661927,
    "joined": 1796606492,
    "source": "fedinet",
    "trust": "federation",
    "person": null,
-   "borrowing": true,
+   "borrowing": false,
    "lastBorrow": 1797661927
   },
   {
@@ -175,7 +162,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797663350,
+   "lastSeen": 1797663708,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -202,7 +189,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797663264,
+   "lastSeen": 1797663565,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -234,11 +221,6 @@
   },
   {
    "a": 1,
-   "b": 44,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
    "b": 45,
    "kind": "borrow"
   },
@@ -259,21 +241,6 @@
   }
  ],
  "events": [
-  {
-   "ts": 1797661885,
-   "type": "borrow",
-   "node": 44
-  },
-  {
-   "ts": 1797661927,
-   "type": "borrow",
-   "node": 44
-  },
-  {
-   "ts": 1797662092,
-   "type": "woke",
-   "node": 44
-  },
   {
    "ts": 1797662752,
    "type": "woke",

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T03:33:22Z",
- "generatedTs": 1797651202,
+ "generated": "2026-12-19T03:38:52Z",
+ "generatedTs": 1797651532,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797651202,
+   "lastSeen": 1797651532,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,25 +28,25 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797651180,
+   "lastSeen": 1797651507,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
    "person": "alex",
-   "borrowing": false,
-   "lastBorrow": 1797649393
+   "borrowing": true,
+   "lastBorrow": 1797651422
   },
   {
    "id": 978170,
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797651131,
+   "lastSeen": 1797651524,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
-   "door": "iPhone",
+   "door": "web",
    "borrowing": false,
    "lastBorrow": null
   }
@@ -57,7 +57,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797651202,
+   "lastSeen": 1797651532,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -187,13 +187,13 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797651180,
+   "lastSeen": 1797651507,
    "joined": null,
    "source": "paired",
    "trust": "rowhouse",
    "person": "alex",
-   "borrowing": false,
-   "lastBorrow": 1797649393
+   "borrowing": true,
+   "lastBorrow": 1797651422
   },
   {
    "id": 930133,
@@ -214,12 +214,12 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797651131,
+   "lastSeen": 1797651524,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
-   "door": "iPhone",
+   "door": "web",
    "borrowing": false,
    "lastBorrow": null
   }
@@ -241,5 +241,26 @@
    "kind": "same-person"
   }
  ],
- "events": []
+ "events": [
+  {
+   "ts": 1797651267,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797651293,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797651343,
+   "type": "borrow",
+   "node": 217538
+  },
+  {
+   "ts": 1797651422,
+   "type": "borrow",
+   "node": 217538
+  }
+ ]
 }

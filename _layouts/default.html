@@ -261,6 +261,166 @@ html.lcars .term-out{color:#ffcc99}
 html.lcars .term-close{background:#cc99cc;color:#000;border:none;border-radius:999px}
 html.lcars .term-close:hover{background:#ffcc99;color:#000}
 html.lcars .term-prompt{color:#ff9900}
+
+/* ---- Native controls, dressed (2026-12-19, reconcile: nocturnerow.com) ----
+   Left to the OS, a select is a white box and a calendar popup is a
+   flashbang; Alex caught the selects in WebKitGTK and asked for the
+   fix across the board. color-scheme:dark darkens what CSS cannot
+   reach (opened lists, calendar/spin corners); the rest is explicit.
+   Most rules ride :where() so this surface's own designed controls
+   keep their dress — only undressed controls take these. Selects are
+   the exception: the native face comes off outright, because a
+   translucent class background is what let the OS face show. The
+   colours are the layout's own variables, so LCARS (above, which
+   only redefines those variables) re-skins controls with the rest. */
+:root {
+  color-scheme: dark;
+  --nc-field: var(--bg);
+  --nc-raised: var(--panel);
+  --nc-text: var(--text);
+  --nc-dim: var(--muted);
+  --nc-line: var(--line);
+  --nc-accent: var(--accent);
+  --nc-ground: var(--bg);
+  scrollbar-color: var(--nc-line) var(--nc-ground);
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--nc-ground); }
+::-webkit-scrollbar-thumb {
+  background: var(--nc-line); border-radius: 6px;
+  border: 2px solid var(--nc-ground);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--nc-dim); }
+::-webkit-scrollbar-corner { background: var(--nc-ground); }
+
+/* Text-shaped fields, including date/time/number/search/password. */
+:where(input:not([type=checkbox],[type=radio],[type=range],[type=color],[type=file],[type=hidden],[type=submit],[type=button],[type=reset],[type=image]), textarea) {
+  background-color: var(--nc-field); color: var(--nc-text);
+  border: 1px solid var(--nc-line); border-radius: 8px;
+  font-family: inherit; caret-color: var(--nc-accent);
+}
+input::placeholder, textarea::placeholder { color: var(--nc-dim); opacity: 1; }
+:where(input[type=date], input[type=time], input[type=datetime-local],
+          input[type=month], input[type=week])::-webkit-calendar-picker-indicator {
+  opacity: .85; cursor: pointer;
+}
+:where(input[type=search])::-webkit-search-cancel-button { opacity: .8; cursor: pointer; }
+
+/* The select itself, and the list it opens. */
+select:not([multiple]) {
+  appearance: none; -webkit-appearance: none;
+  background-color: var(--nc-raised); color: var(--nc-text);
+  border: 1px solid var(--nc-line); border-radius: 8px;
+  font-family: inherit; cursor: pointer;
+  background-image: url(data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2710%27%20height%3D%276%27%20viewBox%3D%270%200%2010%206%27%3E%3Cpath%20d%3D%27M1%201l4%204%204-4%27%20fill%3D%27none%27%20stroke%3D%27%232dd4bf%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E);
+  background-repeat: no-repeat; background-position: right 10px center;
+  background-size: 10px 6px; padding-right: 30px;
+}
+:where(select[multiple]) {
+  background-color: var(--nc-raised); color: var(--nc-text);
+  border: 1px solid var(--nc-line); border-radius: 8px; font-family: inherit;
+}
+select option, select optgroup { background-color: var(--nc-raised); color: var(--nc-text); }
+select option:checked { background-color: var(--nc-line); color: var(--nc-text); }
+select option:disabled { color: var(--nc-dim); }
+
+/* Checkbox / radio: our own faces, so no engine shows a white square.
+   :where() means a surface's toggle switch (a class rule) still wins. */
+input[type=checkbox], input[type=radio] {
+  appearance: none; -webkit-appearance: none;
+  width: 18px; height: 18px; flex: 0 0 auto; margin: 0; padding: 0;
+  background-color: var(--nc-field); border: 1px solid var(--nc-dim);
+  cursor: pointer; vertical-align: -3px; accent-color: var(--nc-accent);
+}
+input[type=checkbox] { border-radius: 4px; }
+input[type=radio] { border-radius: 50%; }
+input[type=checkbox]:where(:checked) {
+  background-color: var(--nc-accent); border-color: var(--nc-accent);
+  background-image: url(data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2712%27%20height%3D%2710%27%20viewBox%3D%270%200%2012%2010%27%3E%3Cpath%20d%3D%27M1%205.5l3.5%203.5L11%201.5%27%20fill%3D%27none%27%20stroke%3D%27%2303211d%27%20stroke-width%3D%272.2%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E);
+  background-repeat: no-repeat; background-position: center; background-size: 12px 10px;
+}
+input[type=checkbox]:where(:indeterminate) {
+  background-color: var(--nc-accent); border-color: var(--nc-accent);
+  background-image: linear-gradient(#03211d, #03211d);
+  background-repeat: no-repeat; background-position: center; background-size: 10px 2px;
+}
+input[type=radio]:where(:checked) {
+  border-color: var(--nc-accent);
+  background-image: radial-gradient(circle, var(--nc-accent) 0 5px, transparent 6px);
+}
+
+/* Range: a dark track and an accent thumb, both engine families. */
+input[type=range] {
+  appearance: none; -webkit-appearance: none;
+  background: transparent; accent-color: var(--nc-accent); cursor: pointer; min-height: 20px;
+}
+input[type=range]::-webkit-slider-runnable-track {
+  height: 6px; border-radius: 3px; background: var(--nc-line);
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none;
+  width: 20px; height: 20px; margin-top: -7px; border-radius: 50%;
+  background: var(--nc-accent); border: 2px solid var(--nc-ground);
+}
+input[type=range]::-moz-range-track {
+  height: 6px; border-radius: 3px; background: var(--nc-line);
+}
+input[type=range]::-moz-range-progress { height: 6px; border-radius: 3px; background: var(--nc-accent); }
+input[type=range]::-moz-range-thumb {
+  width: 16px; height: 16px; border-radius: 50%;
+  background: var(--nc-accent); border: 2px solid var(--nc-ground);
+}
+
+/* File, color, progress, meter. */
+input[type=file] { color: var(--nc-dim); font-family: inherit; }
+input[type=file]::file-selector-button {
+  background: var(--nc-raised); color: var(--nc-text);
+  border: 1px solid var(--nc-line); border-radius: 8px;
+  padding: 8px 14px; margin-right: 10px; font-family: inherit; cursor: pointer;
+}
+input[type=file]::file-selector-button:hover { border-color: var(--nc-accent); color: var(--nc-accent); }
+input[type=color] {
+  background-color: var(--nc-field); border: 1px solid var(--nc-line);
+  border-radius: 8px; padding: 2px; cursor: pointer;
+}
+input[type=color]::-webkit-color-swatch-wrapper { padding: 2px; }
+input[type=color]::-webkit-color-swatch { border: none; border-radius: 4px; }
+:where(progress) {
+  appearance: none; -webkit-appearance: none;
+  background-color: var(--nc-field); border: 1px solid var(--nc-line);
+  border-radius: 6px; overflow: hidden; accent-color: var(--nc-accent);
+}
+:where(progress)::-webkit-progress-bar { background-color: var(--nc-field); }
+:where(progress)::-webkit-progress-value { background-color: var(--nc-accent); }
+:where(progress)::-moz-progress-bar { background-color: var(--nc-accent); }
+:where(meter) { background-color: var(--nc-field); }
+
+/* Bare buttons only — a designed button keeps its own dress. */
+:where(button, input[type=submit], input[type=button], input[type=reset]) {
+  background-color: var(--nc-raised); color: var(--nc-text);
+  border: 1px solid var(--nc-line); border-radius: 8px;
+  font-family: inherit; cursor: pointer;
+}
+:where(button, input[type=submit], input[type=button], input[type=reset]):hover:not(:disabled) {
+  border-color: var(--nc-accent);
+}
+
+/* Focus you can see, disabled that reads disabled without going pale,
+   and autofill that does not repaint the field Chrome-yellow. */
+:where(input, select, textarea, button, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--nc-accent); outline-offset: 2px;
+}
+:where(input:disabled, select:disabled, textarea:disabled, button:disabled) {
+  opacity: .55; cursor: not-allowed;
+}
+input:-webkit-autofill, input:-webkit-autofill:hover,
+input:-webkit-autofill:focus, textarea:-webkit-autofill, select:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px var(--nc-field) inset;
+  -webkit-text-fill-color: var(--nc-text);
+  caret-color: var(--nc-text);
+  transition: background-color 9999s ease-in-out 0s;
+}
+
 </style>
 </head>
 <body>

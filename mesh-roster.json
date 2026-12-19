@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-19T06:18:22Z",
- "generatedTs": 1797661102,
+ "generated": "2026-12-19T06:23:52Z",
+ "generatedTs": 1797661432,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 10,
-  "live": 5,
-  "dormant": 5
+  "live": 4,
+  "dormant": 6
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797661102,
+   "lastSeen": 1797661432,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -24,24 +24,24 @@
    "lastBorrow": null
   },
   {
-   "id": 44,
-   "label": "Mournblade",
+   "id": 3,
+   "label": "Tim (bazzite)",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797659406,
-   "joined": 1796606492,
+   "lastSeen": 1797661214,
+   "joined": 1794769104,
    "source": "fedinet",
-   "trust": "federation",
-   "person": null,
-   "borrowing": true,
-   "lastBorrow": 1797659406
+   "trust": "apex",
+   "person": "tim",
+   "borrowing": false,
+   "lastBorrow": 1796370357
   },
   {
    "id": 45,
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797661094,
+   "lastSeen": 1797661429,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -54,25 +54,11 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797660851,
+   "lastSeen": 1797661152,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
-   "door": "web",
-   "borrowing": false,
-   "lastBorrow": null
-  },
-  {
-   "id": 946533,
-   "label": "Elric — PET",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1797659582,
-   "joined": 1797655302,
-   "source": "pet",
-   "trust": "pet",
-   "person": null,
    "door": "web",
    "borrowing": false,
    "lastBorrow": null
@@ -84,7 +70,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797661102,
+   "lastSeen": 1797661432,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -96,8 +82,8 @@
    "id": 3,
    "label": "Tim (bazzite)",
    "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1797182536,
+   "state": "live",
+   "lastSeen": 1797661214,
    "joined": 1794769104,
    "source": "fedinet",
    "trust": "apex",
@@ -148,13 +134,13 @@
    "id": 44,
    "label": "Mournblade",
    "kind": "seat",
-   "state": "live",
+   "state": "dormant",
    "lastSeen": 1797659406,
    "joined": 1796606492,
    "source": "fedinet",
    "trust": "federation",
    "person": null,
-   "borrowing": true,
+   "borrowing": false,
    "lastBorrow": 1797659406
   },
   {
@@ -162,7 +148,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797661094,
+   "lastSeen": 1797661429,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -189,7 +175,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797660851,
+   "lastSeen": 1797661152,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -202,7 +188,7 @@
    "id": 946533,
    "label": "Elric — PET",
    "kind": "seat",
-   "state": "live",
+   "state": "dormant",
    "lastSeen": 1797659582,
    "joined": 1797655302,
    "source": "pet",
@@ -216,7 +202,7 @@
  "edges": [
   {
    "a": 1,
-   "b": 44,
+   "b": 3,
    "kind": "borrow"
   },
   {
@@ -233,23 +219,13 @@
    "a": 45,
    "b": 978170,
    "kind": "same-person"
-  },
-  {
-   "a": 1,
-   "b": 946533,
-   "kind": "access"
   }
  ],
  "events": [
   {
-   "ts": 1797659360,
-   "type": "borrow",
-   "node": 44
-  },
-  {
-   "ts": 1797659406,
-   "type": "borrow",
-   "node": 44
+   "ts": 1797661432,
+   "type": "woke",
+   "node": 3
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-20T13:08:22Z",
- "generatedTs": 1797772102,
+ "generated": "2026-12-20T13:13:42Z",
+ "generatedTs": 1797772422,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 10,
-  "live": 3,
-  "dormant": 7
+  "live": 2,
+  "dormant": 8
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797772102,
+   "lastSeen": 1797772422,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -24,24 +24,11 @@
    "lastBorrow": null
   },
   {
-   "id": 45,
-   "label": "Alex's laptop",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1797770537,
-   "joined": 1797653720,
-   "source": "fedinet",
-   "trust": "rowhouse",
-   "person": "alex",
-   "borrowing": false,
-   "lastBorrow": 1797738887
-  },
-  {
    "id": 978170,
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797771954,
+   "lastSeen": 1797772255,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -57,7 +44,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797772102,
+   "lastSeen": 1797772422,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -134,7 +121,7 @@
    "id": 45,
    "label": "Alex's laptop",
    "kind": "seat",
-   "state": "live",
+   "state": "dormant",
    "lastSeen": 1797770537,
    "joined": 1797653720,
    "source": "fedinet",
@@ -162,7 +149,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797771954,
+   "lastSeen": 1797772255,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -189,25 +176,9 @@
  "edges": [
   {
    "a": 1,
-   "b": 45,
-   "kind": "borrow"
-  },
-  {
-   "a": 1,
    "b": 978170,
    "kind": "access"
-  },
-  {
-   "a": 45,
-   "b": 978170,
-   "kind": "same-person"
   }
  ],
- "events": [
-  {
-   "ts": 1797770782,
-   "type": "woke",
-   "node": 45
-  }
- ]
+ "events": []
 }

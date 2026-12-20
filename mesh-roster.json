@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T09:24:27Z",
- "generatedTs": 1797758667,
+ "generated": "2026-12-20T09:29:52Z",
+ "generatedTs": 1797758992,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 12,
-  "live": 4,
+  "known": 10,
+  "live": 2,
   "dormant": 8
  },
  "nodes": [
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797758667,
+   "lastSeen": 1797758992,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,40 +28,12 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797758499,
+   "lastSeen": 1797758799,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
    "door": "web",
-   "borrowing": false,
-   "lastBorrow": null
-  },
-  {
-   "id": 988819,
-   "label": "Marlowe — PET",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1797758414,
-   "joined": 1797757386,
-   "source": "pet",
-   "trust": "test-rig",
-   "person": null,
-   "door": null,
-   "borrowing": false,
-   "lastBorrow": null
-  },
-  {
-   "id": 989209,
-   "label": "Wren — PET",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1797757807,
-   "joined": 1797757386,
-   "source": "pet",
-   "trust": "test-rig",
-   "person": null,
-   "door": null,
    "borrowing": false,
    "lastBorrow": null
   }
@@ -72,7 +44,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797758667,
+   "lastSeen": 1797758992,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -177,7 +149,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797758499,
+   "lastSeen": 1797758799,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -199,34 +171,6 @@
    "door": "web",
    "borrowing": false,
    "lastBorrow": null
-  },
-  {
-   "id": 988819,
-   "label": "Marlowe — PET",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1797758414,
-   "joined": 1797757386,
-   "source": "pet",
-   "trust": "test-rig",
-   "person": null,
-   "door": null,
-   "borrowing": false,
-   "lastBorrow": null
-  },
-  {
-   "id": 989209,
-   "label": "Wren — PET",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1797757807,
-   "joined": 1797757386,
-   "source": "pet",
-   "trust": "test-rig",
-   "person": null,
-   "door": null,
-   "borrowing": false,
-   "lastBorrow": null
   }
  ],
  "edges": [
@@ -234,28 +178,7 @@
    "a": 1,
    "b": 978170,
    "kind": "access"
-  },
-  {
-   "a": 1,
-   "b": 988819,
-   "kind": "access"
-  },
-  {
-   "a": 1,
-   "b": 989209,
-   "kind": "access"
   }
  ],
- "events": [
-  {
-   "ts": 1797757462,
-   "type": "joined",
-   "node": 988819
-  },
-  {
-   "ts": 1797757462,
-   "type": "joined",
-   "node": 989209
-  }
- ]
+ "events": []
 }

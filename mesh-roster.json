@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-20T15:40:52Z",
- "generatedTs": 1797781252,
+ "generated": "2026-12-20T15:46:22Z",
+ "generatedTs": 1797781582,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 10,
-  "live": 1,
-  "dormant": 9
+  "live": 2,
+  "dormant": 8
  },
  "nodes": [
   {
@@ -15,11 +15,25 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797781252,
+   "lastSeen": 1797781582,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
    "person": null,
+   "borrowing": false,
+   "lastBorrow": null
+  },
+  {
+   "id": 978170,
+   "label": "Alex — PET",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797781322,
+   "joined": 1797034121,
+   "source": "pet",
+   "trust": "pet",
+   "person": "alex",
+   "door": "iPhone",
    "borrowing": false,
    "lastBorrow": null
   }
@@ -30,7 +44,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797781252,
+   "lastSeen": 1797781582,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -134,13 +148,13 @@
    "id": 978170,
    "label": "Alex — PET",
    "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1797774065,
+   "state": "live",
+   "lastSeen": 1797781322,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
-   "door": "web",
+   "door": "iPhone",
    "borrowing": false,
    "lastBorrow": null
   },
@@ -159,6 +173,18 @@
    "lastBorrow": null
   }
  ],
- "edges": [],
- "events": []
+ "edges": [
+  {
+   "a": 1,
+   "b": 978170,
+   "kind": "access"
+  }
+ ],
+ "events": [
+  {
+   "ts": 1797781582,
+   "type": "woke",
+   "node": 978170
+  }
+ ]
 }

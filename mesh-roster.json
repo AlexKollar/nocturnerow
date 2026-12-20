@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-20T02:22:52Z",
- "generatedTs": 1797733372,
+ "generated": "2026-12-20T02:28:22Z",
+ "generatedTs": 1797733702,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 10,
-  "live": 3,
-  "dormant": 7
+  "live": 4,
+  "dormant": 6
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797733372,
+   "lastSeen": 1797733702,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -41,13 +41,27 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797733369,
+   "lastSeen": 1797733693,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
    "person": "alex",
    "borrowing": true,
    "lastBorrow": 1797733305
+  },
+  {
+   "id": 978170,
+   "label": "Alex — PET",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797733428,
+   "joined": 1797034121,
+   "source": "pet",
+   "trust": "pet",
+   "person": "alex",
+   "door": "web",
+   "borrowing": false,
+   "lastBorrow": null
   }
  ],
  "roster": [
@@ -56,7 +70,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797733372,
+   "lastSeen": 1797733702,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -134,7 +148,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797733369,
+   "lastSeen": 1797733693,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -160,13 +174,13 @@
    "id": 978170,
    "label": "Alex — PET",
    "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1797724885,
+   "state": "live",
+   "lastSeen": 1797733428,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
-   "door": "iPhone",
+   "door": "web",
    "borrowing": false,
    "lastBorrow": null
   },
@@ -195,6 +209,16 @@
    "a": 1,
    "b": 45,
    "kind": "borrow"
+  },
+  {
+   "a": 1,
+   "b": 978170,
+   "kind": "access"
+  },
+  {
+   "a": 45,
+   "b": 978170,
+   "kind": "same-person"
   }
  ],
  "events": [
@@ -212,6 +236,11 @@
    "ts": 1797733372,
    "type": "woke",
    "node": 3
+  },
+  {
+   "ts": 1797733702,
+   "type": "woke",
+   "node": 978170
   }
  ]
 }

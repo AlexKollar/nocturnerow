@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T22:27:52Z",
- "generatedTs": 1797805672,
+ "generated": "2026-12-20T22:33:22Z",
+ "generatedTs": 1797806002,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 10,
-  "live": 3,
+  "known": 11,
+  "live": 4,
   "dormant": 7
  },
  "nodes": [
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797805672,
+   "lastSeen": 1797806002,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,7 +28,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797805659,
+   "lastSeen": 1797805987,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -41,11 +41,25 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797805620,
+   "lastSeen": 1797805920,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
+   "door": "web",
+   "borrowing": false,
+   "lastBorrow": null
+  },
+  {
+   "id": 909240,
+   "label": "Ciel — PET",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797805833,
+   "joined": 1797805833,
+   "source": "pet",
+   "trust": "pet",
+   "person": null,
    "door": "web",
    "borrowing": false,
    "lastBorrow": null
@@ -57,7 +71,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797805672,
+   "lastSeen": 1797806002,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -135,7 +149,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797805659,
+   "lastSeen": 1797805987,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -162,7 +176,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797805620,
+   "lastSeen": 1797805920,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -178,6 +192,20 @@
    "state": "dormant",
    "lastSeen": 1797727929,
    "joined": 1797655302,
+   "source": "pet",
+   "trust": "pet",
+   "person": null,
+   "door": "web",
+   "borrowing": false,
+   "lastBorrow": null
+  },
+  {
+   "id": 909240,
+   "label": "Ciel — PET",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797805833,
+   "joined": 1797805833,
    "source": "pet",
    "trust": "pet",
    "person": null,
@@ -201,7 +229,18 @@
    "a": 45,
    "b": 978170,
    "kind": "same-person"
+  },
+  {
+   "a": 1,
+   "b": 909240,
+   "kind": "access"
   }
  ],
- "events": []
+ "events": [
+  {
+   "ts": 1797806002,
+   "type": "joined",
+   "node": 909240
+  }
+ ]
 }

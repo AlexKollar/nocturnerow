@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-20T02:17:22Z",
- "generatedTs": 1797733042,
+ "generated": "2026-12-20T02:22:52Z",
+ "generatedTs": 1797733372,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 10,
-  "live": 2,
-  "dormant": 8
+  "live": 3,
+  "dormant": 7
  },
  "nodes": [
   {
@@ -15,35 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797733042,
-   "joined": 1794634567,
-   "source": "gateway",
-   "trust": "gateway",
-   "person": null,
-   "borrowing": false,
-   "lastBorrow": null
-  },
-  {
-   "id": 45,
-   "label": "Alex's laptop",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1797733029,
-   "joined": 1797653720,
-   "source": "fedinet",
-   "trust": "rowhouse",
-   "person": "alex",
-   "borrowing": false,
-   "lastBorrow": 1797679504
-  }
- ],
- "roster": [
-  {
-   "id": 1,
-   "label": "Neo-Arcadia",
-   "kind": "gateway",
-   "state": "live",
-   "lastSeen": 1797733042,
+   "lastSeen": 1797733372,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -55,8 +27,49 @@
    "id": 3,
    "label": "Tim (bazzite)",
    "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1797663005,
+   "state": "live",
+   "lastSeen": 1797733145,
+   "joined": 1794769104,
+   "source": "fedinet",
+   "trust": "apex",
+   "person": "tim",
+   "borrowing": false,
+   "lastBorrow": 1796370357
+  },
+  {
+   "id": 45,
+   "label": "Alex's laptop",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797733369,
+   "joined": 1797653720,
+   "source": "fedinet",
+   "trust": "rowhouse",
+   "person": "alex",
+   "borrowing": true,
+   "lastBorrow": 1797733305
+  }
+ ],
+ "roster": [
+  {
+   "id": 1,
+   "label": "Neo-Arcadia",
+   "kind": "gateway",
+   "state": "live",
+   "lastSeen": 1797733372,
+   "joined": 1794634567,
+   "source": "gateway",
+   "trust": "gateway",
+   "person": null,
+   "borrowing": false,
+   "lastBorrow": null
+  },
+  {
+   "id": 3,
+   "label": "Tim (bazzite)",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797733145,
    "joined": 1794769104,
    "source": "fedinet",
    "trust": "apex",
@@ -121,13 +134,13 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797733029,
+   "lastSeen": 1797733369,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
    "person": "alex",
-   "borrowing": false,
-   "lastBorrow": 1797679504
+   "borrowing": true,
+   "lastBorrow": 1797733305
   },
   {
    "id": 930133,
@@ -175,6 +188,11 @@
  "edges": [
   {
    "a": 1,
+   "b": 3,
+   "kind": "borrow"
+  },
+  {
+   "a": 1,
    "b": 45,
    "kind": "borrow"
   }
@@ -184,6 +202,16 @@
    "ts": 1797733042,
    "type": "woke",
    "node": 45
+  },
+  {
+   "ts": 1797733305,
+   "type": "borrow",
+   "node": 45
+  },
+  {
+   "ts": 1797733372,
+   "type": "woke",
+   "node": 3
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-21T02:34:22Z",
- "generatedTs": 1797820462,
+ "generated": "2026-12-21T02:39:52Z",
+ "generatedTs": 1797820792,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 12,
-  "live": 3,
-  "dormant": 9
+  "live": 4,
+  "dormant": 8
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797820462,
+   "lastSeen": 1797820792,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,13 +28,27 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797820432,
+   "lastSeen": 1797820512,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
    "person": "alex",
    "borrowing": false,
    "lastBorrow": 1797738887
+  },
+  {
+   "id": 978170,
+   "label": "Alex — PET",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797820528,
+   "joined": 1797034121,
+   "source": "pet",
+   "trust": "pet",
+   "person": "alex",
+   "door": "web",
+   "borrowing": false,
+   "lastBorrow": null
   },
   {
    "id": 944081,
@@ -57,7 +71,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797820462,
+   "lastSeen": 1797820792,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -135,7 +149,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797820432,
+   "lastSeen": 1797820512,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -161,13 +175,13 @@
    "id": 978170,
    "label": "Alex — PET",
    "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1797815328,
+   "state": "live",
+   "lastSeen": 1797820528,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
-   "door": "iPhone",
+   "door": "web",
    "borrowing": false,
    "lastBorrow": null
   },
@@ -222,6 +236,16 @@
   },
   {
    "a": 1,
+   "b": 978170,
+   "kind": "access"
+  },
+  {
+   "a": 45,
+   "b": 978170,
+   "kind": "same-person"
+  },
+  {
+   "a": 1,
    "b": 944081,
    "kind": "access"
   }
@@ -236,6 +260,11 @@
    "ts": 1797820462,
    "type": "joined",
    "node": 944081
+  },
+  {
+   "ts": 1797820792,
+   "type": "woke",
+   "node": 978170
   }
  ]
 }

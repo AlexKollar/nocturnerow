@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T01:56:22Z",
- "generatedTs": 1797818182,
+ "generated": "2026-12-21T02:01:52Z",
+ "generatedTs": 1797818512,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797818182,
+   "lastSeen": 1797818512,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,13 +28,13 @@
    "label": "Mournblade",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797818037,
+   "lastSeen": 1797818442,
    "joined": 1796606492,
    "source": "fedinet",
    "trust": "federation",
    "person": null,
    "borrowing": true,
-   "lastBorrow": 1797818037
+   "lastBorrow": 1797818442
   }
  ],
  "roster": [
@@ -43,7 +43,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797818182,
+   "lastSeen": 1797818512,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -108,13 +108,13 @@
    "label": "Mournblade",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797818037,
+   "lastSeen": 1797818442,
    "joined": 1796606492,
    "source": "fedinet",
    "trust": "federation",
    "person": null,
    "borrowing": true,
-   "lastBorrow": 1797818037
+   "lastBorrow": 1797818442
   },
   {
    "id": 45,
@@ -211,6 +211,11 @@
   },
   {
    "ts": 1797818037,
+   "type": "borrow",
+   "node": 44
+  },
+  {
+   "ts": 1797818442,
    "type": "borrow",
    "node": 44
   }

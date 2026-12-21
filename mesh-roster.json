@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-21T13:33:52Z",
- "generatedTs": 1797860032,
+ "generated": "2026-12-21T13:39:22Z",
+ "generatedTs": 1797860362,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 12,
-  "live": 2,
-  "dormant": 10
+  "live": 3,
+  "dormant": 9
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797860032,
+   "lastSeen": 1797860362,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -24,11 +24,24 @@
    "lastBorrow": null
   },
   {
+   "id": 45,
+   "label": "Alex's laptop",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797860338,
+   "joined": 1797653720,
+   "source": "fedinet",
+   "trust": "rowhouse",
+   "person": "alex",
+   "borrowing": false,
+   "lastBorrow": 1797836784
+  },
+  {
    "id": 978170,
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797859542,
+   "lastSeen": 1797860057,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -44,7 +57,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797860032,
+   "lastSeen": 1797860362,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -121,8 +134,8 @@
    "id": 45,
    "label": "Alex's laptop",
    "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1797850449,
+   "state": "live",
+   "lastSeen": 1797860338,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -149,7 +162,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797859542,
+   "lastSeen": 1797860057,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -204,9 +217,25 @@
  "edges": [
   {
    "a": 1,
+   "b": 45,
+   "kind": "borrow"
+  },
+  {
+   "a": 1,
    "b": 978170,
    "kind": "access"
+  },
+  {
+   "a": 45,
+   "b": 978170,
+   "kind": "same-person"
   }
  ],
- "events": []
+ "events": [
+  {
+   "ts": 1797860362,
+   "type": "woke",
+   "node": 45
+  }
+ ]
 }

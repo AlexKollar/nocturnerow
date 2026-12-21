@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-21T02:28:52Z",
- "generatedTs": 1797820132,
+ "generated": "2026-12-21T02:34:22Z",
+ "generatedTs": 1797820462,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 11,
+  "known": 12,
   "live": 3,
-  "dormant": 8
+  "dormant": 9
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797820132,
+   "lastSeen": 1797820462,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -24,30 +24,31 @@
    "lastBorrow": null
   },
   {
-   "id": 44,
-   "label": "Mournblade",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1797818442,
-   "joined": 1796606492,
-   "source": "fedinet",
-   "trust": "federation",
-   "person": null,
-   "borrowing": true,
-   "lastBorrow": 1797818442
-  },
-  {
    "id": 45,
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797820113,
+   "lastSeen": 1797820432,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
    "person": "alex",
    "borrowing": false,
    "lastBorrow": 1797738887
+  },
+  {
+   "id": 944081,
+   "label": "John — PET",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797820242,
+   "joined": 1797820242,
+   "source": "pet",
+   "trust": "pet",
+   "person": null,
+   "door": "web",
+   "borrowing": false,
+   "lastBorrow": null
   }
  ],
  "roster": [
@@ -56,7 +57,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797820132,
+   "lastSeen": 1797820462,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -120,13 +121,13 @@
    "id": 44,
    "label": "Mournblade",
    "kind": "seat",
-   "state": "live",
+   "state": "dormant",
    "lastSeen": 1797818442,
    "joined": 1796606492,
    "source": "fedinet",
    "trust": "federation",
    "person": null,
-   "borrowing": true,
+   "borrowing": false,
    "lastBorrow": 1797818442
   },
   {
@@ -134,7 +135,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797820113,
+   "lastSeen": 1797820432,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -197,30 +198,44 @@
    "door": "web",
    "borrowing": false,
    "lastBorrow": null
+  },
+  {
+   "id": 944081,
+   "label": "John — PET",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797820242,
+   "joined": 1797820242,
+   "source": "pet",
+   "trust": "pet",
+   "person": null,
+   "door": "web",
+   "borrowing": false,
+   "lastBorrow": null
   }
  ],
  "edges": [
   {
    "a": 1,
-   "b": 44,
+   "b": 45,
    "kind": "borrow"
   },
   {
    "a": 1,
-   "b": 45,
-   "kind": "borrow"
+   "b": 944081,
+   "kind": "access"
   }
  ],
  "events": [
   {
-   "ts": 1797818442,
-   "type": "borrow",
-   "node": 44
-  },
-  {
    "ts": 1797819810,
    "type": "woke",
    "node": 45
+  },
+  {
+   "ts": 1797820462,
+   "type": "joined",
+   "node": 944081
   }
  ]
 }

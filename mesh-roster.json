@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-21T16:57:52Z",
- "generatedTs": 1797872272,
+ "generated": "2026-12-21T17:03:22Z",
+ "generatedTs": 1797872602,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 12,
+  "known": 13,
   "live": 2,
-  "dormant": 10
+  "dormant": 11
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797872272,
+   "lastSeen": 1797872602,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -24,16 +24,16 @@
    "lastBorrow": null
   },
   {
-   "id": 978170,
-   "label": "Alex — PET",
+   "id": 915687,
+   "label": "Vincent — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1797870490,
-   "joined": 1797034121,
+   "lastSeen": 1797872348,
+   "joined": 1797872348,
    "source": "pet",
    "trust": "pet",
-   "person": "alex",
-   "door": "iPhone",
+   "person": null,
+   "door": "web",
    "borrowing": false,
    "lastBorrow": null
   }
@@ -44,7 +44,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1797872272,
+   "lastSeen": 1797872602,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -148,7 +148,7 @@
    "id": 978170,
    "label": "Alex — PET",
    "kind": "seat",
-   "state": "live",
+   "state": "dormant",
    "lastSeen": 1797870490,
    "joined": 1797034121,
    "source": "pet",
@@ -199,14 +199,34 @@
    "door": "web",
    "borrowing": false,
    "lastBorrow": null
+  },
+  {
+   "id": 915687,
+   "label": "Vincent — PET",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1797872348,
+   "joined": 1797872348,
+   "source": "pet",
+   "trust": "pet",
+   "person": null,
+   "door": "web",
+   "borrowing": false,
+   "lastBorrow": null
   }
  ],
  "edges": [
   {
    "a": 1,
-   "b": 978170,
+   "b": 915687,
    "kind": "access"
   }
  ],
- "events": []
+ "events": [
+  {
+   "ts": 1797872602,
+   "type": "joined",
+   "node": 915687
+  }
+ ]
 }

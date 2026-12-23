@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T20:36:15Z",
+  "generated": "2026-12-23T20:37:15Z",
   "window": 48,
   "services": [
     {
@@ -9,12 +9,6 @@
       "cat": "site",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T19:49:03Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 131
-        },
         {
           "t": "2026-12-23T19:50:03Z",
           "s": "up",
@@ -296,11 +290,17 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 1878
+        },
+        {
+          "t": "2026-12-23T20:37:03Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 2294
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:36:03Z",
-      "since": "2026-12-23T19:49:03Z",
+      "last_checked": "2026-12-23T20:37:03Z",
+      "since": "2026-12-23T19:50:03Z",
       "uptime_pct": 100.0
     },
     {
@@ -310,12 +310,6 @@
       "cat": "site",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T19:49:08Z",
-          "s": "up",
-          "note": "HTTP 200 · valid JSON",
-          "ms": 111
-        },
         {
           "t": "2026-12-23T19:50:08Z",
           "s": "up",
@@ -595,11 +589,17 @@
           "t": "2026-12-23T20:36:15Z",
           "s": "down",
           "note": "no answer (URLError)"
+        },
+        {
+          "t": "2026-12-23T20:37:15Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 273
         }
       ],
-      "state": "down",
-      "last_checked": "2026-12-23T20:36:15Z",
-      "since": "2026-12-23T20:36:15Z",
+      "state": "up",
+      "last_checked": "2026-12-23T20:37:15Z",
+      "since": "2026-12-23T20:37:15Z",
       "uptime_pct": 95.8
     },
     {
@@ -609,12 +609,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T19:49:04Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 69
-        },
         {
           "t": "2026-12-23T19:50:04Z",
           "s": "up",
@@ -882,10 +876,16 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 995
+        },
+        {
+          "t": "2026-12-23T20:36:34Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 81
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:35:34Z",
+      "last_checked": "2026-12-23T20:36:34Z",
       "since": "2026-12-23T20:27:34Z",
       "uptime_pct": 72.3
     },
@@ -896,12 +896,6 @@
       "cat": "page",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T19:49:05Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 258
-        },
         {
           "t": "2026-12-23T19:50:05Z",
           "s": "up",
@@ -1183,11 +1177,17 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 3781
+        },
+        {
+          "t": "2026-12-23T20:37:05Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 2387
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:36:05Z",
-      "since": "2026-12-23T19:49:05Z",
+      "last_checked": "2026-12-23T20:37:05Z",
+      "since": "2026-12-23T19:50:05Z",
       "uptime_pct": 100.0
     },
     {
@@ -1197,12 +1197,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T19:49:06Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 9
-        },
         {
           "t": "2026-12-23T19:50:06Z",
           "s": "up",
@@ -1470,10 +1464,16 @@
           "s": "up",
           "note": "404 - Not Found",
           "ms": 114
+        },
+        {
+          "t": "2026-12-23T20:36:36Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 130
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:35:36Z",
+      "last_checked": "2026-12-23T20:36:36Z",
       "since": "2026-12-23T20:27:36Z",
       "uptime_pct": 72.3
     },
@@ -1484,12 +1484,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T19:49:06Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 10
-        },
         {
           "t": "2026-12-23T19:50:06Z",
           "s": "up",
@@ -1757,10 +1751,16 @@
           "s": "up",
           "note": "404 - Not Found",
           "ms": 51
+        },
+        {
+          "t": "2026-12-23T20:36:36Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 64
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:35:36Z",
+      "last_checked": "2026-12-23T20:36:36Z",
       "since": "2026-12-23T20:27:36Z",
       "uptime_pct": 72.3
     },
@@ -1771,12 +1771,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T19:49:08Z",
-          "s": "up",
-          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
-          "ms": 6
-        },
         {
           "t": "2026-12-23T19:50:08Z",
           "s": "up",
@@ -2045,10 +2039,16 @@
           "s": "up",
           "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
           "ms": 50
+        },
+        {
+          "t": "2026-12-23T20:37:15Z",
+          "s": "up",
+          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
+          "ms": 388
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:36:15Z",
+      "last_checked": "2026-12-23T20:37:15Z",
       "since": "2026-12-23T20:27:14Z",
       "uptime_pct": 72.9
     },
@@ -2059,12 +2059,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T19:49:08Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 67
-        },
         {
           "t": "2026-12-23T19:50:08Z",
           "s": "up",
@@ -2332,10 +2326,16 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 174
+        },
+        {
+          "t": "2026-12-23T20:36:38Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 45
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:35:38Z",
+      "last_checked": "2026-12-23T20:36:38Z",
       "since": "2026-12-23T20:27:38Z",
       "uptime_pct": 72.3
     },
@@ -2346,12 +2346,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T19:49:39Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 68
-        },
         {
           "t": "2026-12-23T19:50:39Z",
           "s": "up",
@@ -2621,10 +2615,16 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 131
+        },
+        {
+          "t": "2026-12-23T20:37:09Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 305
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:36:09Z",
+      "last_checked": "2026-12-23T20:37:09Z",
       "since": "2026-12-23T20:26:09Z",
       "uptime_pct": 76.6
     },
@@ -2635,12 +2635,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T19:49:39Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 70
-        },
         {
           "t": "2026-12-23T19:50:39Z",
           "s": "up",
@@ -2908,10 +2902,16 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 80
+        },
+        {
+          "t": "2026-12-23T20:37:09Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 176
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:36:09Z",
+      "last_checked": "2026-12-23T20:37:09Z",
       "since": "2026-12-23T20:28:09Z",
       "uptime_pct": 72.3
     },
@@ -2922,12 +2922,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T19:49:08Z",
-          "s": "up",
-          "note": "practice + board + signing + intake ok · nonsense token still bland",
-          "ms": 54
-        },
         {
           "t": "2026-12-23T19:50:08Z",
           "s": "up",
@@ -3209,11 +3203,17 @@
           "s": "up",
           "note": "practice + board + signing + intake ok · nonsense token still bland",
           "ms": 53
+        },
+        {
+          "t": "2026-12-23T20:37:15Z",
+          "s": "up",
+          "note": "practice + board + signing + intake ok · nonsense token still bland",
+          "ms": 60
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:36:15Z",
-      "since": "2026-12-23T19:49:08Z",
+      "last_checked": "2026-12-23T20:37:15Z",
+      "since": "2026-12-23T19:50:08Z",
       "uptime_pct": 100.0
     },
     {
@@ -3224,11 +3224,6 @@
       "face_note": true,
       "ticks": [
         {
-          "t": "2026-12-23T19:49:08Z",
-          "s": "up",
-          "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
-        },
-        {
           "t": "2026-12-23T19:50:08Z",
           "s": "up",
           "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
@@ -3462,11 +3457,16 @@
           "t": "2026-12-23T20:36:15Z",
           "s": "up",
           "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
+        },
+        {
+          "t": "2026-12-23T20:37:15Z",
+          "s": "up",
+          "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:36:15Z",
-      "since": "2026-12-23T19:49:08Z",
+      "last_checked": "2026-12-23T20:37:15Z",
+      "since": "2026-12-23T19:50:08Z",
       "uptime_pct": 100.0
     },
     {
@@ -3477,11 +3477,6 @@
       "face_note": true,
       "ticks": [
         {
-          "t": "2026-12-23T19:49:08Z",
-          "s": "down",
-          "note": "white boxes: back-range: RuntimeError: HTTP 404 — the door didn't serve a page to judge"
-        },
-        {
           "t": "2026-12-23T19:50:08Z",
           "s": "down",
           "note": "white boxes: back-range: RuntimeError: HTTP 404 — the door didn't serve a page to judge"
@@ -3715,11 +3710,16 @@
           "t": "2026-12-23T20:36:15Z",
           "s": "down",
           "note": "white boxes: back-range: RuntimeError: HTTP 404 — the door didn't serve a page to judge"
+        },
+        {
+          "t": "2026-12-23T20:37:15Z",
+          "s": "down",
+          "note": "white boxes: back-range: RuntimeError: HTTP 404 — the door didn't serve a page to judge"
         }
       ],
       "state": "down",
-      "last_checked": "2026-12-23T20:36:15Z",
-      "since": "2026-12-23T19:49:08Z",
+      "last_checked": "2026-12-23T20:37:15Z",
+      "since": "2026-12-23T19:50:08Z",
       "uptime_pct": 0.0
     },
     {
@@ -3730,11 +3730,6 @@
       "face_note": true,
       "ticks": [
         {
-          "t": "2026-12-23T19:49:08Z",
-          "s": "up",
-          "note": "11 expiries watched · nearest 320d"
-        },
-        {
           "t": "2026-12-23T19:50:08Z",
           "s": "up",
           "note": "11 expiries watched · nearest 320d"
@@ -3968,11 +3963,16 @@
           "t": "2026-12-23T20:36:15Z",
           "s": "up",
           "note": "11 expiries watched · nearest 320d"
+        },
+        {
+          "t": "2026-12-23T20:37:15Z",
+          "s": "up",
+          "note": "11 expiries watched · nearest 320d"
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:36:15Z",
-      "since": "2026-12-23T19:49:08Z",
+      "last_checked": "2026-12-23T20:37:15Z",
+      "since": "2026-12-23T19:50:08Z",
       "uptime_pct": 100.0
     },
     {
@@ -3982,11 +3982,6 @@
       "cat": "house",
       "face_note": true,
       "ticks": [
-        {
-          "t": "2026-12-23T19:49:08Z",
-          "s": "up",
-          "note": "39°C · 1380/1380 MHz · 42.85W"
-        },
         {
           "t": "2026-12-23T19:50:08Z",
           "s": "up",
@@ -4221,11 +4216,16 @@
           "t": "2026-12-23T20:36:15Z",
           "s": "up",
           "note": "38°C · 1380/1380 MHz · 42.59W"
+        },
+        {
+          "t": "2026-12-23T20:37:15Z",
+          "s": "up",
+          "note": "42°C · 1380/1380 MHz · 87.99W"
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:36:15Z",
-      "since": "2026-12-23T19:49:08Z",
+      "last_checked": "2026-12-23T20:37:15Z",
+      "since": "2026-12-23T19:50:08Z",
       "uptime_pct": 100.0
     }
   ]

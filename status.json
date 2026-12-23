@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T20:58:18Z",
+  "generated": "2026-12-23T21:03:19Z",
   "window": 48,
   "services": [
     {
@@ -9,36 +9,6 @@
       "cat": "site",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T20:11:03Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 4263
-        },
-        {
-          "t": "2026-12-23T20:12:03Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 973
-        },
-        {
-          "t": "2026-12-23T20:13:03Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 3017
-        },
-        {
-          "t": "2026-12-23T20:14:03Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 20770
-        },
-        {
-          "t": "2026-12-23T20:15:03Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 154
-        },
         {
           "t": "2026-12-23T20:16:03Z",
           "s": "up",
@@ -296,11 +266,41 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 441
+        },
+        {
+          "t": "2026-12-23T20:59:03Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 143
+        },
+        {
+          "t": "2026-12-23T21:00:03Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 244
+        },
+        {
+          "t": "2026-12-23T21:01:03Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 130
+        },
+        {
+          "t": "2026-12-23T21:02:03Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 211
+        },
+        {
+          "t": "2026-12-23T21:03:03Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 175
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:58:03Z",
-      "since": "2026-12-23T20:11:03Z",
+      "last_checked": "2026-12-23T21:03:03Z",
+      "since": "2026-12-23T20:16:03Z",
       "uptime_pct": 100.0
     },
     {
@@ -310,36 +310,6 @@
       "cat": "site",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T20:12:11Z",
-          "s": "up",
-          "note": "HTTP 200 · valid JSON",
-          "ms": 2805
-        },
-        {
-          "t": "2026-12-23T20:13:11Z",
-          "s": "up",
-          "note": "HTTP 200 · valid JSON",
-          "ms": 6970
-        },
-        {
-          "t": "2026-12-23T20:14:12Z",
-          "s": "up",
-          "note": "HTTP 200 · valid JSON",
-          "ms": 7620
-        },
-        {
-          "t": "2026-12-23T20:15:12Z",
-          "s": "up",
-          "note": "HTTP 200 · valid JSON",
-          "ms": 173
-        },
-        {
-          "t": "2026-12-23T20:16:12Z",
-          "s": "up",
-          "note": "HTTP 200 · valid JSON",
-          "ms": 130
-        },
         {
           "t": "2026-12-23T20:17:12Z",
           "s": "up",
@@ -596,10 +566,40 @@
           "s": "up",
           "note": "HTTP 200 · valid JSON",
           "ms": 122
+        },
+        {
+          "t": "2026-12-23T20:59:19Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 108
+        },
+        {
+          "t": "2026-12-23T21:00:19Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 115
+        },
+        {
+          "t": "2026-12-23T21:01:19Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 110
+        },
+        {
+          "t": "2026-12-23T21:02:19Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 112
+        },
+        {
+          "t": "2026-12-23T21:03:19Z",
+          "s": "up",
+          "note": "HTTP 200 · valid JSON",
+          "ms": 133
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:58:18Z",
+      "last_checked": "2026-12-23T21:03:19Z",
       "since": "2026-12-23T20:37:15Z",
       "uptime_pct": 97.9
     },
@@ -610,34 +610,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T20:11:04Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 1583
-        },
-        {
-          "t": "2026-12-23T20:12:04Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 24
-        },
-        {
-          "t": "2026-12-23T20:13:04Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 40
-        },
-        {
-          "t": "2026-12-23T20:14:04Z",
-          "s": "unknown",
-          "note": "getaddrinfo ENOTFOUND dhd.nocturnerow.com"
-        },
-        {
-          "t": "2026-12-23T20:14:34Z",
-          "s": "down",
-          "note": "timeout of 30000ms exceeded"
-        },
         {
           "t": "2026-12-23T20:15:34Z",
           "s": "down",
@@ -883,12 +855,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 29
+        },
+        {
+          "t": "2026-12-23T20:58:34Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 74
+        },
+        {
+          "t": "2026-12-23T20:59:34Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 28
+        },
+        {
+          "t": "2026-12-23T21:00:34Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 194
+        },
+        {
+          "t": "2026-12-23T21:01:34Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 25
+        },
+        {
+          "t": "2026-12-23T21:02:34Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 53
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:57:34Z",
+      "last_checked": "2026-12-23T21:02:34Z",
       "since": "2026-12-23T20:27:34Z",
-      "uptime_pct": 72.3
+      "uptime_pct": 75.0
     },
     {
       "id": "onlynavi",
@@ -897,36 +899,6 @@
       "cat": "page",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T20:11:05Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 2422
-        },
-        {
-          "t": "2026-12-23T20:12:05Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 2370
-        },
-        {
-          "t": "2026-12-23T20:13:05Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 2884
-        },
-        {
-          "t": "2026-12-23T20:14:05Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 20768
-        },
-        {
-          "t": "2026-12-23T20:15:05Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 264
-        },
         {
           "t": "2026-12-23T20:16:05Z",
           "s": "up",
@@ -1184,11 +1156,41 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 292
+        },
+        {
+          "t": "2026-12-23T20:59:05Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 258
+        },
+        {
+          "t": "2026-12-23T21:00:05Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 285
+        },
+        {
+          "t": "2026-12-23T21:01:05Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 262
+        },
+        {
+          "t": "2026-12-23T21:02:05Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 383
+        },
+        {
+          "t": "2026-12-23T21:03:05Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 742
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:58:05Z",
-      "since": "2026-12-23T20:11:05Z",
+      "last_checked": "2026-12-23T21:03:05Z",
+      "since": "2026-12-23T20:16:05Z",
       "uptime_pct": 100.0
     },
     {
@@ -1198,34 +1200,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T20:11:06Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 252
-        },
-        {
-          "t": "2026-12-23T20:12:06Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 9
-        },
-        {
-          "t": "2026-12-23T20:13:06Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 18
-        },
-        {
-          "t": "2026-12-23T20:14:06Z",
-          "s": "unknown",
-          "note": "timeout of 30000ms exceeded"
-        },
-        {
-          "t": "2026-12-23T20:14:36Z",
-          "s": "down",
-          "note": "timeout of 30000ms exceeded"
-        },
         {
           "t": "2026-12-23T20:15:36Z",
           "s": "down",
@@ -1471,12 +1445,42 @@
           "s": "up",
           "note": "404 - Not Found",
           "ms": 16
+        },
+        {
+          "t": "2026-12-23T20:58:36Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 16
+        },
+        {
+          "t": "2026-12-23T20:59:36Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 10
+        },
+        {
+          "t": "2026-12-23T21:00:36Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 101
+        },
+        {
+          "t": "2026-12-23T21:01:36Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 21
+        },
+        {
+          "t": "2026-12-23T21:02:36Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 15
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:57:36Z",
+      "last_checked": "2026-12-23T21:02:36Z",
       "since": "2026-12-23T20:27:36Z",
-      "uptime_pct": 72.3
+      "uptime_pct": 75.0
     },
     {
       "id": "mesh8765",
@@ -1485,34 +1489,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T20:11:06Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 14
-        },
-        {
-          "t": "2026-12-23T20:12:06Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 13
-        },
-        {
-          "t": "2026-12-23T20:13:06Z",
-          "s": "up",
-          "note": "404 - Not Found",
-          "ms": 10
-        },
-        {
-          "t": "2026-12-23T20:14:06Z",
-          "s": "unknown",
-          "note": "timeout of 30000ms exceeded"
-        },
-        {
-          "t": "2026-12-23T20:14:36Z",
-          "s": "down",
-          "note": "timeout of 30000ms exceeded"
-        },
         {
           "t": "2026-12-23T20:15:36Z",
           "s": "down",
@@ -1758,12 +1734,42 @@
           "s": "up",
           "note": "404 - Not Found",
           "ms": 11
+        },
+        {
+          "t": "2026-12-23T20:58:36Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 15
+        },
+        {
+          "t": "2026-12-23T20:59:36Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 47
+        },
+        {
+          "t": "2026-12-23T21:00:36Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 31
+        },
+        {
+          "t": "2026-12-23T21:01:36Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 10
+        },
+        {
+          "t": "2026-12-23T21:02:36Z",
+          "s": "up",
+          "note": "404 - Not Found",
+          "ms": 42
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:57:36Z",
+      "last_checked": "2026-12-23T21:02:36Z",
       "since": "2026-12-23T20:27:36Z",
-      "uptime_pct": 72.3
+      "uptime_pct": 75.0
     },
     {
       "id": "ssh227",
@@ -1772,33 +1778,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T20:12:11Z",
-          "s": "up",
-          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
-          "ms": 3
-        },
-        {
-          "t": "2026-12-23T20:13:11Z",
-          "s": "up",
-          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
-          "ms": 21
-        },
-        {
-          "t": "2026-12-23T20:14:12Z",
-          "s": "down",
-          "note": "no answer (TimeoutError: timed out)"
-        },
-        {
-          "t": "2026-12-23T20:15:12Z",
-          "s": "down",
-          "note": "no answer (TimeoutError: timed out)"
-        },
-        {
-          "t": "2026-12-23T20:16:12Z",
-          "s": "down",
-          "note": "no answer (TimeoutError: timed out)"
-        },
         {
           "t": "2026-12-23T20:17:12Z",
           "s": "down",
@@ -2046,12 +2025,42 @@
           "s": "up",
           "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
           "ms": 3
+        },
+        {
+          "t": "2026-12-23T20:59:19Z",
+          "s": "up",
+          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
+          "ms": 41
+        },
+        {
+          "t": "2026-12-23T21:00:19Z",
+          "s": "up",
+          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
+          "ms": 3
+        },
+        {
+          "t": "2026-12-23T21:01:19Z",
+          "s": "up",
+          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
+          "ms": 7
+        },
+        {
+          "t": "2026-12-23T21:02:19Z",
+          "s": "up",
+          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
+          "ms": 38
+        },
+        {
+          "t": "2026-12-23T21:03:19Z",
+          "s": "up",
+          "note": "banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20",
+          "ms": 8
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:58:18Z",
+      "last_checked": "2026-12-23T21:03:19Z",
       "since": "2026-12-23T20:27:14Z",
-      "uptime_pct": 72.9
+      "uptime_pct": 79.2
     },
     {
       "id": "rockport",
@@ -2060,34 +2069,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T20:11:08Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 3495
-        },
-        {
-          "t": "2026-12-23T20:12:08Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 35
-        },
-        {
-          "t": "2026-12-23T20:13:08Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 44
-        },
-        {
-          "t": "2026-12-23T20:14:08Z",
-          "s": "unknown",
-          "note": "timeout of 30000ms exceeded"
-        },
-        {
-          "t": "2026-12-23T20:14:38Z",
-          "s": "down",
-          "note": "timeout of 30000ms exceeded"
-        },
         {
           "t": "2026-12-23T20:15:38Z",
           "s": "down",
@@ -2333,12 +2314,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 38
+        },
+        {
+          "t": "2026-12-23T20:58:38Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 75
+        },
+        {
+          "t": "2026-12-23T20:59:38Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 45
+        },
+        {
+          "t": "2026-12-23T21:00:38Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 171
+        },
+        {
+          "t": "2026-12-23T21:01:38Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 44
+        },
+        {
+          "t": "2026-12-23T21:02:38Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 82
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:57:38Z",
+      "last_checked": "2026-12-23T21:02:38Z",
       "since": "2026-12-23T20:27:38Z",
-      "uptime_pct": 72.3
+      "uptime_pct": 75.0
     },
     {
       "id": "forum",
@@ -2347,34 +2358,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T20:11:39Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 52
-        },
-        {
-          "t": "2026-12-23T20:12:39Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 24
-        },
-        {
-          "t": "2026-12-23T20:13:39Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 49
-        },
-        {
-          "t": "2026-12-23T20:14:39Z",
-          "s": "unknown",
-          "note": "timeout of 30000ms exceeded"
-        },
-        {
-          "t": "2026-12-23T20:15:09Z",
-          "s": "down",
-          "note": "timeout of 30000ms exceeded"
-        },
         {
           "t": "2026-12-23T20:16:09Z",
           "s": "down",
@@ -2622,12 +2605,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 84
+        },
+        {
+          "t": "2026-12-23T20:59:09Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 47
+        },
+        {
+          "t": "2026-12-23T21:00:09Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 34
+        },
+        {
+          "t": "2026-12-23T21:01:09Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 45
+        },
+        {
+          "t": "2026-12-23T21:02:09Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 79
+        },
+        {
+          "t": "2026-12-23T21:03:09Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 60
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:58:09Z",
+      "last_checked": "2026-12-23T21:03:09Z",
       "since": "2026-12-23T20:26:09Z",
-      "uptime_pct": 76.6
+      "uptime_pct": 79.2
     },
     {
       "id": "gitlab",
@@ -2636,34 +2649,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T20:11:39Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 83
-        },
-        {
-          "t": "2026-12-23T20:12:39Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 87
-        },
-        {
-          "t": "2026-12-23T20:13:39Z",
-          "s": "up",
-          "note": "200 - OK",
-          "ms": 94
-        },
-        {
-          "t": "2026-12-23T20:14:39Z",
-          "s": "unknown",
-          "note": "timeout of 30000ms exceeded"
-        },
-        {
-          "t": "2026-12-23T20:15:09Z",
-          "s": "down",
-          "note": "timeout of 30000ms exceeded"
-        },
         {
           "t": "2026-12-23T20:16:09Z",
           "s": "down",
@@ -2909,12 +2894,42 @@
           "s": "up",
           "note": "200 - OK",
           "ms": 78
+        },
+        {
+          "t": "2026-12-23T20:59:09Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 83
+        },
+        {
+          "t": "2026-12-23T21:00:09Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 73
+        },
+        {
+          "t": "2026-12-23T21:01:09Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 77
+        },
+        {
+          "t": "2026-12-23T21:02:09Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 70
+        },
+        {
+          "t": "2026-12-23T21:03:09Z",
+          "s": "up",
+          "note": "200 - OK",
+          "ms": 74
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:58:09Z",
+      "last_checked": "2026-12-23T21:03:09Z",
       "since": "2026-12-23T20:28:09Z",
-      "uptime_pct": 72.3
+      "uptime_pct": 75.0
     },
     {
       "id": "casework",
@@ -2923,36 +2938,6 @@
       "cat": "house",
       "face_note": false,
       "ticks": [
-        {
-          "t": "2026-12-23T20:12:11Z",
-          "s": "up",
-          "note": "practice + board + signing + intake ok · nonsense token still bland",
-          "ms": 54
-        },
-        {
-          "t": "2026-12-23T20:13:11Z",
-          "s": "up",
-          "note": "practice + board + signing + intake ok · nonsense token still bland",
-          "ms": 54
-        },
-        {
-          "t": "2026-12-23T20:14:12Z",
-          "s": "up",
-          "note": "practice + board + signing + intake ok · nonsense token still bland",
-          "ms": 53
-        },
-        {
-          "t": "2026-12-23T20:15:12Z",
-          "s": "up",
-          "note": "practice + board + signing + intake ok · nonsense token still bland",
-          "ms": 53
-        },
-        {
-          "t": "2026-12-23T20:16:12Z",
-          "s": "up",
-          "note": "practice + board + signing + intake ok · nonsense token still bland",
-          "ms": 53
-        },
         {
           "t": "2026-12-23T20:17:12Z",
           "s": "up",
@@ -3210,11 +3195,41 @@
           "s": "up",
           "note": "practice + board + signing + intake ok · nonsense token still bland",
           "ms": 53
+        },
+        {
+          "t": "2026-12-23T20:59:19Z",
+          "s": "up",
+          "note": "practice + board + signing + intake ok · nonsense token still bland",
+          "ms": 54
+        },
+        {
+          "t": "2026-12-23T21:00:19Z",
+          "s": "up",
+          "note": "practice + board + signing + intake ok · nonsense token still bland",
+          "ms": 56
+        },
+        {
+          "t": "2026-12-23T21:01:19Z",
+          "s": "up",
+          "note": "practice + board + signing + intake ok · nonsense token still bland",
+          "ms": 58
+        },
+        {
+          "t": "2026-12-23T21:02:19Z",
+          "s": "up",
+          "note": "practice + board + signing + intake ok · nonsense token still bland",
+          "ms": 54
+        },
+        {
+          "t": "2026-12-23T21:03:19Z",
+          "s": "up",
+          "note": "practice + board + signing + intake ok · nonsense token still bland",
+          "ms": 54
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:58:18Z",
-      "since": "2026-12-23T20:12:11Z",
+      "last_checked": "2026-12-23T21:03:19Z",
+      "since": "2026-12-23T20:17:12Z",
       "uptime_pct": 100.0
     },
     {
@@ -3225,31 +3240,6 @@
       "face_note": true,
       "ticks": [
         {
-          "t": "2026-12-23T20:12:11Z",
-          "s": "up",
-          "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
-        },
-        {
-          "t": "2026-12-23T20:13:11Z",
-          "s": "up",
-          "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
-        },
-        {
-          "t": "2026-12-23T20:14:12Z",
-          "s": "up",
-          "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
-        },
-        {
-          "t": "2026-12-23T20:15:12Z",
-          "s": "up",
-          "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
-        },
-        {
-          "t": "2026-12-23T20:16:12Z",
-          "s": "up",
-          "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
-        },
-        {
           "t": "2026-12-23T20:17:12Z",
           "s": "up",
           "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
@@ -3463,11 +3453,36 @@
           "t": "2026-12-23T20:58:18Z",
           "s": "up",
           "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
+        },
+        {
+          "t": "2026-12-23T20:59:19Z",
+          "s": "up",
+          "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
+        },
+        {
+          "t": "2026-12-23T21:00:19Z",
+          "s": "up",
+          "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
+        },
+        {
+          "t": "2026-12-23T21:01:19Z",
+          "s": "up",
+          "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
+        },
+        {
+          "t": "2026-12-23T21:02:19Z",
+          "s": "up",
+          "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
+        },
+        {
+          "t": "2026-12-23T21:03:19Z",
+          "s": "up",
+          "note": "26 doors · nearest expiry 67d · every door serving the certificate certbot holds"
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:58:18Z",
-      "since": "2026-12-23T20:12:11Z",
+      "last_checked": "2026-12-23T21:03:19Z",
+      "since": "2026-12-23T20:17:12Z",
       "uptime_pct": 100.0
     },
     {
@@ -3478,31 +3493,6 @@
       "face_note": true,
       "ticks": [
         {
-          "t": "2026-12-23T20:12:11Z",
-          "s": "up",
-          "note": "11 expiries watched · nearest 320d"
-        },
-        {
-          "t": "2026-12-23T20:13:11Z",
-          "s": "up",
-          "note": "11 expiries watched · nearest 320d"
-        },
-        {
-          "t": "2026-12-23T20:14:12Z",
-          "s": "up",
-          "note": "11 expiries watched · nearest 320d"
-        },
-        {
-          "t": "2026-12-23T20:15:12Z",
-          "s": "up",
-          "note": "11 expiries watched · nearest 320d"
-        },
-        {
-          "t": "2026-12-23T20:16:12Z",
-          "s": "up",
-          "note": "11 expiries watched · nearest 320d"
-        },
-        {
           "t": "2026-12-23T20:17:12Z",
           "s": "up",
           "note": "11 expiries watched · nearest 320d"
@@ -3716,11 +3706,36 @@
           "t": "2026-12-23T20:58:18Z",
           "s": "up",
           "note": "11 expiries watched · nearest 320d"
+        },
+        {
+          "t": "2026-12-23T20:59:19Z",
+          "s": "up",
+          "note": "11 expiries watched · nearest 320d"
+        },
+        {
+          "t": "2026-12-23T21:00:19Z",
+          "s": "up",
+          "note": "11 expiries watched · nearest 320d"
+        },
+        {
+          "t": "2026-12-23T21:01:19Z",
+          "s": "up",
+          "note": "11 expiries watched · nearest 320d"
+        },
+        {
+          "t": "2026-12-23T21:02:19Z",
+          "s": "up",
+          "note": "11 expiries watched · nearest 320d"
+        },
+        {
+          "t": "2026-12-23T21:03:19Z",
+          "s": "up",
+          "note": "11 expiries watched · nearest 320d"
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:58:18Z",
-      "since": "2026-12-23T20:12:11Z",
+      "last_checked": "2026-12-23T21:03:19Z",
+      "since": "2026-12-23T20:17:12Z",
       "uptime_pct": 100.0
     },
     {
@@ -3730,31 +3745,6 @@
       "cat": "house",
       "face_note": true,
       "ticks": [
-        {
-          "t": "2026-12-23T20:12:11Z",
-          "s": "up",
-          "note": "38°C · 1245/1380 MHz · 37.27W"
-        },
-        {
-          "t": "2026-12-23T20:13:11Z",
-          "s": "up",
-          "note": "38°C · 1380/1380 MHz · 42.68W"
-        },
-        {
-          "t": "2026-12-23T20:14:12Z",
-          "s": "up",
-          "note": "38°C · 1380/1380 MHz · 42.48W"
-        },
-        {
-          "t": "2026-12-23T20:15:12Z",
-          "s": "up",
-          "note": "38°C · 1245/1380 MHz · 37.08W"
-        },
-        {
-          "t": "2026-12-23T20:16:12Z",
-          "s": "up",
-          "note": "38°C · 1380/1380 MHz · 43.73W"
-        },
         {
           "t": "2026-12-23T20:17:12Z",
           "s": "up",
@@ -3969,11 +3959,36 @@
           "t": "2026-12-23T20:58:18Z",
           "s": "up",
           "note": "38°C · 1380/1380 MHz · 42.74W"
+        },
+        {
+          "t": "2026-12-23T20:59:19Z",
+          "s": "up",
+          "note": "38°C · 1380/1380 MHz · 42.64W"
+        },
+        {
+          "t": "2026-12-23T21:00:19Z",
+          "s": "up",
+          "note": "38°C · 1380/1380 MHz · 42.54W"
+        },
+        {
+          "t": "2026-12-23T21:01:19Z",
+          "s": "up",
+          "note": "38°C · 1245/1380 MHz · 37.15W"
+        },
+        {
+          "t": "2026-12-23T21:02:19Z",
+          "s": "up",
+          "note": "38°C · 1380/1380 MHz · 42.56W"
+        },
+        {
+          "t": "2026-12-23T21:03:19Z",
+          "s": "up",
+          "note": "38°C · 1380/1380 MHz · 42.65W"
         }
       ],
       "state": "up",
-      "last_checked": "2026-12-23T20:58:18Z",
-      "since": "2026-12-23T20:12:11Z",
+      "last_checked": "2026-12-23T21:03:19Z",
+      "since": "2026-12-23T20:17:12Z",
       "uptime_pct": 100.0
     }
   ]

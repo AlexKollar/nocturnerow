@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26T06:43:02Z",
- "generatedTs": 1798267382,
+ "generated": "2026-12-26T06:48:32Z",
+ "generatedTs": 1798267712,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 13,
-  "live": 2,
-  "dormant": 11
+  "live": 1,
+  "dormant": 12
  },
  "nodes": [
   {
@@ -15,26 +15,13 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1798267382,
+   "lastSeen": 1798267712,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
    "person": null,
    "borrowing": false,
    "lastBorrow": null
-  },
-  {
-   "id": 3,
-   "label": "Tim (bazzite)",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1798265632,
-   "joined": 1794769104,
-   "source": "fedinet",
-   "trust": "apex",
-   "person": "tim",
-   "borrowing": false,
-   "lastBorrow": 1796370357
   }
  ],
  "roster": [
@@ -43,7 +30,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1798267382,
+   "lastSeen": 1798267712,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -55,7 +42,7 @@
    "id": 3,
    "label": "Tim (bazzite)",
    "kind": "seat",
-   "state": "live",
+   "state": "dormant",
    "lastSeen": 1798265632,
    "joined": 1794769104,
    "source": "fedinet",
@@ -214,12 +201,6 @@
    "lastBorrow": null
   }
  ],
- "edges": [
-  {
-   "a": 1,
-   "b": 3,
-   "kind": "borrow"
-  }
- ],
+ "edges": [],
  "events": []
 }

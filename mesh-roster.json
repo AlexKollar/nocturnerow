@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-28T17:16:13Z",
- "generatedTs": 1798478173,
+ "generated": "2026-12-28T17:21:43Z",
+ "generatedTs": 1798478503,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 13,
-  "live": 2,
-  "dormant": 11
+  "live": 3,
+  "dormant": 10
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1798478173,
+   "lastSeen": 1798478503,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -24,16 +24,29 @@
    "lastBorrow": null
   },
   {
+   "id": 45,
+   "label": "Alex's laptop",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1798478225,
+   "joined": 1797653720,
+   "source": "fedinet",
+   "trust": "rowhouse",
+   "person": "alex",
+   "borrowing": false,
+   "lastBorrow": 1797867561
+  },
+  {
    "id": 978170,
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1798478091,
+   "lastSeen": 1798478229,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
-   "door": "iPhone",
+   "door": "web",
    "borrowing": false,
    "lastBorrow": null
   }
@@ -44,7 +57,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1798478173,
+   "lastSeen": 1798478503,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -121,8 +134,8 @@
    "id": 45,
    "label": "Alex's laptop",
    "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1798106766,
+   "state": "live",
+   "lastSeen": 1798478225,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -149,12 +162,12 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1798478091,
+   "lastSeen": 1798478229,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
-   "door": "iPhone",
+   "door": "web",
    "borrowing": false,
    "lastBorrow": null
   },
@@ -218,8 +231,18 @@
  "edges": [
   {
    "a": 1,
+   "b": 45,
+   "kind": "borrow"
+  },
+  {
+   "a": 1,
    "b": 978170,
    "kind": "access"
+  },
+  {
+   "a": 45,
+   "b": 978170,
+   "kind": "same-person"
   }
  ],
  "events": [
@@ -227,6 +250,11 @@
    "ts": 1798478173,
    "type": "woke",
    "node": 978170
+  },
+  {
+   "ts": 1798478503,
+   "type": "woke",
+   "node": 45
   }
  ]
 }

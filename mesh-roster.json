@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T04:37:09Z",
- "generatedTs": 1798519029,
+ "generated": "2026-12-29T04:42:39Z",
+ "generatedTs": 1798519359,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
-  "known": 13,
-  "live": 2,
+  "known": 14,
+  "live": 3,
   "dormant": 11
  },
  "nodes": [
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1798519029,
+   "lastSeen": 1798519359,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -36,6 +36,20 @@
    "door": "iPhone",
    "borrowing": false,
    "lastBorrow": null
+  },
+  {
+   "id": 903938,
+   "label": "Hideo — PET",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1798519144,
+   "joined": 1798519144,
+   "source": "pet",
+   "trust": "pet",
+   "person": null,
+   "door": "web",
+   "borrowing": false,
+   "lastBorrow": null
   }
  ],
  "roster": [
@@ -44,7 +58,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1798519029,
+   "lastSeen": 1798519359,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -213,6 +227,20 @@
    "door": "web",
    "borrowing": false,
    "lastBorrow": null
+  },
+  {
+   "id": 903938,
+   "label": "Hideo — PET",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1798519144,
+   "joined": 1798519144,
+   "source": "pet",
+   "trust": "pet",
+   "person": null,
+   "door": "web",
+   "borrowing": false,
+   "lastBorrow": null
   }
  ],
  "edges": [
@@ -220,7 +248,18 @@
    "a": 1,
    "b": 978170,
    "kind": "access"
+  },
+  {
+   "a": 1,
+   "b": 903938,
+   "kind": "access"
   }
  ],
- "events": []
+ "events": [
+  {
+   "ts": 1798519359,
+   "type": "joined",
+   "node": 903938
+  }
+ ]
 }

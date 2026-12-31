@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-31T07:13:39Z",
- "generatedTs": 1798701219,
+ "generated": "2026-12-31T07:19:09Z",
+ "generatedTs": 1798701549,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 14,
-  "live": 3,
-  "dormant": 11
+  "live": 4,
+  "dormant": 10
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1798701219,
+   "lastSeen": 1798701549,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,7 +28,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1798700877,
+   "lastSeen": 1798701451,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -41,11 +41,25 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1798701129,
+   "lastSeen": 1798701432,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
+   "door": "web",
+   "borrowing": false,
+   "lastBorrow": null
+  },
+  {
+   "id": 946533,
+   "label": "Elric — PET",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1798701299,
+   "joined": 1797655302,
+   "source": "pet",
+   "trust": "pet",
+   "person": null,
    "door": "web",
    "borrowing": false,
    "lastBorrow": null
@@ -57,7 +71,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1798701219,
+   "lastSeen": 1798701549,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -135,7 +149,7 @@
    "label": "Alex's laptop",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1798700877,
+   "lastSeen": 1798701451,
    "joined": 1797653720,
    "source": "fedinet",
    "trust": "rowhouse",
@@ -162,7 +176,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1798701129,
+   "lastSeen": 1798701432,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -175,8 +189,8 @@
    "id": 946533,
    "label": "Elric — PET",
    "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1797727929,
+   "state": "live",
+   "lastSeen": 1798701299,
    "joined": 1797655302,
    "source": "pet",
    "trust": "pet",
@@ -257,6 +271,11 @@
    "a": 45,
    "b": 978170,
    "kind": "same-person"
+  },
+  {
+   "a": 1,
+   "b": 946533,
+   "kind": "access"
   }
  ],
  "events": [
@@ -264,6 +283,11 @@
    "ts": 1798700889,
    "type": "woke",
    "node": 45
+  },
+  {
+   "ts": 1798701549,
+   "type": "woke",
+   "node": 946533
   }
  ]
 }

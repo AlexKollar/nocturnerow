@@ -1,13 +1,13 @@
 {
- "generated": "2027-01-01T03:50:09Z",
- "generatedTs": 1798775409,
+ "generated": "2027-01-01T03:55:20Z",
+ "generatedTs": 1798775720,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 14,
-  "live": 2,
-  "dormant": 12
+  "live": 3,
+  "dormant": 11
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1798775409,
+   "lastSeen": 1798775720,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -36,6 +36,20 @@
    "door": "iPhone",
    "borrowing": false,
    "lastBorrow": null
+  },
+  {
+   "id": 909240,
+   "label": "Ciel — PET",
+   "kind": "seat",
+   "state": "live",
+   "lastSeen": 1798775552,
+   "joined": 1797805833,
+   "source": "pet",
+   "trust": "pet",
+   "person": null,
+   "door": "web",
+   "borrowing": false,
+   "lastBorrow": null
   }
  ],
  "roster": [
@@ -44,7 +58,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1798775409,
+   "lastSeen": 1798775720,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -176,8 +190,8 @@
    "id": 909240,
    "label": "Ciel — PET",
    "kind": "seat",
-   "state": "dormant",
-   "lastSeen": 1797805833,
+   "state": "live",
+   "lastSeen": 1798775552,
    "joined": 1797805833,
    "source": "pet",
    "trust": "pet",
@@ -234,6 +248,11 @@
    "a": 1,
    "b": 978170,
    "kind": "access"
+  },
+  {
+   "a": 1,
+   "b": 909240,
+   "kind": "access"
   }
  ],
  "events": [
@@ -241,6 +260,11 @@
    "ts": 1798774779,
    "type": "woke",
    "node": 978170
+  },
+  {
+   "ts": 1798775720,
+   "type": "woke",
+   "node": 909240
   }
  ]
 }

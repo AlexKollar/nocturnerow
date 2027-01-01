@@ -1,13 +1,13 @@
 {
- "generated": "2027-01-01T13:50:39Z",
- "generatedTs": 1798811439,
+ "generated": "2027-01-01T13:56:09Z",
+ "generatedTs": 1798811769,
  "fedinet": "Rockport Mesh",
  "source": "the founding gateway's own roster and ledger, read on Neo-Arcadia",
  "liveWindowSec": 1800,
  "counts": {
   "known": 14,
-  "live": 3,
-  "dormant": 11
+  "live": 2,
+  "dormant": 12
  },
  "nodes": [
   {
@@ -15,7 +15,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1798811439,
+   "lastSeen": 1798811769,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -28,26 +28,12 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1798810699,
+   "lastSeen": 1798811568,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
    "person": "alex",
    "door": "iPhone",
-   "borrowing": false,
-   "lastBorrow": null
-  },
-  {
-   "id": 909240,
-   "label": "Ciel — PET",
-   "kind": "seat",
-   "state": "live",
-   "lastSeen": 1798809651,
-   "joined": 1797805833,
-   "source": "pet",
-   "trust": "pet",
-   "person": null,
-   "door": "web",
    "borrowing": false,
    "lastBorrow": null
   }
@@ -58,7 +44,7 @@
    "label": "Neo-Arcadia",
    "kind": "gateway",
    "state": "live",
-   "lastSeen": 1798811439,
+   "lastSeen": 1798811769,
    "joined": 1794634567,
    "source": "gateway",
    "trust": "gateway",
@@ -163,7 +149,7 @@
    "label": "Alex — PET",
    "kind": "seat",
    "state": "live",
-   "lastSeen": 1798810699,
+   "lastSeen": 1798811568,
    "joined": 1797034121,
    "source": "pet",
    "trust": "pet",
@@ -190,7 +176,7 @@
    "id": 909240,
    "label": "Ciel — PET",
    "kind": "seat",
-   "state": "live",
+   "state": "dormant",
    "lastSeen": 1798809651,
    "joined": 1797805833,
    "source": "pet",
@@ -248,19 +234,9 @@
    "a": 1,
    "b": 978170,
    "kind": "access"
-  },
-  {
-   "a": 1,
-   "b": 909240,
-   "kind": "access"
   }
  ],
  "events": [
-  {
-   "ts": 1798809789,
-   "type": "woke",
-   "node": 909240
-  },
   {
    "ts": 1798810779,
    "type": "woke",
